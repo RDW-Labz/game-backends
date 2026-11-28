@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-28T14:18:38Z",
+ "category": "physics",
+ "commit": "f24c4de5bc47",
+ "delivery": "vendored",
+ "description": "koalefant/circle2d \u2014 Little 2D physics engine used for my game Crate Before Attack.",
+ "language": "rust",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "circle2d",
+ "size_bytes": 171302,
+ "slug": "koalefant-circle2d",
+ "source": "github-search:physics language:rust stars:>25",
+ "stars": 26,
+ "system": "Little 2D physics engine used for my game Crate Before Attack.",
+ "upstream": "https://github.com/koalefant/circle2d",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

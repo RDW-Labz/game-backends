@@ -1,11 +1,11 @@
 # game-backends — catalogue
 
-_Generated 2026-11-28 14:02 UTC · 2041 entries · 528 vendored, 1513 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-28 14:18 UTC · 2042 entries · 529 vendored, 1513 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 835 | 206 | 629 |
-| [physics](#physics) — Physics | 249 | 57 | 192 |
+| [physics](#physics) — Physics | 250 | 58 | 192 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
@@ -858,7 +858,7 @@ _Generated 2026-11-28 14:02 UTC · 2041 entries · 528 vendored, 1513 reference-
 
 ## physics
 
-**Physics** — 249 entries
+**Physics** — 250 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -909,6 +909,7 @@ _Generated 2026-11-28 14:02 UTC · 2041 entries · 528 vendored, 1513 reference-
 | [CharacterController2D](entries/physics/embyrdev-charactercontroller2d/README.md) | Reimplementation of Unity's CharacterController class using the 2D physics engine. | c# | Unlicense | vendored | [EMBYRDEV/CharacterController2D](https://github.com/EMBYRDEV/CharacterController2D) @ `3e2d35bfd62d` |
 | [CharacterMovementFundamentals](entries/physics/jan-ott-charactermovementfundamentals/README.md) | A physics-based character controller system for Unity | c# | MIT | reference | [Jan-Ott/CharacterMovementFundamentals](https://github.com/Jan-Ott/CharacterMovementFundamentals) @ `2025-02-09 (branch tip at catalogue time)` |
 | [Chipmunk2D](entries/physics/chipmunk2d/README.md) | 2D rigid bodies, constraints, spatial index | c | MIT | vendored | [slembcke/Chipmunk2D](https://github.com/slembcke/Chipmunk2D) @ `f2f3d66220b8` |
+| [circle2d](entries/physics/koalefant-circle2d/README.md) | Little 2D physics engine used for my game Crate Before Attack. | rust | MIT | vendored | [koalefant/circle2d](https://github.com/koalefant/circle2d) @ `f24c4de5bc47` |
 | [cirobb](entries/physics/joncodeofficial-cirobb/README.md) | A small, readable 2D rigid body physics engine in C++, built around one state-of-the-art solver. | c++ | MIT | reference | [joncodeofficial/cirobb](https://github.com/joncodeofficial/cirobb) @ `2026-10-27 (branch tip at catalogue time)` |
 | [Claude-of-Tanks](entries/physics/kevin-liu-01-claude-of-tanks/README.md) | A World of Tanks-style armored combat simulator built directly with Three.js and Vite: 311 vehicles, 33 destructible battlefields, and 14 modes, with plate-leve | typescript | MIT | reference | [Kevin-Liu-01/Claude-of-Tanks](https://github.com/Kevin-Liu-01/Claude-of-Tanks) @ `c7d111fad41c` |
 | [cloth-physics](entries/physics/esimov-cloth-physics/README.md) | Desktop application for cloth physics simulation using Gio GUI. | go | MIT | reference | [esimov/cloth-physics](https://github.com/esimov/cloth-physics) @ `2026-06-29 (branch tip at catalogue time)` |
