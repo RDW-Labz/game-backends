@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-29T05:30:36Z",
+ "category": "physics",
+ "commit": "9e3d5c80555c",
+ "delivery": "reference",
+ "description": "sergey-group1/comsol-multiphysics \u2014 Comsol Multiphysics: multiphysics simulation platform for Windows 10/11, with finite element analysis, coupled physics interfaces, CAD import and parametric sweeps for engineering research and product design teams.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "comsol-multiphysics",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 5740,
+ "slug": "sergey-group1-comsol-multiphysics",
+ "source": "github-search:physics language:rust stars:>25",
+ "stars": 32,
+ "system": "Comsol Multiphysics: multiphysics simulation platform for Windows 10/11, with finite element analysis, coupled physics interfaces, CAD import and parametric swe",
+ "upstream": "https://github.com/sergey-group1/comsol-multiphysics",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

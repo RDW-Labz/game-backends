@@ -1,11 +1,11 @@
 # game-backends — catalogue
 
-_Generated 2026-11-29 05:14 UTC · 2044 entries · 530 vendored, 1514 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-29 05:30 UTC · 2045 entries · 530 vendored, 1515 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 837 | 207 | 630 |
-| [physics](#physics) — Physics | 250 | 58 | 192 |
+| [physics](#physics) — Physics | 251 | 58 | 193 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
@@ -860,7 +860,7 @@ _Generated 2026-11-29 05:14 UTC · 2044 entries · 530 vendored, 1514 reference-
 
 ## physics
 
-**Physics** — 250 entries
+**Physics** — 251 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -923,6 +923,7 @@ _Generated 2026-11-29 05:14 UTC · 2044 entries · 530 vendored, 1514 reference-
 | [collision2d](entries/physics/tarliton-collision2d/README.md) | A simple Go library for performing 2D collision detection based on sat-js | go | MIT | reference | [Tarliton/collision2d](https://github.com/Tarliton/collision2d) @ `2023-04-16 (branch tip at catalogue time)` |
 | [CompactNSearch](entries/physics/interactivecomputergraphics-compactnsearch/README.md) | A C++ library to compute neighborhood information for point clouds within a fixed radius. Suitable for many applications, e.g. neighborhood search for SPH fluid | c++ | MIT | reference | [InteractiveComputerGraphics/CompactNSearch](https://github.com/InteractiveComputerGraphics/CompactNSearch) @ `2026-09-01 (branch tip at catalogue time)` |
 | [ComposePhysicsLayout](entries/physics/klassenkonstantin-composephysicslayout/README.md) | A custom Compose layout backed by a physics engine | kotlin | unknown | reference | [KlassenKonstantin/ComposePhysicsLayout](https://github.com/KlassenKonstantin/ComposePhysicsLayout) @ `2023-05-14 (branch tip at catalogue time)` |
+| [comsol-multiphysics](entries/physics/sergey-group1-comsol-multiphysics/README.md) | Comsol Multiphysics: multiphysics simulation platform for Windows 10/11, with finite element analysis, coupled physics interfaces, CAD import and parametric swe | rust | CC-BY-SA-4.0 | reference | [sergey-group1/comsol-multiphysics](https://github.com/sergey-group1/comsol-multiphysics) @ `9e3d5c80555c` |
 | [confetti](entries/physics/jinatonic-confetti/README.md) | An Android particle system library for displaying confetti! | java | Apache-2.0 | vendored | [jinatonic/confetti](https://github.com/jinatonic/confetti) @ `db8a475f7716` |
 | [crashcat](entries/physics/isaac-mason-crashcat/README.md) | physics engine for javascript, built for games, simulations, and creative websites | typescript | MIT | reference | [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat) @ `2026-10-30 (branch tip at catalogue time)` |
 | [csgrs](entries/physics/timschmidt-csgrs/README.md) | Multi-modal exact geometric computation CAD/CAM kernel in Rust | rust | MIT | reference | [timschmidt/csgrs](https://github.com/timschmidt/csgrs) @ `939eee5e17c6` |
