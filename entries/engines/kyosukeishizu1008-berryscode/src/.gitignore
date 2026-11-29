@@ -1,0 +1,65 @@
+# Rust
+/target
+**/*.rs.bk
+*.pdb
+.cargo/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude
+CLAUDE.md
+*.swo
+*~
+
+# Grant / funding application drafts (private, not for public repo)
+nlnet-application-draft.md
+nlnet-prompts.md
+awesome-foundation-application.md
+futo-grant-application.md
+cloud-credits-applications.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+*.log
+/tmp
+*.tmp
+
+# Build outputs
+/dist
+/build
+*.wasm
+*.js.map
+
+# Release artifacts (uploaded to GitHub Releases instead of being tracked)
+/BerryCode-*.dmg
+/BerryCode.app/
+
+# Claude Code per-session files
+.claude/
+
+# Dependencies
+node_modules/
+
+# Temporary files
+.berrycode/
+.berrycode.input.history
+
+# Editor-staged preview assets (copied here at runtime by the 3D preview /
+# scene editor so Bevy's AssetServer can resolve them). Regenerated as
+# needed; not source.
+berrycode/assets/_preview/
+
+# Berry API
+berry_api/target/
+
+# Strategy (internal)
+strategy/
+
+# Deprecated
+src-tauri/

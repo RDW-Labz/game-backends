@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-11-28 23:54 UTC · 2042 entries · 529 vendored, 1513 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-29 00:10 UTC · 2043 entries · 530 vendored, 1513 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 835 | 206 | 629 |
+| [engines](#engines) — Game engines and engine subsystems | 836 | 207 | 629 |
 | [physics](#physics) — Physics | 250 | 58 | 192 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
@@ -16,7 +16,7 @@ _Generated 2026-11-28 23:54 UTC · 2042 entries · 529 vendored, 1513 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 835 entries
+**Game engines and engine subsystems** — 836 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -76,6 +76,7 @@ _Generated 2026-11-28 23:54 UTC · 2042 entries · 529 vendored, 1513 reference-
 | [bang](entries/engines/isadorasophia-bang/README.md) | Entity Component System (ECS) framework made in C#. | c# | MIT | reference | [isadorasophia/bang](https://github.com/isadorasophia/bang) @ `2026-11-10 (branch tip at catalogue time)` |
 | [bardic](entries/engines/katelouie-bardic/README.md) | A Python-first interactive fiction engine and authoring system. Frontend-agnostic and portable. | python | MIT | reference | [katelouie/bardic](https://github.com/katelouie/bardic) @ `2026-05-22 (branch tip at catalogue time)` |
 | [becsy](entries/engines/lastolivegames-becsy/README.md) | A multithreaded Entity Component System (ECS) for TypeScript and JavaScript, inspired by ECSY and bitecs. | typescript | MIT | reference | [LastOliveGames/becsy](https://github.com/LastOliveGames/becsy) @ `2026-10-02 (branch tip at catalogue time)` |
+| [berryscode](entries/engines/kyosukeishizu1008-berryscode/README.md) | Native IDE for the Bevy game engine, built in Bevy + Rust. Scene editor, ECS inspector, AI agent, mobile build, Godot project read-only viewer. | rust | MIT | vendored | [KyosukeIshizu1008/berryscode](https://github.com/KyosukeIshizu1008/berryscode) @ `91ec5c98772b` |
 | [better-terrain](entries/engines/portponky-better-terrain/README.md) | Terrain plugin for Godot 4 | gdscript | Unlicense | reference | [Portponky/better-terrain](https://github.com/Portponky/better-terrain) @ `2026-02-09 (branch tip at catalogue time)` |
 | [Bevy](entries/engines/bevy/README.md) | ECS-first engine: schedules, asset pipeline, render graph | rust | Apache-2.0 | reference | [bevyengine/bevy](https://github.com/bevyengine/bevy) @ `7ea4827e16d5` |
 | [bevy-cheatbook](entries/engines/bevy-cheatbook-bevy-cheatbook/README.md) | Unofficial Reference Book for the Bevy Game Engine | rust | unknown | reference | [bevy-cheatbook/bevy-cheatbook](https://github.com/bevy-cheatbook/bevy-cheatbook) @ `2025-12-03 (branch tip at catalogue time)` |

@@ -4236,3 +4236,6 @@ One line per 15-minute extension tick, newest last.
 - **2026-11-28 23:38 UTC** — tick 1173: +0 screened, +0 reference, 60 skipped, catalogue=2042
 
 - **2026-11-28 23:54 UTC** — tick 1174: +0 screened, +0 reference, 60 skipped, catalogue=2042
+
+- **2026-11-29 00:10 UTC** — tick 1175: +1 screened, +0 reference, 49 skipped, catalogue=2043
+  - added engines/kyosukeishizu1008-berryscode (MIT, vendored)

@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-29T00:10:40Z",
+ "category": "engines",
+ "commit": "91ec5c98772b",
+ "delivery": "vendored",
+ "description": "KyosukeIshizu1008/berryscode \u2014 Native IDE for the Bevy game engine, built in Bevy + Rust. Scene editor, ECS inspector, AI agent, mobile build, Godot project read-only viewer.",
+ "language": "rust",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "berryscode",
+ "size_bytes": 3705107,
+ "slug": "kyosukeishizu1008-berryscode",
+ "source": "github-search:game engine language:rust stars:>40",
+ "stars": 154,
+ "system": "Native IDE for the Bevy game engine, built in Bevy + Rust. Scene editor, ECS inspector, AI agent, mobile build, Godot project read-only viewer.",
+ "upstream": "https://github.com/KyosukeIshizu1008/berryscode",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
