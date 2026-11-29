@@ -1,11 +1,11 @@
 # game-backends — catalogue
 
-_Generated 2026-11-29 20:10 UTC · 2046 entries · 531 vendored, 1515 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-29 20:26 UTC · 2047 entries · 531 vendored, 1516 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 837 | 207 | 630 |
-| [physics](#physics) — Physics | 251 | 58 | 193 |
+| [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
@@ -860,7 +860,7 @@ _Generated 2026-11-29 20:10 UTC · 2046 entries · 531 vendored, 1515 reference-
 
 ## physics
 
-**Physics** — 251 entries
+**Physics** — 252 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1014,6 +1014,7 @@ _Generated 2026-11-29 20:10 UTC · 2046 entries · 531 vendored, 1515 reference-
 | [numbat](entries/physics/sharkdp-numbat/README.md) | A statically typed programming language for scientific computations with first class support for physical dimensions and units | rust | Apache-2.0 | vendored | [sharkdp/numbat](https://github.com/sharkdp/numbat) @ `e8abf32b975f` |
 | [numerica](entries/physics/symbolica-dev-numerica/README.md) | Numerica is an open-source mathematics library for Rust, that provides high-performance number types, such as error-tracking floats and finite field elements. | rust | MIT | vendored | [symbolica-dev/numerica](https://github.com/symbolica-dev/numerica) @ `0b7b2b8991a3` |
 | [NVIDIA PhysX](entries/physics/physx/README.md) | GPU/CPU 3D rigid body, cloth, particles, vehicles | c++ | BSD-3-Clause | reference | [NVIDIA-Omniverse/PhysX](https://github.com/NVIDIA-Omniverse/PhysX) @ `7d6f6ac8b83e` |
+| [nvidia-omniverse-create](entries/physics/north-cli55-nvidia-omniverse-create/README.md) | Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assis | rust | CC-BY-SA-4.0 | reference | [north-cli55/nvidia-omniverse-create](https://github.com/north-cli55/nvidia-omniverse-create) @ `5573a433d980` |
 | [Oimo.js](entries/physics/lo-th-oimo-js/README.md) | Lightweight 3d physics engine for javascript | javascript | MIT | reference | [lo-th/Oimo.js](https://github.com/lo-th/Oimo.js) @ `2021-07-08 (branch tip at catalogue time)` |
 | [OimoPhysics](entries/physics/saharan-oimophysics/README.md) | A cross-platform 3D physics engine | javascript | MIT | reference | [saharan/OimoPhysics](https://github.com/saharan/OimoPhysics) @ `2025-05-18 (branch tip at catalogue time)` |
 | [OpenBSE](entries/physics/bbrannon4-openbse/README.md) | Open-source building energy simulation engine — modern architecture, validated physics, built for programmatic and AI-assisted workflows. | rust | AGPL-3.0 | reference | [bbrannon4/OpenBSE](https://github.com/bbrannon4/OpenBSE) @ `2026-11-20 (branch tip at catalogue time)` |

@@ -4392,3 +4392,6 @@ One line per 15-minute extension tick, newest last.
 - **2026-11-29 19:54 UTC** — tick 1249: +0 screened, +0 reference, 60 skipped, catalogue=2046
 
 - **2026-11-29 20:10 UTC** — tick 1250: +0 screened, +0 reference, 48 skipped, catalogue=2046
+
+- **2026-11-29 20:26 UTC** — tick 1251: +1 screened, +0 reference, 59 skipped, catalogue=2047
+  - added physics/north-cli55-nvidia-omniverse-create (CC-BY-SA-4.0, reference)

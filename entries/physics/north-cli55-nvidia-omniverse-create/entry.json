@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-29T20:26:37Z",
+ "category": "physics",
+ "commit": "5573a433d980",
+ "delivery": "reference",
+ "description": "north-cli55/nvidia-omniverse-create \u2014 Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assisted extension building for 3D artists and designers.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "nvidia-omniverse-create",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 7650,
+ "slug": "north-cli55-nvidia-omniverse-create",
+ "source": "github-search:physics language:rust stars:>25",
+ "stars": 73,
+ "system": "Nvidia Omniverse Create: real-time 3D scene composition tool for Windows 10/11, with USD-based scene assembly, physics simulation, RTX path tracing and AI-assis",
+ "upstream": "https://github.com/north-cli55/nvidia-omniverse-create",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
