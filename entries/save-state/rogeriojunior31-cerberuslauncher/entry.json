@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-29T12:26:36Z",
+ "category": "save-state",
+ "commit": "b5221c6d97ee",
+ "delivery": "vendored",
+ "description": "rogeriojunior31/CerberusLauncher \u2014 Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, optional one-click PC recomps (Zelda 64: Recompiled, Ship of Harkinian and 2,000+ more) with Easy Setup, mods, save backups, RetroArch classics and Big Picture Mode. Built in Rust with Tauri + Leptos.",
+ "language": "rust",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "CerberusLauncher",
+ "size_bytes": 3436783,
+ "slug": "rogeriojunior31-cerberuslauncher",
+ "source": "github-search:save game library stars:>10",
+ "stars": 13,
+ "system": "Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, optional o",
+ "upstream": "https://github.com/rogeriojunior31/CerberusLauncher",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

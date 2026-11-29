@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-11-29 12:10 UTC · 2045 entries · 530 vendored, 1515 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-29 12:26 UTC · 2046 entries · 531 vendored, 1515 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generated 2026-11-29 12:10 UTC · 2045 entries · 530 vendored, 1515 reference-
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
 | [netcode](#netcode) — Networking / netcode | 170 | 47 | 123 |
-| [save-state](#save-state) — Save / state systems | 117 | 36 | 81 |
+| [save-state](#save-state) — Save / state systems | 118 | 37 | 81 |
 | [procgen](#procgen) — Procedural generation | 147 | 37 | 110 |
 
 
@@ -1839,7 +1839,7 @@ _Generated 2026-11-29 12:10 UTC · 2045 entries · 530 vendored, 1515 reference-
 
 ## save-state
 
-**Save / state systems** — 117 entries
+**Save / state systems** — 118 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1856,6 +1856,7 @@ _Generated 2026-11-29 12:10 UTC · 2045 entries · 530 vendored, 1515 reference-
 | [capnproto](entries/save-state/capnproto-capnproto/README.md) | Cap'n Proto serialization/RPC system - core tools and C++ library | c++ | MIT | vendored | [capnproto/capnproto](https://github.com/capnproto/capnproto) @ `5f160ba386e6` |
 | [cardano-serialization-lib](entries/save-state/emurgo-cardano-serialization-lib/README.md) | This is a library, written in Rust, for serialization & deserialization of data structures used in Cardano's Haskell implementation of Alonzo along with useful  | rust | MIT | vendored | [Emurgo/cardano-serialization-lib](https://github.com/Emurgo/cardano-serialization-lib) @ `6b4253814f18` |
 | [cbor](entries/save-state/2tvenom-cbor/README.md) | Golang library for working with cbor binary format | go | WTFPL | reference | [2tvenom/cbor](https://github.com/2tvenom/cbor) @ `2018-02-09 (branch tip at catalogue time)` |
+| [CerberusLauncher](entries/save-state/rogeriojunior31-cerberuslauncher/README.md) | Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, optional o | rust | MIT | vendored | [rogeriojunior31/CerberusLauncher](https://github.com/rogeriojunior31/CerberusLauncher) @ `b5221c6d97ee` |
 | [cereal](entries/save-state/cereal/README.md) | C++11 serialization: JSON/binary/XML archives, versioning | c++ | BSD-3-Clause | vendored | [USCiLab/cereal](https://github.com/USCiLab/cereal) @ `22a1b369f39b` |
 | [Chronicle-Wire](entries/save-state/openhft-chronicle-wire/README.md) | A Low Garbage Java Serialisation Library that supports multiple formats | java | Apache-2.0 | reference | [OpenHFT/Chronicle-Wire](https://github.com/OpenHFT/Chronicle-Wire) @ `2026-11-22 (branch tip at catalogue time)` |
 | [cista](entries/save-state/felixguendling-cista/README.md) | Cista is a simple, high-performance, zero-copy C++ serialization & reflection library. | c++ | MIT | reference | [felixguendling/cista](https://github.com/felixguendling/cista) @ `2026-11-06 (branch tip at catalogue time)` |
