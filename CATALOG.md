@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-11-29 01:14 UTC · 2043 entries · 530 vendored, 1513 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-29 01:30 UTC · 2044 entries · 530 vendored, 1514 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 836 | 207 | 629 |
+| [engines](#engines) — Game engines and engine subsystems | 837 | 207 | 630 |
 | [physics](#physics) — Physics | 250 | 58 | 192 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
@@ -16,7 +16,7 @@ _Generated 2026-11-29 01:14 UTC · 2043 entries · 530 vendored, 1513 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 836 entries
+**Game engines and engine subsystems** — 837 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -546,6 +546,7 @@ _Generated 2026-11-29 01:14 UTC · 2043 entries · 530 vendored, 1513 reference-
 | [OpenCiv3](entries/engines/c7-game-openciv3/README.md) | OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C#, with ca | c# | MIT | reference | [C7-Game/OpenCiv3](https://github.com/C7-Game/OpenCiv3) @ `2026-11-16 (branch tip at catalogue time)` |
 | [OpenEnroth](entries/engines/openenroth-openenroth/README.md) | Open reimplementation of Might and Magic 6 7 8 game engine | c++ | LGPL-3.0 | reference | [OpenEnroth/OpenEnroth](https://github.com/OpenEnroth/OpenEnroth) @ `2026-11-24 (branch tip at catalogue time)` |
 | [openfootmanager](entries/engines/openfootmanager-openfootmanager/README.md) | An open source soccer/football manager game | rust | GPL-3.0 | reference | [openfootmanager/openfootmanager](https://github.com/openfootmanager/openfootmanager) @ `2026-11-18 (branch tip at catalogue time)` |
+| [opengame](entries/engines/nexu-io-opengame/README.md) | The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full | typescript | Apache-2.0 | reference | [nexu-io/opengame](https://github.com/nexu-io/opengame) @ `1e7508f5cab5` |
 | [OpenGameAgent](entries/engines/ericsun0218-opengameagent/README.md) | MIT-licensed TypeScript runtime for AI-native game characters and worlds, with durable state, reliable actions, memory, tools, and Unity, Godot, and Unreal Engi | typescript | MIT | vendored | [EricSun0218/OpenGameAgent](https://github.com/EricSun0218/OpenGameAgent) @ `06294f101b5d` |
 | [OpenKh](entries/engines/openkh-openkh/README.md) | Kingdom Hearts libraries, tools, game engine and documentation | c# | Apache-2.0 | reference | [OpenKH/OpenKh](https://github.com/OpenKH/OpenKh) @ `2026-11-15 (branch tip at catalogue time)` |
 | [openmw](entries/engines/openmw-openmw/README.md) | OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/op | c++ | GPL-3.0 | reference | [OpenMW/openmw](https://github.com/OpenMW/openmw) @ `77eec0471802` |

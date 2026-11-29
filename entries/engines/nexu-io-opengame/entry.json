@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-29T01:30:43Z",
+ "category": "engines",
+ "commit": "1e7508f5cab5",
+ "delivery": "reference",
+ "description": "nexu-io/opengame \u2014 The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+ "language": "typescript",
+ "license": "Apache-2.0",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "opengame",
+ "reference_reason": "size gate: 69 MB",
+ "size_bytes": 72962328,
+ "slug": "nexu-io-opengame",
+ "source": "github-search:topic:game-engine stars:>30",
+ "stars": 2990,
+ "system": "The Super Game Agent \u2014 the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full",
+ "upstream": "https://github.com/nexu-io/opengame",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

@@ -4247,3 +4247,6 @@ One line per 15-minute extension tick, newest last.
 - **2026-11-29 00:58 UTC** — tick 1178: +0 screened, +0 reference, 57 skipped, catalogue=2043
 
 - **2026-11-29 01:14 UTC** — tick 1179: +0 screened, +0 reference, 60 skipped, catalogue=2043
+
+- **2026-11-29 01:30 UTC** — tick 1180: +1 screened, +0 reference, 59 skipped, catalogue=2044
+  - added engines/nexu-io-opengame (Apache-2.0, reference)
