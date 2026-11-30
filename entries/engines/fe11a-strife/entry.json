@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-30T23:38:38Z",
+ "category": "engines",
+ "commit": "0f78ff58f948",
+ "delivery": "vendored",
+ "description": "fe11a/strife \u2014 a simple 2d game framework",
+ "language": "go",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "strife",
+ "size_bytes": 48058,
+ "slug": "fe11a-strife",
+ "source": "github-search:2d game framework stars:>40",
+ "stars": 253,
+ "system": "a simple 2d game framework",
+ "upstream": "https://github.com/fe11a/strife",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
