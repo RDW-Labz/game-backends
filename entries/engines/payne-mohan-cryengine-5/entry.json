@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-30T21:14:38Z",
+ "category": "engines",
+ "commit": "b1b4f31dc00d",
+ "delivery": "reference",
+ "description": "payne-mohan/cryengine-5 \u2014 Cryengine 5: real-time game engine and editor for Windows 10/11, with C++ and Lua scripting, physically based rendering, entity component system and visual flow graph for AAA and indie game developers.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "cryengine-5",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 5436,
+ "slug": "payne-mohan-cryengine-5",
+ "source": "github-search:game engine language:rust stars:>40",
+ "stars": 160,
+ "system": "Cryengine 5: real-time game engine and editor for Windows 10/11, with C++ and Lua scripting, physically based rendering, entity component system and visual flow",
+ "upstream": "https://github.com/payne-mohan/cryengine-5",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

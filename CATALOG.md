@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-11-30 20:58 UTC · 2049 entries · 532 vendored, 1517 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-30 21:14 UTC · 2050 entries · 532 vendored, 1518 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 838 | 208 | 630 |
+| [engines](#engines) — Game engines and engine subsystems | 839 | 208 | 631 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-11-30 20:58 UTC · 2049 entries · 532 vendored, 1517 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 838 entries
+**Game engines and engine subsystems** — 839 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -181,6 +181,7 @@ _Generated 2026-11-30 20:58 UTC · 2049 entries · 532 vendored, 1517 reference-
 | [Crafty](entries/engines/craftyjs-crafty/README.md) | JavaScript Game Engine | javascript | MIT | reference | [craftyjs/Crafty](https://github.com/craftyjs/Crafty) @ `2023-11-04 (branch tip at catalogue time)` |
 | [crossbow](entries/engines/dodorare-crossbow/README.md) | Cross-Platform build tools and toolkit for games and game engines written in Rust! 🦀 | rust | Apache-2.0 | reference | [dodorare/crossbow](https://github.com/dodorare/crossbow) @ `2026-11-16 (branch tip at catalogue time)` |
 | [crown](entries/engines/crownengine-crown/README.md) | A complete and cross-platform game engine designed for flexibility, performance and fast iteration. | c++ | unknown | reference | [crownengine/crown](https://github.com/crownengine/crown) @ `2026-11-15 (branch tip at catalogue time)` |
+| [cryengine-5](entries/engines/payne-mohan-cryengine-5/README.md) | Cryengine 5: real-time game engine and editor for Windows 10/11, with C++ and Lua scripting, physically based rendering, entity component system and visual flow | rust | CC-BY-SA-4.0 | reference | [payne-mohan/cryengine-5](https://github.com/payne-mohan/cryengine-5) @ `b1b4f31dc00d` |
 | [ct-js](entries/engines/ct-js-ct-js/README.md) | Ct.js is a desktop game engine that makes learning programming fun and game development easy by its visual editors and well-documented code library | typescript | MIT | reference | [ct-js/ct-js](https://github.com/ct-js/ct-js) @ `2026-05-23 (branch tip at catalogue time)` |
 | [CubbyFlow](entries/engines/utilforever-cubbyflow/README.md) | Voxel-based fluid simulation engine for computer games | c++ | MIT | reference | [utilForever/CubbyFlow](https://github.com/utilForever/CubbyFlow) @ `2026-11-06 (branch tip at catalogue time)` |
 | [cubiquity](entries/engines/davidwilliams81-cubiquity/README.md) | Cubiquity is an experimental micro-voxel engine written in C++ and released into the public domain. | c++ | CC0-1.0 | reference | [DavidWilliams81/cubiquity](https://github.com/DavidWilliams81/cubiquity) @ `2026-07-17 (branch tip at catalogue time)` |
