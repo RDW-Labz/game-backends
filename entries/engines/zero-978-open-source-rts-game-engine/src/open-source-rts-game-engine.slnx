@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="open-source-rts-game-engine.Game/open-source-rts-game-engine.Game.csproj" />
+  <Project Path="open-source-rts-game-engine.Launcher/open-source-rts-game-engine.Launcher.csproj" />
+  <Project Path="open-source-rts-game-engine.Mods.Cnc/open-source-rts-game-engine.Mods.Cnc.csproj" />
+  <Project Path="open-source-rts-game-engine.Mods.Common/open-source-rts-game-engine.Mods.Common.csproj" />
+  <Project Path="open-source-rts-game-engine.Mods.D2k/open-source-rts-game-engine.Mods.D2k.csproj" />
+  <Project Path="open-source-rts-game-engine.Platforms.Default/open-source-rts-game-engine.Platforms.Default.csproj" />
+  <Project Path="open-source-rts-game-engine.Server/open-source-rts-game-engine.Server.csproj" />
+  <Project Path="open-source-rts-game-engine.Test/open-source-rts-game-engine.Test.csproj" />
+  <Project Path="open-source-rts-game-engine.Utility/open-source-rts-game-engine.Utility.csproj" />
+  <Project Path="open-source-rts-game-engine.WindowsLauncher/open-source-rts-game-engine.WindowsLauncher.csproj">
+    <Build Project="false" />
+  </Project>
+</Solution>

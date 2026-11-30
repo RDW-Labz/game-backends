@@ -1,0 +1,9 @@
+{
+  "name": "open-source-rts-game-engine"
+, "files": [ { "git": 1 } ]
+, "build": {
+  "directory": "."
+  , "build": "make all"
+  , "clean": "make clean"
+  }
+}

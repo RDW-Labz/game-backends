@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-11-30 06:34 UTC · 2047 entries · 531 vendored, 1516 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-30 06:50 UTC · 2048 entries · 532 vendored, 1516 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 837 | 207 | 630 |
+| [engines](#engines) — Game engines and engine subsystems | 838 | 208 | 630 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
@@ -16,7 +16,7 @@ _Generated 2026-11-30 06:34 UTC · 2047 entries · 531 vendored, 1516 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 837 entries
+**Game engines and engine subsystems** — 838 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -539,6 +539,7 @@ _Generated 2026-11-30 06:34 UTC · 2047 entries · 531 vendored, 1516 reference-
 | [omath](entries/engines/orange-cpp-omath/README.md) | Cross-platform modern general purpose game/mods/cheats development framework written in C++23. | c++ | Zlib | reference | [orange-cpp/omath](https://github.com/orange-cpp/omath) @ `2026-11-19 (branch tip at catalogue time)` |
 | [Open 3D Engine (O3DE)](entries/engines/o3de/README.md) | AAA engine: ECS, gems, asset processor, multiplayer | c++ | Apache-2.0 | reference | [o3de/o3de](https://github.com/o3de/o3de) @ `32d6eddc51f9` |
 | [open-source-hands](entries/engines/abouchedidxcode-open-source-hands/README.md) | Make webcam hand games in the browser, or point your coding agent here and have it make one. MediaPipe hand tracking + a gesture engine + a starter game + a pla | typescript | MIT | reference | [abouchedidxcode/open-source-hands](https://github.com/abouchedidxcode/open-source-hands) @ `2026-11-03 (branch tip at catalogue time)` |
+| [open-source-rts-game-engine](entries/engines/zero-978-open-source-rts-game-engine/README.md) | Free open-source RTS game engine for Windows featuring classic Command & Conquer, Red Alert and Dune 2000 gameplay. | c# | MIT | vendored | [Zero-978/open-source-rts-game-engine](https://github.com/Zero-978/open-source-rts-game-engine) @ `5df0e08a14f6` |
 | [open_spiel — core](entries/engines/open-spiel-core/README.md) | engine core / runtime shell (main loop, scene or ECS plumbing) | py | Apache-2.0 | vendored | [google-deepmind/open_spiel](https://github.com/google-deepmind/open_spiel) @ `3c53616` |
 | [openage](entries/engines/sfttech-openage/README.md) | Clone of the Age of Empires II engine 🚀  | python | unknown | reference | [SFTtech/openage](https://github.com/SFTtech/openage) @ `2026-11-22 (branch tip at catalogue time)` |
 | [OpenAI-Unity](entries/engines/srcnalt-openai-unity/README.md) | An unofficial OpenAI Unity Package that aims to help you use OpenAI API directly in Unity Game engine. | c# | MIT | reference | [srcnalt/OpenAI-Unity](https://github.com/srcnalt/OpenAI-Unity) @ `2024-11-27 (branch tip at catalogue time)` |

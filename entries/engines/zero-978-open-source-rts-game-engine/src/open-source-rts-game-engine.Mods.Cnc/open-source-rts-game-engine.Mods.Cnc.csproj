@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<IsPublishable Condition="'$(CopyCncDll)' == 'False'">false</IsPublishable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\open-source-rts-game-engine.Game\open-source-rts-game-engine.Game.csproj">
+			<Private>False</Private>
+		</ProjectReference>
+		<ProjectReference Include="..\open-source-rts-game-engine.Mods.Common\open-source-rts-game-engine.Mods.Common.csproj">
+			<Private>False</Private>
+		</ProjectReference>
+	</ItemGroup>
+</Project>

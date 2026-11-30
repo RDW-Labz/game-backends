@@ -4471,3 +4471,6 @@ One line per 15-minute extension tick, newest last.
 - **2026-11-30 06:18 UTC** — tick 1288: +0 screened, +0 reference, 50 skipped, catalogue=2047
 
 - **2026-11-30 06:34 UTC** — tick 1289: +0 screened, +0 reference, 53 skipped, catalogue=2047
+
+- **2026-11-30 06:50 UTC** — tick 1290: +1 screened, +0 reference, 59 skipped, catalogue=2048
+  - added engines/zero-978-open-source-rts-game-engine (MIT, vendored)

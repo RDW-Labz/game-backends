@@ -1,0 +1,9 @@
+{
+	"recommendations": [
+		"ms-dotnettools.csharp",
+		"open-source-rts-game-engine.oraide-vscode",
+		"open-source-rts-game-engine.vscode-open-source-rts-game-engine-lua",
+		"EditorConfig.EditorConfig",
+		"macabeus.vscode-fluent",
+	]
+}

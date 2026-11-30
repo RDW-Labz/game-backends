@@ -1,0 +1,35 @@
+[[actions]]
+os = "windows"
+name = "Red Alert"
+path = "RedAlert.exe"
+scope = "profile:me"
+
+[[actions]]
+os = "windows"
+name = "Dune 2000"
+path = "Dune2000.exe"
+scope = "profile:me"
+
+[[actions]]
+os = "windows"
+name = "Tiberian Dawn"
+path = "TiberianDawn.exe"
+scope = "profile:me"
+
+[[actions]]
+os = "linux"
+name = "Red Alert"
+path = "open-source-rts-game-engine-Red-Alert-x86_64.AppImage"
+scope = "profile:me"
+
+[[actions]]
+os = "linux"
+name = "Dune 2000"
+path = "open-source-rts-game-engine-Dune-2000-x86_64.AppImage"
+scope = "profile:me"
+
+[[actions]]
+os = "linux"
+name = "Tiberian Dawn"
+path = "open-source-rts-game-engine-Tiberian-Dawn-x86_64.AppImage"
+scope = "profile:me"

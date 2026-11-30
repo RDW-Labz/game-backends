@@ -1,0 +1,8 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<ItemGroup>
+		<ProjectReference Include="..\open-source-rts-game-engine.Game\open-source-rts-game-engine.Game.csproj" />
+		<PackageReference Include="open-source-rts-game-engine-Freetype6" Version="1.0.12 " />
+		<PackageReference Include="open-source-rts-game-engine-OpenAL-CS" Version="1.0.23 " />
+		<PackageReference Include="open-source-rts-game-engine-SDL2-CS" Version="1.0.44" />
+	</ItemGroup>
+</Project>

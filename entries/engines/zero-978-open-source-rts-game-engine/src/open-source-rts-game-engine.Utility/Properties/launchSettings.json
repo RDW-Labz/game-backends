@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "open-source-rts-game-engine.Utility": {
+      "commandName": "Project",
+      "commandLineArgs": "all --docs {DEV_VERSION}",
+      "environmentVariables": {
+        "ENGINE_DIR": ".."
+      }
+    }
+  }
+}

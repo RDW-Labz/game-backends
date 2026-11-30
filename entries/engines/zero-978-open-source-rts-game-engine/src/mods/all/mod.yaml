@@ -1,0 +1,35 @@
+Metadata:
+	Title: All mods
+	Version: {DEV_VERSION}
+	Hidden: true
+
+FileSystem: DefaultFileSystem
+	Packages:
+		^EngineDir
+
+Cursors:
+
+Chrome:
+
+Assemblies: open-source-rts-game-engine.Mods.Common.dll, open-source-rts-game-engine.Mods.Cnc.dll, open-source-rts-game-engine.Mods.D2k.dll
+
+ChromeLayout:
+
+Notifications:
+
+LoadScreen: BlankLoadScreen
+
+ChromeMetrics:
+
+Fonts:
+
+SoundFormats:
+
+SpriteFormats:
+
+TerrainFormat: DefaultTerrain
+
+SpriteSequenceFormat: DefaultSpriteSequence
+
+DiscordService:
+	ApplicationId: 699222659766026240

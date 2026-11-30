@@ -1,0 +1,10 @@
+#!/bin/sh
+set -o errexit || exit $?
+
+cd "{GAME_INSTALL_DIR}"
+
+if test -f "open-source-rts-game-engine.Server"; then
+	./open-source-rts-game-engine.Server Game.Mod={MODID} "$@"
+else
+	dotnet open-source-rts-game-engine.Server.dll Game.Mod={MODID} "$@"
+fi

@@ -1,0 +1,7 @@
+#!/bin/sh
+set -o errexit || exit $?
+
+# open-source-rts-game-engine.Utility relies on keeping the original working directory, so don't change directory
+LAUNCHER=$(readlink -f "${0}")
+HERE=$(dirname "${LAUNCHER}")
+"${HERE}/../lib/open-source-rts-game-engine/open-source-rts-game-engine.Utility" {MODID} "$@"

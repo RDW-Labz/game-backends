@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=open-source-rts-game-engine - {MODNAME}
+GenericName=Real Time Strategy Game
+GenericName[de]=Echtzeit-Strategiespiel
+Icon=open-source-rts-game-engine-{MODID}
+Exec=open-source-rts-game-engine-{MODID} %U
+Terminal=false
+Categories=Game;StrategyGame;
+StartupWMClass=open-source-rts-game-engine-{MODID}-{TAG}
+MimeType=x-scheme-handler/open-source-rts-game-engine-{MODID}-{TAG};x-scheme-handler/discord-{DISCORDAPPID};

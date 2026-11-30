@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<IsPublishable>false</IsPublishable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\open-source-rts-game-engine.Game\open-source-rts-game-engine.Game.csproj" />
+		<ProjectReference Include="..\open-source-rts-game-engine.Mods.Common\open-source-rts-game-engine.Mods.Common.csproj">
+			<Private>True</Private>
+		</ProjectReference>
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+		<PackageReference Include="NUnit" Version="4.3.2" />
+		<PackageReference Include="NUnit.Console" Version="3.19.0" />
+		<PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
+	</ItemGroup>
+</Project>
