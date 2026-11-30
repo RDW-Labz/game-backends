@@ -1,13 +1,13 @@
 # game-backends — catalogue
 
-_Generated 2026-11-30 14:02 UTC · 2048 entries · 532 vendored, 1516 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-11-30 14:19 UTC · 2049 entries · 532 vendored, 1517 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 838 | 208 | 630 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 184 | 59 | 125 |
-| [loot-economy](#loot-economy) — Loot / drop and economy rolls | 42 | 10 | 32 |
+| [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
 | [netcode](#netcode) — Networking / netcode | 170 | 47 | 123 |
 | [save-state](#save-state) — Save / state systems | 118 | 37 | 81 |
@@ -1311,7 +1311,7 @@ _Generated 2026-11-30 14:02 UTC · 2048 entries · 532 vendored, 1516 reference-
 
 ## loot-economy
 
-**Loot / drop and economy rolls** — 42 entries
+**Loot / drop and economy rolls** — 43 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1340,6 +1340,7 @@ _Generated 2026-11-30 14:02 UTC · 2048 entries · 532 vendored, 1516 reference-
 | [ltos](entries/loot-economy/gibbsly-ltos/README.md) | loot table output specification utility | mcfunction | Unlicense | reference | [gibbsly/ltos](https://github.com/gibbsly/ltos) @ `2026-05-25 (branch tip at catalogue time)` |
 | [mad-loot](entries/loot-economy/thatmadcap-mad-loot/README.md) | A FiveM customisable loot generation system for randomised rewards with adjustable tiers and chances, inspired by RuneScape drop tables. | lua | none | reference | [ThatMadCap/mad-loot](https://github.com/ThatMadCap/mad-loot) @ `428477eff43f` |
 | [Major-project-list](entries/loot-economy/manojkumarpatnaik-major-project-list/README.md) | A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divided into multiple categories, and each ca | n/a | MIT | vendored | [ManojKumarPatnaik/Major-project-list](https://github.com/ManojKumarPatnaik/Major-project-list) @ `1bc6f5724b21` |
+| [MineWorld](entries/loot-economy/yuema137-mineworld/README.md) | An open-source framework for persistent, modular, playable game worlds. Compose people, places and objects with installable systems, swap the rules (physics, ec | rust | MIT | reference | [yuema137/MineWorld](https://github.com/yuema137/MineWorld) @ `88b338a589aa` |
 | [Moonmission-NFT-Game](entries/loot-economy/chakra377-moonmission-nft-game/README.md) | Bulls & Bears is an on-chain token generation and staking ecosystem inspired by The Whales Game, built to explore asymmetric reward mechanics and market-driven  | solidity | unknown | reference | [chakra377/Moonmission-NFT-Game](https://github.com/chakra377/Moonmission-NFT-Game) @ `2025-10-23 (branch tip at catalogue time)` |
 | [openmu — Trade](entries/loot-economy/openmu-src-gamelogic-views-trade/README.md) | player trade/market views and pricing | c# | MIT | vendored | [MUnique/OpenMU](https://github.com/MUnique/OpenMU) @ `00f737374d07` |
 | [possible_treasure_maps](entries/loot-economy/possibleo-possible-treasure-maps/README.md) | A basic treasure map system for your server. It allows you to add Treasure maps items to your loot tables and players can then embark on a journey of going to f | lua | unknown | reference | [possibleo/possible_treasure_maps](https://github.com/possibleo/possible_treasure_maps) @ `2024-02-07 (branch tip at catalogue time)` |

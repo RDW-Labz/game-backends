@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-11-30T14:19:10Z",
+ "category": "loot-economy",
+ "commit": "88b338a589aa",
+ "delivery": "reference",
+ "description": "yuema137/MineWorld \u2014 An open-source framework for persistent, modular, playable game worlds. Compose people, places and objects with installable systems, swap the rules (physics, economy, social), the art style and the AI. The bundled caf\u00e9 town is one default composition, not the product.",
+ "language": "rust",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "MineWorld",
+ "reference_reason": "size gate: 19 MB",
+ "size_bytes": 20870867,
+ "slug": "yuema137-mineworld",
+ "source": "github-search:game economy simulation stars:>10",
+ "stars": 11,
+ "system": "An open-source framework for persistent, modular, playable game worlds. Compose people, places and objects with installable systems, swap the rules (physics, ec",
+ "upstream": "https://github.com/yuema137/MineWorld",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
