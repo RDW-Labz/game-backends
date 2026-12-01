@@ -1,0 +1,18 @@
+{
+ "added_at": "2026-12-01T11:54:47Z",
+ "category": "engines",
+ "commit": "2026-11-29 (branch tip at catalogue time)",
+ "delivery": "reference",
+ "description": "jadepixel6865/unreal-engine-vr-mod \u2014 Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereoscopic 3D",
+ "language": "c++",
+ "license": "MIT",
+ "license_verdict": "clean",
+ "name": "unreal-engine-vr-mod",
+ "reference_reason": "metadata-only row; licence per GitHub metadata (MIT)",
+ "slug": "jadepixel6865-unreal-engine-vr-mod",
+ "source": "github-search:game engine language:c++ stars:>80",
+ "stars": 1136,
+ "system": "Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereoscopic 3D",
+ "upstream": "https://github.com/jadepixel6865/unreal-engine-vr-mod",
+ "why": "Discovered by the 15-minute library tick (API metadata only, not deep-screened)."
+}

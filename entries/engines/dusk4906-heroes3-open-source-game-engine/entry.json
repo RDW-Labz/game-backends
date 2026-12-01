@@ -1,0 +1,18 @@
+{
+ "added_at": "2026-12-01T11:54:47Z",
+ "category": "engines",
+ "commit": "2026-11-29 (branch tip at catalogue time)",
+ "delivery": "reference",
+ "description": "Dusk4906/heroes3-open-source-game-engine \u2014 Free open-source Heroes of Might and Magic III game engine for Windows, Linux, macOS, Android and iOS.",
+ "language": "c++",
+ "license": "MIT",
+ "license_verdict": "clean",
+ "name": "heroes3-open-source-game-engine",
+ "reference_reason": "metadata-only row; licence per GitHub metadata (MIT)",
+ "slug": "dusk4906-heroes3-open-source-game-engine",
+ "source": "github-search:game engine language:c++ stars:>80",
+ "stars": 1132,
+ "system": "Free open-source Heroes of Might and Magic III game engine for Windows, Linux, macOS, Android and iOS.",
+ "upstream": "https://github.com/Dusk4906/heroes3-open-source-game-engine",
+ "why": "Discovered by the 15-minute library tick (API metadata only, not deep-screened)."
+}

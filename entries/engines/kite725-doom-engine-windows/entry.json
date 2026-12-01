@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-01T11:54:40Z",
+ "category": "engines",
+ "commit": "3d63888d6ecc",
+ "delivery": "reference",
+ "description": "Kite725/doom-engine-windows \u2014 Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
+ "language": "c++",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "doom-engine-windows",
+ "reference_reason": "size gate: 47 MB",
+ "size_bytes": 49895850,
+ "slug": "kite725-doom-engine-windows",
+ "source": "github-search:game engine language:c++ stars:>80",
+ "stars": 1176,
+ "system": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
+ "upstream": "https://github.com/Kite725/doom-engine-windows",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

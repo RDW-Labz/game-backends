@@ -4695,3 +4695,10 @@ One line per 15-minute extension tick, newest last.
 - **2026-12-01 11:22 UTC** — tick 1397: +0 screened, +0 reference, 60 skipped, catalogue=2053
 
 - **2026-12-01 11:38 UTC** — tick 1398: +0 screened, +0 reference, 60 skipped, catalogue=2053
+
+- **2026-12-01 11:54 UTC** — tick 1399: +2 screened, +3 reference, 55 skipped, catalogue=2058
+  - added engines/kite725-doom-engine-windows (MIT, reference)
+  - added engines/moth34342-openjk-star-wars-jedi-engine (MIT, reference)
+  - reference engines/wispbyte8777-unreal-engine-lua-modding-toolkit
+  - reference engines/jadepixel6865-unreal-engine-vr-mod
+  - reference engines/dusk4906-heroes3-open-source-game-engine

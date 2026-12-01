@@ -1,0 +1,18 @@
+{
+ "added_at": "2026-12-01T11:54:47Z",
+ "category": "engines",
+ "commit": "2026-11-29 (branch tip at catalogue time)",
+ "delivery": "reference",
+ "description": "Wispbyte8777/unreal-engine-lua-modding-toolkit \u2014 Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
+ "language": "c++",
+ "license": "MIT",
+ "license_verdict": "clean",
+ "name": "unreal-engine-lua-modding-toolkit",
+ "reference_reason": "metadata-only row; licence per GitHub metadata (MIT)",
+ "slug": "wispbyte8777-unreal-engine-lua-modding-toolkit",
+ "source": "github-search:game engine language:c++ stars:>80",
+ "stars": 1138,
+ "system": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
+ "upstream": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+ "why": "Discovered by the 15-minute library tick (API metadata only, not deep-screened)."
+}

@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-01 11:38 UTC · 2053 entries · 534 vendored, 1519 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-01 11:54 UTC · 2058 entries · 534 vendored, 1524 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 840 | 209 | 631 |
+| [engines](#engines) — Game engines and engine subsystems | 845 | 209 | 636 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-01 11:38 UTC · 2053 entries · 534 vendored, 1519 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 840 entries
+**Game engines and engine subsystems** — 845 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -202,6 +202,7 @@ _Generated 2026-12-01 11:38 UTC · 2053 entries · 534 vendored, 1519 reference-
 | [DLSS5oneclick](entries/engines/faisalkindi-dlss5oneclick/README.md) | One-click setup of the leaked DLSS 5 neural-rendering build for any DX11/DX12 game on RTX 20–50, with or without DLSS. ReShade + RenoDX add-on (or OptiScaler en | rust | MIT | vendored | [faisalkindi/DLSS5oneclick](https://github.com/faisalkindi/DLSS5oneclick) @ `19122547cc51` |
 | [dogfight-sandbox-hg2](entries/engines/harfang3d-dogfight-sandbox-hg2/README.md) | Air to air combat sandbox, created in Python 3 using the HARFANG 3D 2 framework. | python | GPL-3.0 | reference | [harfang3d/dogfight-sandbox-hg2](https://github.com/harfang3d/dogfight-sandbox-hg2) @ `2026-04-01 (branch tip at catalogue time)` |
 | [dominion-ecs-java](entries/engines/dominion-dev-dominion-ecs-java/README.md) | Insanely fast ECS (Entity Component System) for Java | java | MIT | vendored | [dominion-dev/dominion-ecs-java](https://github.com/dominion-dev/dominion-ecs-java) @ `e3c99d10ffcc` |
+| [doom-engine-windows](entries/engines/kite725-doom-engine-windows/README.md) | Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support. | c++ | MIT | reference | [Kite725/doom-engine-windows](https://github.com/Kite725/doom-engine-windows) @ `3d63888d6ecc` |
 | [DoonEngine](entries/engines/frozein-doonengine/README.md) | a voxel path-tracer | c | MIT | reference | [frozein/DoonEngine](https://github.com/frozein/DoonEngine) @ `2023-11-30 (branch tip at catalogue time)` |
 | [doriax](entries/engines/doriaxengine-doriax/README.md) | Game engine for 2D and 3D projects with entity component system (ECS) and data-oriented design | c++ | MIT | reference | [doriaxengine/doriax](https://github.com/doriaxengine/doriax) @ `2026-11-15 (branch tip at catalogue time)` |
 | [dragon-mud](entries/engines/bbuck-dragon-mud/README.md) | A text-based game engine written in Go and scripted with Lua. | go | none | reference | [bbuck/dragon-mud](https://github.com/bbuck/dragon-mud) @ `3e8c854b7aff` |
@@ -402,6 +403,7 @@ _Generated 2026-12-01 11:38 UTC · 2053 entries · 534 vendored, 1519 reference-
 | [HelloMarioFramework](entries/engines/hellofangaming-hellomarioframework/README.md) | Create your own 3D Mario game with Hello Mario Framework for Unity! | c# | MIT | reference | [HelloFangaming/HelloMarioFramework](https://github.com/HelloFangaming/HelloMarioFramework) @ `2025-11-11 (branch tip at catalogue time)` |
 | [HellSpawner](entries/engines/opendiablo2-hellspawner/README.md) | The OpenDiablo2 toolset | go | GPL-3.0 | reference | [OpenDiablo2/HellSpawner](https://github.com/OpenDiablo2/HellSpawner) @ `2023-01-16 (branch tip at catalogue time)` |
 | [hematite](entries/engines/pistondevelopers-hematite/README.md) | A simple Minecraft written in Rust with the Piston game engine | rust | MIT | reference | [PistonDevelopers/hematite](https://github.com/PistonDevelopers/hematite) @ `2026-10-11 (branch tip at catalogue time)` |
+| [heroes3-open-source-game-engine](entries/engines/dusk4906-heroes3-open-source-game-engine/README.md) | Free open-source Heroes of Might and Magic III game engine for Windows, Linux, macOS, Android and iOS. | c++ | MIT | reference | [Dusk4906/heroes3-open-source-game-engine](https://github.com/Dusk4906/heroes3-open-source-game-engine) @ `2026-11-29 (branch tip at catalogue time)` |
 | [hex-engine](entries/engines/suchipi-hex-engine/README.md) | A modern 2D game engine for the browser. | typescript | none | reference | [suchipi/hex-engine](https://github.com/suchipi/hex-engine) @ `17f41d6902c0` |
 | [HexaEngine](entries/engines/hexaengine-hexaengine/README.md) | The official repo of the HexaEngine game engine | c# | MIT | reference | [HexaEngine/HexaEngine](https://github.com/HexaEngine/HexaEngine) @ `2026-08-22 (branch tip at catalogue time)` |
 | [HIDDevices](entries/engines/devdecoder-hiddevices/README.md) | Cross-platform .NET Standard library for asynchronous controller input reading (e.g. gamepads, joysticks, etc.) | c# | Apache-2.0 | vendored | [DevDecoder/HIDDevices](https://github.com/DevDecoder/HIDDevices) @ `e2147a3e835f` |
@@ -550,6 +552,7 @@ _Generated 2026-12-01 11:38 UTC · 2053 entries · 534 vendored, 1519 reference-
 | [openfootmanager](entries/engines/openfootmanager-openfootmanager/README.md) | An open source soccer/football manager game | rust | GPL-3.0 | reference | [openfootmanager/openfootmanager](https://github.com/openfootmanager/openfootmanager) @ `2026-11-18 (branch tip at catalogue time)` |
 | [opengame](entries/engines/nexu-io-opengame/README.md) | The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full | typescript | Apache-2.0 | reference | [nexu-io/opengame](https://github.com/nexu-io/opengame) @ `1e7508f5cab5` |
 | [OpenGameAgent](entries/engines/ericsun0218-opengameagent/README.md) | MIT-licensed TypeScript runtime for AI-native game characters and worlds, with durable state, reliable actions, memory, tools, and Unity, Godot, and Unreal Engi | typescript | MIT | vendored | [EricSun0218/OpenGameAgent](https://github.com/EricSun0218/OpenGameAgent) @ `06294f101b5d` |
+| [openjk-star-wars-jedi-engine](entries/engines/moth34342-openjk-star-wars-jedi-engine/README.md) | Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Linux and macOS | c++ | MIT | reference | [Moth34342/openjk-star-wars-jedi-engine](https://github.com/Moth34342/openjk-star-wars-jedi-engine) @ `a0e334a3f20b` |
 | [OpenKh](entries/engines/openkh-openkh/README.md) | Kingdom Hearts libraries, tools, game engine and documentation | c# | Apache-2.0 | reference | [OpenKH/OpenKh](https://github.com/OpenKH/OpenKh) @ `2026-11-15 (branch tip at catalogue time)` |
 | [openmw](entries/engines/openmw-openmw/README.md) | OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/op | c++ | GPL-3.0 | reference | [OpenMW/openmw](https://github.com/OpenMW/openmw) @ `77eec0471802` |
 | [OpenRA](entries/engines/openra-openra/README.md) | Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Li | c# | GPL-3.0 | reference | [OpenRA/OpenRA](https://github.com/OpenRA/OpenRA) @ `2026-11-22 (branch tip at catalogue time)` |
@@ -780,6 +783,8 @@ _Generated 2026-12-01 11:38 UTC · 2053 entries · 534 vendored, 1519 reference-
 | [UnityTileMap](entries/engines/alexanderfast-unitytilemap/README.md) | A TileMap library for Unity written in C#. | c# | MIT | reference | [alexanderfast/UnityTileMap](https://github.com/alexanderfast/UnityTileMap) @ `2015-04-21 (branch tip at catalogue time)` |
 | [UnityTutorials-RTS](entries/engines/minapecheux-unitytutorials-rts/README.md) | The code for my series of tutorials on how to make a real-time stategy (RTS) game in the well-know Unity game engine (with C# scripting)!  | c# | MIT | vendored | [MinaPecheux/UnityTutorials-RTS](https://github.com/MinaPecheux/UnityTutorials-RTS) @ `152128b8dde0` |
 | [universal-game-mod-manager](entries/engines/indigo-0167-universal-game-mod-manager/README.md) | Free Windows game mod manager to discover, install, update and manage universal Unity and Unreal Engine mods. | rust | MIT | vendored | [Indigo-0167/universal-game-mod-manager](https://github.com/Indigo-0167/universal-game-mod-manager) @ `ea301370dfaa` |
+| [unreal-engine-lua-modding-toolkit](entries/engines/wispbyte8777-unreal-engine-lua-modding-toolkit/README.md) | Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit. | c++ | MIT | reference | [Wispbyte8777/unreal-engine-lua-modding-toolkit](https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit) @ `2026-11-29 (branch tip at catalogue time)` |
+| [unreal-engine-vr-mod](entries/engines/jadepixel6865-unreal-engine-vr-mod/README.md) | Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereoscopic 3D | c++ | MIT | reference | [jadepixel6865/unreal-engine-vr-mod](https://github.com/jadepixel6865/unreal-engine-vr-mod) @ `2026-11-29 (branch tip at catalogue time)` |
 | [UnrealSandboxTerrain](entries/engines/bw2012-unrealsandboxterrain/README.md) | Unreal Engine smooth voxel terrain plugin | c++ | GPL-3.0 | reference | [bw2012/UnrealSandboxTerrain](https://github.com/bw2012/UnrealSandboxTerrain) @ `b52f331fc76b` |
 | [Unvanquished](entries/engines/unvanquished-unvanquished/README.md) | Unvanquished is a free and open source FPS/RTS hybrid game powered by the Daemon game engine. Historically based on Tremulous as a continuation with decades of  | c++ | unknown | reference | [Unvanquished/Unvanquished](https://github.com/Unvanquished/Unvanquished) @ `2026-11-25 (branch tip at catalogue time)` |
 | [upbge](entries/engines/upbge-upbge/README.md) | UPBGE, the best integrated game engine in Blender | c++ | unknown | reference | [UPBGE/upbge](https://github.com/UPBGE/upbge) @ `2026-11-25 (branch tip at catalogue time)` |

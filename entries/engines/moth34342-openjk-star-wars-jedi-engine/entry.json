@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-01T11:54:45Z",
+ "category": "engines",
+ "commit": "a0e334a3f20b",
+ "delivery": "reference",
+ "description": "Moth34342/openjk-star-wars-jedi-engine \u2014 Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Linux and macOS",
+ "language": "c++",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "openjk-star-wars-jedi-engine",
+ "reference_reason": "size gate: 38 MB",
+ "size_bytes": 40819618,
+ "slug": "moth34342-openjk-star-wars-jedi-engine",
+ "source": "github-search:game engine language:c++ stars:>80",
+ "stars": 1142,
+ "system": "Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Linux and macOS",
+ "upstream": "https://github.com/Moth34342/openjk-star-wars-jedi-engine",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
