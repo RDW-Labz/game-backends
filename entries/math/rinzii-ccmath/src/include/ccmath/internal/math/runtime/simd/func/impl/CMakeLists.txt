@@ -1,0 +1,6 @@
+add_subdirectory(avx2)
+add_subdirectory(neon)
+add_subdirectory(scalar)
+add_subdirectory(sse2)
+add_subdirectory(sse4)
+add_subdirectory(vector_size)

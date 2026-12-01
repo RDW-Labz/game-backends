@@ -1,12 +1,12 @@
 # game-backends — catalogue
 
-_Generated 2026-12-01 04:26 UTC · 2051 entries · 533 vendored, 1518 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-01 04:42 UTC · 2052 entries · 534 vendored, 1518 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 840 | 209 | 631 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
-| [math](#math) — Math libraries | 184 | 59 | 125 |
+| [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
 | [netcode](#netcode) — Networking / netcode | 170 | 47 | 123 |
@@ -1122,7 +1122,7 @@ _Generated 2026-12-01 04:26 UTC · 2051 entries · 533 vendored, 1518 reference-
 
 ## math
 
-**Math libraries** — 184 entries
+**Math libraries** — 185 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1138,6 +1138,7 @@ _Generated 2026-12-01 04:26 UTC · 2051 entries · 533 vendored, 1518 reference-
 | [C-Linear-Algebra](entries/math/jcchurch-c-linear-algebra/README.md) | My personal set of C libraries for linear algebra computation based on The Matrix Cookbook and Numerical Recipes in C. | c | unknown | reference | [jcchurch/C-Linear-Algebra](https://github.com/jcchurch/C-Linear-Algebra) @ `2019-10-31 (branch tip at catalogue time)` |
 | [cairo-math](entries/math/pedrobeirao-cairo-math/README.md) | Smart contract Cairo library for advanced fixed-point math | python | AGPL-3.0 | reference | [pedrobeirao/cairo-math](https://github.com/pedrobeirao/cairo-math) @ `ef7a60d0b419` |
 | [cairo-math-64x61](entries/math/influenceth-cairo-math-64x61/README.md) | Fixed point 64.61 math library for Cairo / Starknet | python | MIT | reference | [influenceth/cairo-math-64x61](https://github.com/influenceth/cairo-math-64x61) @ `2023-03-08 (branch tip at catalogue time)` |
+| [ccmath](entries/math/rinzii-ccmath/README.md) | A high-performance, header-only constexpr C++ math library supporting standard comformant compile-time mathematics. | c++ | Apache-2.0 | vendored | [Rinzii/ccmath](https://github.com/Rinzii/ccmath) @ `3a9e2d21db2d` |
 | [ccVector](entries/math/jobtalle-ccvector/README.md) | A vector and matrix math library | c | Public-Domain | vendored | [jobtalle/ccVector](https://github.com/jobtalle/ccVector) @ `ffefafe5a0b9` |
 | [cfmm-math-libraries](entries/math/0xosiris-cfmm-math-libraries/README.md) | CFMM Fixed Point Math libraries for price simulation, fixed point conversion, and swap simulation on v2/v3 pools. | solidity | unknown | reference | [0xOsiris/cfmm-math-libraries](https://github.com/0xOsiris/cfmm-math-libraries) @ `2023-01-21 (branch tip at catalogue time)` |
 | [cga.js](entries/math/yszhao91-cga-js/README.md) |  CGA   3D 计算几何算法库 / 3D Compute Geometry Algorithm Library  webgl three.js babylon.js等任何库都可以使用 | javascript | MIT | vendored | [yszhao91/cga.js](https://github.com/yszhao91/cga.js) @ `cae56f54866c` |

@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-01T04:42:36Z",
+ "category": "math",
+ "commit": "3a9e2d21db2d",
+ "delivery": "vendored",
+ "description": "Rinzii/ccmath \u2014 A high-performance, header-only constexpr C++ math library supporting standard comformant compile-time mathematics.",
+ "language": "c++",
+ "license": "Apache-2.0",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "ccmath",
+ "size_bytes": 3051982,
+ "slug": "rinzii-ccmath",
+ "source": "github-search:simd math library stars:>40",
+ "stars": 81,
+ "system": "A high-performance, header-only constexpr C++ math library supporting standard comformant compile-time mathematics.",
+ "upstream": "https://github.com/Rinzii/ccmath",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
