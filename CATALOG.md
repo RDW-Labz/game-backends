@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-01 07:54 UTC · 2052 entries · 534 vendored, 1518 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-01 08:10 UTC · 2053 entries · 534 vendored, 1519 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generated 2026-12-01 07:54 UTC · 2052 entries · 534 vendored, 1518 reference-
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
-| [netcode](#netcode) — Networking / netcode | 170 | 47 | 123 |
+| [netcode](#netcode) — Networking / netcode | 171 | 47 | 124 |
 | [save-state](#save-state) — Save / state systems | 118 | 37 | 81 |
 | [procgen](#procgen) — Procedural generation | 147 | 37 | 110 |
 
@@ -1668,7 +1668,7 @@ _Generated 2026-12-01 07:54 UTC · 2052 entries · 534 vendored, 1518 reference-
 
 ## netcode
 
-**Networking / netcode** — 170 entries
+**Networking / netcode** — 171 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1794,6 +1794,7 @@ _Generated 2026-12-01 07:54 UTC · 2052 entries · 534 vendored, 1518 reference-
 | [OpenJK — server](entries/netcode/openjk-server/README.md) | network transport, protocol, replication or server loop | cpp | GPL-2.0 | reference | [JACoders/OpenJK.git](https://github.com/JACoders/OpenJK.git) @ `260c59c` |
 | [openmu — Network](entries/netcode/openmu-src-network/README.md) | MMO network protocol, packet handlers, encryption | c# | MIT | vendored | [MUnique/OpenMU](https://github.com/MUnique/OpenMU) @ `00f737374d07` |
 | [openrct2 — network](entries/netcode/openrct2-network/README.md) | network transport, protocol, replication or server loop | cpp | GPL-3.0 | reference | [OpenRCT2/OpenRCT2.git](https://github.com/OpenRCT2/OpenRCT2.git) @ `3b7114c` |
+| [OpenTES3](entries/netcode/virtastic-opentes3/README.md) | OpenTES3 (formerly openmw-web): one shared Morrowind world in your browser. The OpenMW engine compiled to WebAssembly, with a server that owns the world. Play t | c++ | GPL-3.0 | reference | [Virtastic/OpenTES3](https://github.com/Virtastic/OpenTES3) @ `a0f8ae762fb2` |
 | [paddle-soccer](entries/netcode/markmandel-paddle-soccer/README.md) | A simple, two player multiplayer game built to show how you can host dedicated game servers on Kubernetes. | c# | Apache-2.0 | reference | [markmandel/paddle-soccer](https://github.com/markmandel/paddle-soccer) @ `6dd300b30031` |
 | [phasocketonline](entries/netcode/vezwork-phasocketonline/README.md) | A server and client for a multiplayer browser game. Server in node.js, game in javascript with phaser and using socket.io for websockets. | html | MIT | reference | [vezwork/phasocketonline](https://github.com/vezwork/phasocketonline) @ `2017-12-17 (branch tip at catalogue time)` |
 | [piu-piu-SH](entries/netcode/vaniacer-piu-piu-sh/README.md) | This is an Old School horizontal scroller 'Shoot Them All' game in bash. With multiplayer modes team and duel. You have to defeat 100 aliens to fight with Boss. | shell | MIT | reference | [vaniacer/piu-piu-SH](https://github.com/vaniacer/piu-piu-SH) @ `2025-05-28 (branch tip at catalogue time)` |

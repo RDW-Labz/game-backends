@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-01T08:10:40Z",
+ "category": "netcode",
+ "commit": "a0f8ae762fb2",
+ "delivery": "reference",
+ "description": "Virtastic/OpenTES3 \u2014 OpenTES3 (formerly openmw-web): one shared Morrowind world in your browser. The OpenMW engine compiled to WebAssembly, with a server that owns the world. Play the single-player game alone or with friends.",
+ "language": "c++",
+ "license": "GPL-3.0",
+ "license_file": "LICENSE",
+ "license_verdict": "copyleft-reference",
+ "name": "OpenTES3",
+ "reference_reason": "licence: GPL-3.0 (copyleft-reference)",
+ "size_bytes": 43941816,
+ "slug": "virtastic-opentes3",
+ "source": "github-search:multiplayer game server stars:>80",
+ "stars": 153,
+ "system": "OpenTES3 (formerly openmw-web): one shared Morrowind world in your browser. The OpenMW engine compiled to WebAssembly, with a server that owns the world. Play t",
+ "upstream": "https://github.com/Virtastic/OpenTES3",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
