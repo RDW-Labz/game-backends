@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-02 01:14 UTC · 2058 entries · 534 vendored, 1524 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-02 01:30 UTC · 2059 entries · 535 vendored, 1524 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generated 2026-12-02 01:14 UTC · 2058 entries · 534 vendored, 1524 reference-
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
 | [netcode](#netcode) — Networking / netcode | 171 | 47 | 124 |
 | [save-state](#save-state) — Save / state systems | 118 | 37 | 81 |
-| [procgen](#procgen) — Procedural generation | 147 | 37 | 110 |
+| [procgen](#procgen) — Procedural generation | 148 | 38 | 110 |
 
 
 ## engines
@@ -1976,7 +1976,7 @@ _Generated 2026-12-02 01:14 UTC · 2058 entries · 534 vendored, 1524 reference-
 
 ## procgen
 
-**Procedural generation** — 147 entries
+**Procedural generation** — 148 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -2087,6 +2087,7 @@ _Generated 2026-12-02 01:14 UTC · 2058 entries · 534 vendored, 1524 reference-
 | [Sceelix](entries/procgen/sceelix-sceelix/README.md) | A procedural generation software for automating 2D/3D content creation. | c# | unknown | reference | [sceelix/Sceelix](https://github.com/sceelix/Sceelix) @ `2025-09-12 (branch tip at catalogue time)` |
 | [SdfFontDesigner](entries/procgen/aiekick-sdffontdesigner/README.md) | Offline font tuning/bitmap generation via shaders | glsl | MIT | reference | [aiekick/SdfFontDesigner](https://github.com/aiekick/SdfFontDesigner) @ `2025-06-29 (branch tip at catalogue time)` |
 | [SeedThree](entries/procgen/skyeshark-seedthree/README.md) | Open-source procedural tree & plant generator for Three.js (WebGPU) — infinite species generation. | javascript | MIT | vendored | [SkyeShark/SeedThree](https://github.com/SkyeShark/SeedThree) @ `cf2eaad39d9b` |
+| [ShaderAgent](entries/procgen/vast-ai-research-shaderagent/README.md) | [SIGGRAPH Asia 26] Official repo for "ShaderAgent: Self-Evolving Agentic Procedural Material Generation" | python | MIT | vendored | [VAST-AI-Research/ShaderAgent](https://github.com/VAST-AI-Research/ShaderAgent) @ `ee84ce7b0304` |
 | [SoilMachine](entries/procgen/weigert-soilmachine/README.md) | Advanced, modular, coupled geomorpohology simulator for real-time procedural terrain generation. | c++ | unknown | reference | [weigert/SoilMachine](https://github.com/weigert/SoilMachine) @ `2023-06-11 (branch tip at catalogue time)` |
 | [source-map](entries/procgen/parcel-bundler-source-map/README.md) | A fast source map manipulation, generation and consumption library written in Rust and Node.js | javascript | unknown | reference | [parcel-bundler/source-map](https://github.com/parcel-bundler/source-map) @ `2026-11-09 (branch tip at catalogue time)` |
 | [space-2d](entries/procgen/wwwtyro-space-2d/README.md) | Fast procedural 2D space scene generation on the GPU. | javascript | Unlicense | reference | [wwwtyro/space-2d](https://github.com/wwwtyro/space-2d) @ `2016-10-24 (branch tip at catalogue time)` |

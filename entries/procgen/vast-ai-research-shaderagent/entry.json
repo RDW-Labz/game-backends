@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-02T01:30:37Z",
+ "category": "procgen",
+ "commit": "ee84ce7b0304",
+ "delivery": "vendored",
+ "description": "VAST-AI-Research/ShaderAgent \u2014 [SIGGRAPH Asia 26] Official repo for \"ShaderAgent: Self-Evolving Agentic Procedural Material Generation\"",
+ "language": "python",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "ShaderAgent",
+ "size_bytes": 353445,
+ "slug": "vast-ai-research-shaderagent",
+ "source": "github-search:procedural generation stars:>80",
+ "stars": 84,
+ "system": "[SIGGRAPH Asia 26] Official repo for \"ShaderAgent: Self-Evolving Agentic Procedural Material Generation\"",
+ "upstream": "https://github.com/VAST-AI-Research/ShaderAgent",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
