@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-02 10:22 UTC · 2059 entries · 535 vendored, 1524 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-02 10:40 UTC · 2059 entries · 535 vendored, 1524 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
