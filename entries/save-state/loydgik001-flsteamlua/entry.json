@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-03T23:06:35Z",
+ "category": "save-state",
+ "commit": "8d7c160d2145",
+ "delivery": "reference",
+ "description": "loydgik001/FlSteamLua \u2014 A Windows desktop companion for organizing game libraries, saves, achievements, and tools.",
+ "language": "dart",
+ "license": "GPL-3.0",
+ "license_file": "LICENSE",
+ "license_verdict": "copyleft-reference",
+ "name": "FlSteamLua",
+ "reference_reason": "licence: GPL-3.0 (copyleft-reference)",
+ "size_bytes": 1003985,
+ "slug": "loydgik001-flsteamlua",
+ "source": "github-search:save game library stars:>10",
+ "stars": 11,
+ "system": "A Windows desktop companion for organizing game libraries, saves, achievements, and tools.",
+ "upstream": "https://github.com/loydgik001/FlSteamLua",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

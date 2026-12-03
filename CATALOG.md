@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-03 22:50 UTC · 2061 entries · 536 vendored, 1525 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-03 23:06 UTC · 2062 entries · 536 vendored, 1526 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generated 2026-12-03 22:50 UTC · 2061 entries · 536 vendored, 1525 reference-
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 297 | 76 | 221 |
 | [netcode](#netcode) — Networking / netcode | 171 | 47 | 124 |
-| [save-state](#save-state) — Save / state systems | 118 | 37 | 81 |
+| [save-state](#save-state) — Save / state systems | 119 | 37 | 82 |
 | [procgen](#procgen) — Procedural generation | 148 | 38 | 110 |
 
 
@@ -1853,7 +1853,7 @@ _Generated 2026-12-03 22:50 UTC · 2061 entries · 536 vendored, 1525 reference-
 
 ## save-state
 
-**Save / state systems** — 118 entries
+**Save / state systems** — 119 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1897,6 +1897,7 @@ _Generated 2026-12-03 22:50 UTC · 2061 entries · 536 vendored, 1525 reference-
 | [FlatBuffers](entries/save-state/flatbuffers/README.md) | zero-copy serialization, schema-driven | c++ | Apache-2.0 | vendored | [google/flatbuffers](https://github.com/google/flatbuffers) @ `5eb190f00005` |
 | [flatcc](entries/save-state/dvidelabs-flatcc/README.md) | FlatBuffers Compiler and Library in C for C | c | Apache-2.0 | vendored | [dvidelabs/flatcc](https://github.com/dvidelabs/flatcc) @ `0df9c097a19b` |
 | [FloatLib](entries/save-state/lean-dojo-floatlib/README.md) | Arbitrary verified fast precision floating point arithmetic in Lean, with proofs, optimized backends, and support for IEEE binary and decimal, posits, and custo | lean | MIT | vendored | [lean-dojo/FloatLib](https://github.com/lean-dojo/FloatLib) @ `d24844f03932` |
+| [FlSteamLua](entries/save-state/loydgik001-flsteamlua/README.md) | A Windows desktop companion for organizing game libraries, saves, achievements, and tools. | dart | GPL-3.0 | reference | [loydgik001/FlSteamLua](https://github.com/loydgik001/FlSteamLua) @ `8d7c160d2145` |
 | [FluidFramework](entries/save-state/microsoft-fluidframework/README.md) | Library for building distributed, real-time collaborative web  applications | typescript | MIT | reference | [microsoft/FluidFramework](https://github.com/microsoft/FluidFramework) @ `bd9ed94824fe` |
 | [Freeciv — savegame](entries/save-state/freeciv-savegame/README.md) | persistence: save/load, snapshot or state serialisation | h | GPL-2.0 | reference | [freeciv/freeciv](https://github.com/freeciv/freeciv) @ `af90756` |
 | [FTC-Skystone-Dark-Angels-Romania-2020](entries/save-state/chrisneagu-ftc-skystone-dark-angels-romania-2020/README.md) | NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are looking for the current season's FTC SDK software | java | BSD-3-Clause | vendored | [chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020](https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020) @ `b5132793582a` |
