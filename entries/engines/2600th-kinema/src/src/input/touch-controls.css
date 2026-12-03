@@ -1,0 +1,204 @@
+.touch-controls-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1000;
+  user-select: none;
+  -webkit-user-select: none;
+  --touch-safe-left: max(12px, env(safe-area-inset-left));
+  --touch-safe-right: max(12px, env(safe-area-inset-right));
+  --touch-safe-bottom: max(12px, env(safe-area-inset-bottom));
+  --touch-safe-top: max(12px, env(safe-area-inset-top));
+  --touch-edge-left: max(var(--touch-safe-left), 3dvw);
+  --touch-edge-right: max(var(--touch-safe-right), 3dvw);
+  --touch-edge-bottom: max(var(--touch-safe-bottom), 4dvh);
+  --touch-cluster-width: 150px;
+  --touch-joystick-zone-width: clamp(180px, 26dvw, 300px);
+  --touch-joystick-zone-height: clamp(180px, 36dvh, 300px);
+}
+
+.touch-joystick {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  touch-action: none;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.touch-zone {
+  position: absolute;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+/* Layout: move stick bottom-left with sprint beside it; look stick and the action cluster
+   (jump in the corner, interact above it, crouch beside it) bottom-right. Nothing reaches the
+   top band, which belongs to the HUD chips and objective card. */
+.touch-zone--left {
+  width: var(--touch-joystick-zone-width);
+  height: var(--touch-joystick-zone-height);
+  left: var(--touch-edge-left);
+  bottom: var(--touch-edge-bottom);
+}
+
+.touch-zone--right {
+  width: var(--touch-joystick-zone-width);
+  height: var(--touch-joystick-zone-height);
+  right: calc(var(--touch-edge-right) + var(--touch-cluster-width));
+  bottom: var(--touch-edge-bottom);
+}
+
+.touch-zone--buttons {
+  position: absolute;
+  right: var(--touch-edge-right);
+  bottom: var(--touch-edge-bottom);
+  display: grid;
+  grid-template-areas:
+    ". interact"
+    "crouch jump";
+  gap: 8px 10px;
+  align-items: center;
+  justify-items: center;
+}
+
+.touch-zone--sprint {
+  position: absolute;
+  left: calc(var(--touch-edge-left) + var(--touch-joystick-zone-width));
+  bottom: calc(var(--touch-edge-bottom) + var(--touch-joystick-zone-height) * 0.45);
+}
+
+.touch-btn {
+  --touch-btn-face: #fff;
+  --touch-btn-deep: rgba(28, 39, 72, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 3px solid rgba(255, 255, 255, 0.95);
+  border-radius: 50%;
+  /* Soft top-left sheen over the face colour reads as a glossy toy button. */
+  background:
+    radial-gradient(circle at 34% 26%, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0) 52%), var(--touch-btn-face);
+  box-shadow:
+    0 5px 0 var(--touch-btn-deep),
+    0 10px 18px rgba(28, 39, 72, 0.22);
+  color: #fff;
+  opacity: 0.94;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  transition:
+    transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.08s ease,
+    opacity 0.08s ease;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.touch-btn svg {
+  width: 50%;
+  height: 50%;
+  pointer-events: none;
+  filter: drop-shadow(0 1.5px 0 var(--touch-btn-deep));
+}
+
+.touch-btn--jump {
+  --touch-btn-face: var(--ui-coral);
+  --touch-btn-deep: var(--ui-coral-deep);
+  grid-area: jump;
+}
+
+.touch-btn--interact {
+  --touch-btn-face: var(--ui-aqua);
+  --touch-btn-deep: var(--ui-aqua-deep);
+  grid-area: interact;
+}
+
+.touch-btn--crouch {
+  --touch-btn-face: var(--ui-sunny);
+  --touch-btn-deep: var(--ui-sunny-deep);
+  grid-area: crouch;
+}
+
+.touch-btn--sprint {
+  --touch-btn-face: var(--ui-mint);
+  --touch-btn-deep: #1fa877;
+}
+
+.touch-btn--active {
+  opacity: 1;
+  transform: translateY(4px) scale(0.93);
+  box-shadow:
+    0 1px 0 var(--touch-btn-deep),
+    0 4px 8px rgba(28, 39, 72, 0.2);
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .touch-controls-container {
+    --touch-edge-left: var(--touch-safe-left);
+    --touch-edge-right: var(--touch-safe-right);
+    --touch-edge-bottom: var(--touch-safe-bottom);
+    --touch-joystick-zone-width: clamp(140px, 20dvw, 188px);
+    --touch-joystick-zone-height: clamp(140px, 52dvh, 210px);
+  }
+}
+
+@media (orientation: portrait) {
+  .touch-controls-container {
+    --touch-edge-bottom: max(var(--touch-safe-bottom), 6dvh);
+    --touch-joystick-zone-width: clamp(160px, 44dvw, 260px);
+    --touch-joystick-zone-height: clamp(170px, 24dvh, 240px);
+  }
+
+  /* Side by side the two sticks fill the width, so the buttons stack above them. */
+  .touch-zone--right {
+    right: var(--touch-edge-right);
+  }
+
+  .touch-zone--buttons {
+    bottom: calc(var(--touch-edge-bottom) + var(--touch-joystick-zone-height));
+  }
+
+  .touch-zone--sprint {
+    left: calc(var(--touch-edge-left) + var(--touch-joystick-zone-width) - 76px);
+    bottom: calc(var(--touch-edge-bottom) + var(--touch-joystick-zone-height));
+  }
+}
+
+.touch-pause {
+  position: absolute;
+  top: max(env(safe-area-inset-top), clamp(12px, 2dvh, 20px));
+  right: max(env(safe-area-inset-right), clamp(12px, 2dvw, 20px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow:
+    0 4px 0 rgba(28, 39, 72, 0.14),
+    0 10px 22px rgba(28, 39, 72, 0.16);
+  color: var(--ui-ink);
+  pointer-events: auto;
+  touch-action: manipulation;
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.touch-pause svg {
+  width: 44%;
+  height: 44%;
+}
+
+.touch-pause:active {
+  transform: scale(0.9);
+}

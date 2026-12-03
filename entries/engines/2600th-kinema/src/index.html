@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kinema</title>
+  <meta name="theme-color" content="#2c7fe6" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <style>
+    :root {
+      --app-width: 100vw;
+      --app-height: 100dvh;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: var(--app-width);
+      height: var(--app-height);
+      min-width: 100vw;
+      min-height: 100dvh;
+      overflow: hidden;
+      /* First paint matches the toy-box sky so boot never flashes black. */
+      background: linear-gradient(180deg, #2c7fe6 0%, #5fb2ff 42%, #cfeaff 88%, #eef6ff 100%) fixed #5fb2ff;
+      overscroll-behavior: none;
+    }
+    body { position: fixed; inset: 0; }
+    canvas {
+      display: block;
+      position: fixed;
+      inset: 0;
+      width: var(--app-width);
+      height: var(--app-height);
+    }
+    #ui-overlay {
+      position: fixed;
+      inset: 0;
+      width: var(--app-width);
+      height: var(--app-height);
+      pointer-events: none;
+      z-index: 10;
+    }
+    /* Zero specificity, so a decorative layer can opt out with pointer-events: none in its own rule. */
+    :where(#ui-overlay) * { pointer-events: auto; }
+  </style>
+</head>
+<body>
+  <div id="ui-overlay"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

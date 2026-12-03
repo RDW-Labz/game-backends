@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-03T13:14:37Z",
+ "category": "engines",
+ "commit": "eddcd29d7a06",
+ "delivery": "vendored",
+ "description": "2600th/Kinema \u2014 Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Rapier + TypeScript. Play the demo, then reuse the parts.",
+ "language": "typescript",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "Kinema",
+ "size_bytes": 2219929,
+ "slug": "2600th-kinema",
+ "source": "github-search:3d game framework stars:>60",
+ "stars": 64,
+ "system": "Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Ra",
+ "upstream": "https://github.com/2600th/Kinema",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

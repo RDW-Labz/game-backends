@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noUncheckedSideEffectImports": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "paths": {
+      "@core/*": ["./src/core/*"],
+      "@physics/*": ["./src/physics/*"],
+      "@character/*": ["./src/character/*"],
+      "@camera/*": ["./src/camera/*"],
+      "@level/*": ["./src/level/*"],
+      "@input/*": ["./src/input/*"],
+      "@interaction/*": ["./src/interaction/*"],
+      "@ui/*": ["./src/ui/*"],
+      "@renderer/*": ["./src/renderer/*"],
+      "@audio/*": ["./src/audio/*"],
+      "@vehicle/*": ["./src/vehicle/*"],
+      "@editor/*": ["./src/editor/*"],
+      "@navigation/*": ["./src/navigation/*"],
+      "@juice/*": ["./src/juice/*"],
+      "@systems/*": ["./src/systems/*"],
+      "@creatures/*": ["./src/creatures/*"],
+      "@portals/*": ["./src/portals/*"]
+    }
+  },
+  "include": ["src"]
+}

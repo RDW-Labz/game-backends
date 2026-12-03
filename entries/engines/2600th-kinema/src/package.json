@@ -1,0 +1,70 @@
+{
+  "name": "kinema",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-native third-person platformer framework: Three.js WebGPU, Rapier physics, navmesh creatures, live portals, game-feel juice and an in-browser level editor.",
+  "keywords": [
+    "threejs",
+    "webgpu",
+    "rapier",
+    "game",
+    "platformer",
+    "third-person",
+    "character-controller",
+    "navmesh",
+    "portals",
+    "level-editor",
+    "typescript",
+    "vite"
+  ],
+  "homepage": "https://github.com/2600th/Kinema#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2600th/Kinema.git"
+  },
+  "bugs": {
+    "url": "https://github.com/2600th/Kinema/issues"
+  },
+  "license": "MIT",
+  "author": "Pranshul Chandhok",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "biome check src/",
+    "lint:fix": "biome check --fix src/",
+    "assets:models": "node scripts/build-models.mjs",
+    "assets:inspect": "node scripts/inspect-glb.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d": "^0.21.0",
+    "@fontsource-variable/fredoka": "^5.3.0",
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@vercel/analytics": "^2.0.1",
+    "navcat": "^0.4.1",
+    "three": "^0.187.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vite-plugin-wasm": "^3.6.0",
+    "vitest": "^5.1.2"
+  }
+}

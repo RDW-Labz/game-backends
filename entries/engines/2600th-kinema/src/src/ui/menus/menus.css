@@ -1,0 +1,1086 @@
+/*
+ * Menus: bright toy-box sky, chunky white pills with coloured icon tiles, and white cards for
+ * the denser screens (settings, sandbox, create level, help). Tokens live in src/ui/theme.css.
+ */
+
+:root {
+  --menu-overlay-padding: clamp(16px, 3dvw, 40px);
+}
+
+/* ---- Overlay + sky backdrop ---- */
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  display: none;
+  z-index: 1200;
+  padding: var(--menu-overlay-padding);
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-family: var(--font-body);
+  color: var(--ui-ink);
+  background: linear-gradient(
+    180deg,
+    var(--ui-sky-zenith) 0%,
+    var(--ui-sky-upper) 42%,
+    var(--ui-sky-horizon) 88%,
+    #eef6ff 100%
+  );
+}
+
+.menu-overlay.active {
+  display: grid;
+  place-items: center;
+  animation: menuOverlayIn 0.28s var(--ui-ease-out);
+}
+
+/* Paused over live gameplay: tint and blur the frozen frame instead of replacing it. */
+.menu-overlay.in-game {
+  background: linear-gradient(180deg, rgba(44, 127, 230, 0.55), rgba(207, 234, 255, 0.35));
+  backdrop-filter: blur(10px) saturate(115%);
+  -webkit-backdrop-filter: blur(10px) saturate(115%);
+}
+
+@keyframes menuOverlayIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.menu-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.menu-overlay.in-game .menu-backdrop {
+  display: none;
+}
+
+/* A sun glow in the upper corner keeps the sky from reading flat. */
+.menu-backdrop::before {
+  content: "";
+  position: absolute;
+  right: -12vmax;
+  top: -14vmax;
+  width: 48vmax;
+  height: 48vmax;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 249, 222, 0.9) 0%, rgba(255, 240, 196, 0.35) 30%, transparent 68%);
+}
+
+/* Cotton-ball cloud built from one element and two pseudo-element puffs. */
+.menu-cloud {
+  --cloud-scale: 1;
+  position: absolute;
+  width: 220px;
+  height: 64px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 -10px 0 rgba(150, 190, 235, 0.35);
+  opacity: 0.92;
+  transform: scale(var(--cloud-scale));
+  animation: menuCloudDrift var(--cloud-duration, 90s) linear var(--cloud-delay, 0s) infinite;
+}
+
+.menu-cloud::before,
+.menu-cloud::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: inherit;
+  box-shadow: inherit;
+}
+
+.menu-cloud::before {
+  width: 96px;
+  height: 96px;
+  left: 34px;
+  top: -52px;
+}
+
+.menu-cloud::after {
+  width: 70px;
+  height: 70px;
+  left: 112px;
+  top: -34px;
+}
+
+@keyframes menuCloudDrift {
+  from {
+    translate: -30vw 0;
+  }
+  to {
+    translate: 110vw 0;
+  }
+}
+
+/* ---- Screens ---- */
+
+.menu-screen {
+  position: absolute;
+  z-index: 1;
+  box-sizing: border-box;
+  width: min(540px, calc(100dvw - var(--menu-overlay-padding) * 2));
+  max-height: calc(100dvh - var(--menu-overlay-padding) * 2);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: 30px 32px;
+  border-radius: var(--ui-radius-card);
+  background: var(--ui-surface);
+  box-shadow: var(--ui-shadow-card);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(18px) scale(0.97);
+  transition:
+    opacity 0.26s var(--ui-ease-out),
+    transform 0.34s var(--ui-ease-bounce);
+}
+
+.menu-screen.active {
+  position: relative;
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+/* Hero screens (main, pause) float on the sky without a card. */
+.menu-screen-hero {
+  width: min(460px, calc(100dvw - var(--menu-overlay-padding) * 2));
+  padding: 8px 12px 16px;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+  scrollbar-gutter: auto;
+}
+
+/* ---- Titles ---- */
+
+.menu-title {
+  margin: 0 0 22px;
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.5px;
+  text-align: center;
+  color: var(--ui-ink);
+}
+
+.menu-screen-hero .menu-title {
+  color: #fff;
+  font-size: clamp(40px, 7vw, 56px);
+  -webkit-text-stroke: 8px var(--ui-coral);
+  paint-order: stroke fill;
+  text-shadow:
+    0 4px 0 var(--ui-coral-deep),
+    0 8px 0 var(--ui-coral-deep),
+    0 14px 22px rgba(28, 39, 72, 0.28);
+}
+
+/* The logo is the biggest, most extruded title. */
+.menu-screen-hero .menu-logo {
+  margin-bottom: 30px;
+  font-size: clamp(56px, 11vw, 104px);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  -webkit-text-stroke-width: 12px;
+  text-shadow:
+    0 5px 0 var(--ui-coral-deep),
+    0 10px 0 var(--ui-coral-deep),
+    0 14px 0 #b92c3a,
+    0 0 34px rgba(46, 211, 230, 0.55),
+    0 22px 36px rgba(28, 39, 72, 0.3);
+  animation: menuLogoBob 4.5s ease-in-out infinite;
+}
+
+@keyframes menuLogoBob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1.2deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0.6deg);
+  }
+}
+
+/* ---- Pill buttons ---- */
+
+.menu-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 56px;
+  margin-top: 14px;
+  padding: 10px 26px;
+  border: none;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-surface);
+  box-shadow: var(--ui-shadow-pill);
+  color: var(--ui-ink);
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition:
+    transform 0.18s var(--ui-ease-bounce),
+    box-shadow 0.18s var(--ui-ease-out),
+    background-color 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.menu-button:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: var(--ui-shadow-pill-hover);
+}
+
+.menu-button:active {
+  transform: translateY(4px) scale(0.99);
+  box-shadow: var(--ui-shadow-pill-press);
+  transition-duration: 0.06s;
+}
+
+.menu-button-with-icon {
+  justify-content: flex-start;
+  padding-left: 10px;
+}
+
+.menu-button-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 46px;
+  height: 40px;
+  border-radius: var(--ui-radius-tile);
+  background: linear-gradient(180deg, #ff7a73, var(--ui-coral));
+  box-shadow:
+    inset 0 -3px 0 var(--ui-coral-deep),
+    inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  color: #fff;
+  transition: transform 0.22s var(--ui-ease-bounce);
+}
+
+.menu-button-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.menu-button-label {
+  flex: 1;
+  text-align: left;
+  padding-left: 6px;
+}
+
+.menu-button-primary {
+  min-height: 72px;
+  margin-top: 0;
+  margin-bottom: 6px;
+  font-size: 30px;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 5px rgba(46, 211, 230, 0.85),
+    0 0 26px 6px rgba(46, 211, 230, 0.55),
+    var(--ui-shadow-pill);
+  animation: menuPrimaryPulse 2.4s ease-in-out infinite;
+}
+
+.menu-button-primary:hover {
+  box-shadow:
+    0 0 0 6px rgba(46, 211, 230, 0.95),
+    0 0 34px 8px rgba(46, 211, 230, 0.6),
+    var(--ui-shadow-pill-hover);
+}
+
+.menu-button-primary .menu-button-icon {
+  width: 60px;
+  height: 50px;
+  border-radius: 16px;
+}
+
+.menu-button-primary .menu-button-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.menu-button:hover .menu-button-icon {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+@keyframes menuPrimaryPulse {
+  0%,
+  100% {
+    filter: none;
+  }
+  50% {
+    filter: brightness(1.04);
+  }
+}
+
+.menu-button-danger {
+  color: var(--ui-coral-deep);
+}
+
+.menu-screen .menu-button-danger:hover {
+  background: #ffe7e8;
+}
+
+/* ---- Footer text ---- */
+
+.menu-version {
+  margin-top: 22px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--ui-ink-faint);
+}
+
+.menu-screen-hero .menu-version {
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 2px rgba(28, 39, 72, 0.35);
+}
+
+/* ---- Layout helpers ---- */
+
+.menu-row {
+  display: flex;
+  gap: 12px;
+}
+
+.menu-row .menu-button {
+  flex: 1;
+}
+
+/* Card screens keep buttons tighter and secondary-looking. */
+.menu-screen:not(.menu-screen-hero) .menu-button {
+  min-height: 50px;
+  font-size: 18px;
+  background: var(--ui-surface-sunken);
+  box-shadow: 0 4px 0 rgba(28, 39, 72, 0.1);
+}
+
+.menu-screen:not(.menu-screen-hero) .menu-button:hover {
+  box-shadow: 0 6px 0 rgba(28, 39, 72, 0.1);
+}
+
+/* On a card the main action is a filled aqua pill, like the small action buttons beside it. */
+.menu-screen:not(.menu-screen-hero) .menu-button-primary {
+  min-height: 56px;
+  font-size: 20px;
+  background: var(--ui-aqua);
+  box-shadow: 0 4px 0 var(--ui-aqua-deep);
+  color: #fff;
+  animation: none;
+}
+
+.menu-screen:not(.menu-screen-hero) .menu-button-primary:hover {
+  box-shadow: 0 6px 0 var(--ui-aqua-deep);
+}
+
+/* ---- Tabs (settings) ---- */
+
+.menu-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+  padding: 6px;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-surface-sunken);
+}
+
+.menu-tab {
+  flex: 1;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: var(--ui-radius-pill);
+  background: transparent;
+  color: var(--ui-ink-soft);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s var(--ui-ease-bounce);
+}
+
+.menu-tab:hover {
+  color: var(--ui-ink);
+}
+
+.menu-tab.active {
+  background: var(--ui-surface);
+  color: var(--ui-ink);
+  box-shadow: 0 3px 0 rgba(28, 39, 72, 0.1);
+}
+
+/* ---- Sections ---- */
+
+.menu-section {
+  display: none;
+}
+
+.menu-section.active {
+  display: block;
+  max-height: min(55dvh, calc(100dvh - 240px));
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-right: 4px;
+  animation: menuSectionIn 0.24s var(--ui-ease-out);
+}
+
+@keyframes menuSectionIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.menu-section-header {
+  margin: 20px 0 6px;
+  padding-top: 14px;
+  border-top: 2px dashed var(--ui-line);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--ui-aqua-deep);
+}
+
+.menu-section-header:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+/* ---- Form fields ---- */
+
+.menu-field {
+  margin: 14px 0;
+}
+
+.menu-field > label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ui-ink);
+}
+
+.menu-field-value {
+  margin-left: auto;
+  padding: 2px 10px;
+  border-radius: var(--ui-radius-pill);
+  background: rgba(46, 211, 230, 0.14);
+  color: var(--ui-aqua-deep);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.menu-field input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 46px;
+  height: 28px;
+  margin-right: 12px;
+  border-radius: var(--ui-radius-pill);
+  background: #d5ddeb;
+  box-shadow: inset 0 2px 3px rgba(28, 39, 72, 0.18);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.menu-field input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 3px rgba(28, 39, 72, 0.25);
+  transition: transform 0.22s var(--ui-ease-bounce);
+}
+
+.menu-field input[type="checkbox"]:checked {
+  background: var(--ui-mint);
+}
+
+.menu-field input[type="checkbox"]:checked::after {
+  transform: translateX(18px);
+}
+
+.menu-field input[type="checkbox"]:focus-visible {
+  outline: none;
+  box-shadow: var(--ui-focus-ring);
+}
+
+.menu-field input[type="range"] {
+  width: 100%;
+  padding: 10px 0;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-field input[type="range"]:focus {
+  outline: none;
+}
+
+.menu-field input[type="range"]::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: var(--ui-radius-pill);
+  background: linear-gradient(90deg, var(--ui-aqua), var(--ui-sky-upper));
+  box-shadow: inset 0 2px 3px rgba(28, 39, 72, 0.18);
+}
+
+.menu-field input[type="range"]::-moz-range-track {
+  height: 10px;
+  border-radius: var(--ui-radius-pill);
+  background: linear-gradient(90deg, var(--ui-aqua), var(--ui-sky-upper));
+}
+
+.menu-field input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -8px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: var(--ui-coral);
+  box-shadow:
+    0 3px 0 var(--ui-coral-deep),
+    0 4px 10px rgba(28, 39, 72, 0.25);
+  transition: transform 0.15s var(--ui-ease-bounce);
+}
+
+.menu-field input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: 4px solid #fff;
+  border-radius: 50%;
+  background: var(--ui-coral);
+  box-shadow: 0 3px 0 var(--ui-coral-deep);
+}
+
+.menu-field input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.menu-field input[type="range"]:focus-visible::-webkit-slider-thumb {
+  box-shadow: var(--ui-focus-ring);
+}
+
+.menu-select {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 44px 10px 16px;
+  border: none;
+  border-radius: var(--ui-radius-pill);
+  background-color: var(--ui-surface-sunken);
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c2748' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+  box-shadow: inset 0 -3px 0 rgba(28, 39, 72, 0.08);
+  color: var(--ui-ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 700;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* ---- Sandbox and Create Level ---- */
+
+.menu-station-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.menu-station-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 60px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 18px;
+  background: var(--ui-surface-sunken);
+  box-shadow: inset 0 -3px 0 rgba(28, 39, 72, 0.07);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    transform 0.18s var(--ui-ease-bounce),
+    background-color 0.18s ease;
+}
+
+.menu-station-card:hover,
+.menu-station-card:focus-visible {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--ui-aqua) 14%, var(--ui-surface-sunken));
+}
+
+.menu-station-card:active {
+  transform: translateY(1px);
+}
+
+.menu-station-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ui-ink);
+}
+
+.menu-station-blurb {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--ui-ink-soft);
+}
+
+@media (max-width: 420px) {
+  .menu-station-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.menu-level-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 300px;
+  margin: 16px 0;
+  overflow-y: auto;
+}
+
+.menu-level-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 12px 18px;
+  border-radius: 20px;
+  background: var(--ui-surface-sunken);
+  box-shadow: inset 0 -3px 0 rgba(28, 39, 72, 0.07);
+  transition: transform 0.18s var(--ui-ease-bounce);
+}
+
+.menu-level-card:hover {
+  transform: translateX(4px);
+}
+
+.menu-level-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.menu-level-name {
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--ui-ink);
+}
+
+.menu-level-details {
+  font-size: 13px;
+  color: var(--ui-ink-soft);
+}
+
+.menu-level-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 6px;
+  margin-left: 12px;
+}
+
+.menu-button-small {
+  min-height: 36px;
+  padding: 6px 16px;
+  border: none;
+  border-radius: var(--ui-radius-pill);
+  background: var(--ui-aqua);
+  box-shadow: 0 3px 0 var(--ui-aqua-deep);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s var(--ui-ease-bounce);
+}
+
+.menu-button-small:hover {
+  transform: translateY(-2px);
+}
+
+.menu-button-small:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--ui-aqua-deep);
+}
+
+.menu-button-small.menu-button-danger {
+  background: var(--ui-coral);
+  box-shadow: 0 3px 0 var(--ui-coral-deep);
+  color: #fff;
+}
+
+.menu-level-empty {
+  padding: 24px 12px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--ui-ink-soft);
+}
+
+/* ---- Help ---- */
+
+.help-menu {
+  width: min(580px, calc(100dvw - var(--menu-overlay-padding) * 2));
+}
+
+.help-content {
+  max-height: min(55dvh, calc(100dvh - 240px));
+  margin-bottom: 8px;
+  padding-right: 6px;
+  overflow-y: auto;
+}
+
+.help-section {
+  margin-bottom: 4px;
+}
+
+/* A fixed key column keeps the keycaps of every section on one shared edge. */
+.help-bindings-grid {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 8px 16px;
+  align-items: center;
+}
+
+.help-key-cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--ui-ink-faint);
+}
+
+.help-key {
+  display: inline-block;
+  min-width: 28px;
+  padding: 3px 9px;
+  border-radius: 9px;
+  background: var(--ui-surface);
+  box-shadow:
+    inset 0 0 0 2px var(--ui-line),
+    0 3px 0 rgba(28, 39, 72, 0.14);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--ui-ink);
+}
+
+.help-touch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--help-touch-face, var(--ui-surface));
+  box-shadow: 0 3px 0 var(--help-touch-deep, rgba(28, 39, 72, 0.14));
+  color: #fff;
+}
+
+.help-touch-btn svg {
+  width: 55%;
+  height: 55%;
+}
+
+.help-touch-btn--coral {
+  --help-touch-face: var(--ui-coral);
+  --help-touch-deep: var(--ui-coral-deep);
+}
+
+.help-touch-btn--aqua {
+  --help-touch-face: var(--ui-aqua);
+  --help-touch-deep: var(--ui-aqua-deep);
+}
+
+.help-touch-btn--sunny {
+  --help-touch-face: var(--ui-sunny);
+  --help-touch-deep: var(--ui-sunny-deep);
+}
+
+.help-touch-btn--mint {
+  --help-touch-face: var(--ui-mint);
+  --help-touch-deep: #1fa877;
+}
+
+.help-touch-btn--plain {
+  box-shadow:
+    inset 0 0 0 2px var(--ui-line),
+    0 3px 0 rgba(28, 39, 72, 0.14);
+  color: var(--ui-ink);
+}
+
+.help-desc-cell {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ui-ink-soft);
+}
+
+/* ---- Scrollbars inside cards ---- */
+
+.menu-screen ::-webkit-scrollbar,
+.menu-screen::-webkit-scrollbar {
+  width: 8px;
+}
+
+.menu-screen ::-webkit-scrollbar-thumb,
+.menu-screen::-webkit-scrollbar-thumb {
+  border-radius: 8px;
+  background: rgba(28, 39, 72, 0.18);
+}
+
+.menu-screen ::-webkit-scrollbar-track,
+.menu-screen::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---- Keyboard / gamepad focus (last so it wins over component styles) ---- */
+
+.menu-overlay .menu-screen .menu-button:focus-visible,
+.menu-overlay .menu-screen .menu-button-small:focus-visible,
+.menu-overlay .menu-screen .menu-station-card:focus-visible,
+.menu-overlay .menu-screen .menu-tab:focus-visible,
+.menu-overlay .menu-screen .menu-select:focus-visible {
+  outline: none;
+  box-shadow: var(--ui-focus-ring), var(--ui-shadow-pill);
+}
+
+/* ---- Responsive ---- */
+
+@media (max-width: 768px) {
+  .menu-screen {
+    padding: 24px 20px;
+  }
+
+  .menu-button {
+    min-height: 52px;
+    font-size: 19px;
+  }
+
+  .menu-button-primary {
+    min-height: 64px;
+    font-size: 26px;
+  }
+
+  .menu-level-list {
+    max-height: 220px;
+  }
+
+  .help-bindings-grid {
+    grid-template-columns: 7rem 1fr;
+    gap: 6px 10px;
+  }
+}
+
+@media (max-height: 720px) {
+  .menu-screen-hero .menu-logo {
+    margin-bottom: 18px;
+    font-size: clamp(48px, 9vh, 72px);
+  }
+
+  .menu-button {
+    min-height: 48px;
+    margin-top: 10px;
+    font-size: 18px;
+  }
+
+  .menu-button-primary {
+    min-height: 58px;
+    font-size: 24px;
+  }
+
+  .menu-button-icon {
+    width: 40px;
+    height: 34px;
+  }
+
+  .menu-version {
+    margin-top: 14px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .menu-overlay.active {
+    align-items: start;
+  }
+
+  .menu-screen {
+    padding: 16px 18px;
+  }
+
+  .menu-screen-hero .menu-logo {
+    margin-bottom: 10px;
+    font-size: clamp(42px, 7.5vw, 68px);
+    -webkit-text-stroke-width: 9px;
+  }
+
+  .menu-button {
+    min-height: 44px;
+    margin-top: 8px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: 16px;
+  }
+
+  .menu-button-primary {
+    min-height: 50px;
+    font-size: 20px;
+  }
+
+  .menu-button-icon {
+    width: 38px;
+    height: 32px;
+    border-radius: 11px;
+  }
+
+  .menu-button-primary .menu-button-icon {
+    width: 44px;
+    height: 36px;
+  }
+
+  /* Phones in landscape: logo on the left, buttons on the right, so nothing needs scrolling. */
+  .menu-overlay.active:has(.menu-screen-hero.active) {
+    align-items: center;
+  }
+
+  .menu-screen-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    column-gap: 28px;
+    align-items: center;
+    width: min(780px, calc(100dvw - var(--menu-overlay-padding) * 2));
+  }
+
+  .menu-screen-hero > .menu-title {
+    grid-column: 1;
+    grid-row: 1 / span 5;
+    margin: 0;
+  }
+
+  .menu-screen-hero > .menu-button {
+    grid-column: 2;
+  }
+
+  .menu-screen-hero > .menu-version {
+    grid-column: 1;
+    grid-row: 6;
+    margin-top: 0;
+  }
+
+  /* Short screens: slimmer chrome, and settings fields flow in two columns across the width. */
+  .menu-screen:not(.menu-screen-hero) > .menu-title {
+    margin-bottom: 10px;
+    font-size: 26px;
+  }
+
+  .menu-tabs {
+    margin-bottom: 10px;
+    padding: 4px;
+  }
+
+  .menu-tab {
+    min-height: 34px;
+    padding: 4px 10px;
+  }
+
+  .settings-menu {
+    width: min(760px, calc(100dvw - var(--menu-overlay-padding) * 2));
+  }
+
+  .settings-menu .menu-section.active {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 28px;
+    align-content: start;
+    max-height: calc(100dvh - 200px);
+  }
+
+  .settings-menu .menu-section-header {
+    grid-column: 1 / -1;
+  }
+
+  .settings-menu .menu-field {
+    margin: 8px 0;
+  }
+
+  .help-menu {
+    width: min(760px, calc(100dvw - var(--menu-overlay-padding) * 2));
+  }
+
+  .help-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 28px;
+    align-content: start;
+    max-height: calc(100dvh - 170px);
+  }
+
+  .help-bindings-grid {
+    grid-template-columns: 6.5rem 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-cloud,
+  .menu-logo,
+  .menu-button-primary {
+    animation: none;
+  }
+
+  .menu-screen,
+  .menu-button,
+  .menu-button-icon {
+    transition: none;
+  }
+}

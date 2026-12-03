@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-03 12:58 UTC · 2060 entries · 535 vendored, 1525 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-03 13:14 UTC · 2061 entries · 536 vendored, 1525 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 846 | 209 | 637 |
+| [engines](#engines) — Game engines and engine subsystems | 847 | 210 | 637 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-03 12:58 UTC · 2060 entries · 535 vendored, 1525 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 846 entries
+**Game engines and engine subsystems** — 847 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -434,6 +434,7 @@ _Generated 2026-12-03 12:58 UTC · 2060 entries · 535 vendored, 1525 reference-
 | [julius — core](entries/engines/julius-core/README.md) | engine core / runtime shell (main loop, scene or ECS plumbing) | c | AGPL-3.0 | reference | [bvschaik/julius](https://github.com/bvschaik/julius) @ `34d1ecd` |
 | [kaiju](entries/engines/kaijuengine-kaiju/README.md) | General purpose 3D and 2D game engine using Go (golang) and Vulkan with built in editor | go | MIT | vendored | [KaijuEngine/kaiju](https://github.com/KaijuEngine/kaiju) @ `c5b49f65571f` |
 | [kengine](entries/engines/phisko-kengine/README.md) | Game engine with an Entity-Component-System (ECS) architecture. Focus on ease-of-use, runtime extensibility and compile-time type safety. | c++ | MIT | vendored | [phisko/kengine](https://github.com/phisko/kengine) @ `5a0ad085cdef` |
+| [Kinema](entries/engines/2600th-kinema/README.md) | Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Ra | typescript | MIT | vendored | [2600th/Kinema](https://github.com/2600th/Kinema) @ `eddcd29d7a06` |
 | [kirpi](entries/engines/erayzesen-kirpi/README.md) | A lightweight 2D creative coding and game framework for Nim. | nim | MIT | reference | [erayzesen/kirpi](https://github.com/erayzesen/kirpi) @ `2026-03-09 (branch tip at catalogue time)` |
 | [KlayGE](entries/engines/gongminmin-klayge/README.md) | KlayGE is a cross-platform open source game engine with plugin-based architecture. | c++ | GPL-2.0 | reference | [gongminmin/KlayGE](https://github.com/gongminmin/KlayGE) @ `2026-07-17 (branch tip at catalogue time)` |
 | [korge](entries/engines/korlibs-korge/README.md) | Korge is a Multiplatform Game Engine written in Kotlin for JVM, Web, Android and iOS. | kotlin | unknown | reference | [korlibs/korge](https://github.com/korlibs/korge) @ `2026-11-20 (branch tip at catalogue time)` |
