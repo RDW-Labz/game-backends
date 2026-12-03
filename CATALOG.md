@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-03 11:54 UTC · 2059 entries · 535 vendored, 1524 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-03 12:10 UTC · 2060 entries · 535 vendored, 1525 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 845 | 209 | 636 |
+| [engines](#engines) — Game engines and engine subsystems | 846 | 209 | 637 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,10 +16,11 @@ _Generated 2026-12-03 11:54 UTC · 2059 entries · 535 vendored, 1524 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 845 entries
+**Game engines and engine subsystems** — 846 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
+| [2048-game](entries/engines/b8mi-2048-game/README.md) | A minimalist clone of the 2048 number-merging puzzle in pure python Tkinter. | python | none | reference | [b8mi/2048-game](https://github.com/b8mi/2048-game) @ `f3c20b55ae57` |
 | [24a2](entries/engines/jamesroutley-24a2/README.md) | 🏵 An ultra-minimalist game engine | typescript | MIT | reference | [jamesroutley/24a2](https://github.com/jamesroutley/24a2) @ `2026-03-01 (branch tip at catalogue time)` |
 | [2D-Platformer](entries/engines/simeonradivoev-2d-platformer/README.md) | A 2D Action Platformer Experiment made with ECS/DOTS | c# | Apache-2.0 | reference | [simeonradivoev/2D-Platformer](https://github.com/simeonradivoev/2D-Platformer) @ `2022-02-12 (branch tip at catalogue time)` |
 | [3DWorld](entries/engines/fegennari-3dworld/README.md) | 3D Procedural Game Engine Using OpenGL  | c++ | GPL-3.0 | reference | [fegennari/3DWorld](https://github.com/fegennari/3DWorld) @ `a5ab0afaed5f` |

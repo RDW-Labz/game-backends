@@ -1,0 +1,19 @@
+{
+ "added_at": "2026-12-03T12:10:41Z",
+ "category": "engines",
+ "commit": "f3c20b55ae57",
+ "delivery": "reference",
+ "description": "b8mi/2048-game \u2014 A minimalist clone of the 2048 number-merging puzzle in pure python Tkinter.",
+ "language": "python",
+ "license": "none",
+ "license_verdict": "unlicensed-reference",
+ "name": "2048-game",
+ "reference_reason": "licence: none (unlicensed-reference)",
+ "size_bytes": 8030,
+ "slug": "b8mi-2048-game",
+ "source": "github-search:topic:game-engine language:python stars:>10",
+ "stars": 39,
+ "system": "A minimalist clone of the 2048 number-merging puzzle in pure python Tkinter.",
+ "upstream": "https://github.com/b8mi/2048-game",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
