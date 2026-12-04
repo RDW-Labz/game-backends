@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-04 17:16 UTC · 2063 entries · 536 vendored, 1527 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-04 17:32 UTC · 2064 entries · 537 vendored, 1527 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 847 | 210 | 637 |
+| [engines](#engines) — Game engines and engine subsystems | 848 | 211 | 637 |
 | [physics](#physics) — Physics | 252 | 58 | 194 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-04 17:16 UTC · 2063 entries · 536 vendored, 1527 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 847 entries
+**Game engines and engine subsystems** — 848 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -437,6 +437,7 @@ _Generated 2026-12-04 17:16 UTC · 2063 entries · 536 vendored, 1527 reference-
 | [Kinema](entries/engines/2600th-kinema/README.md) | Browser 3D platformer framework: a tuned third-person controller, creatures, portals, vehicles, game feel and an in-browser level editor. Three.js (WebGPU) + Ra | typescript | MIT | vendored | [2600th/Kinema](https://github.com/2600th/Kinema) @ `eddcd29d7a06` |
 | [kirpi](entries/engines/erayzesen-kirpi/README.md) | A lightweight 2D creative coding and game framework for Nim. | nim | MIT | reference | [erayzesen/kirpi](https://github.com/erayzesen/kirpi) @ `2026-03-09 (branch tip at catalogue time)` |
 | [KlayGE](entries/engines/gongminmin-klayge/README.md) | KlayGE is a cross-platform open source game engine with plugin-based architecture. | c++ | GPL-2.0 | reference | [gongminmin/KlayGE](https://github.com/gongminmin/KlayGE) @ `2026-07-17 (branch tip at catalogue time)` |
+| [koebiten](entries/engines/sago35-koebiten/README.md) | Koebiten is a 2D game engine that runs on TinyGo. It’s inspired by Ebitengine and is characterized by its simple API. | go | MIT | vendored | [sago35/koebiten](https://github.com/sago35/koebiten) @ `0d476d29e4fa` |
 | [korge](entries/engines/korlibs-korge/README.md) | Korge is a Multiplatform Game Engine written in Kotlin for JVM, Web, Android and iOS. | kotlin | unknown | reference | [korlibs/korge](https://github.com/korlibs/korge) @ `2026-11-20 (branch tip at catalogue time)` |
 | [Korok](entries/engines/korokengine-korok/README.md) | korok.io - golang game engine | go | Zlib | reference | [KorokEngine/Korok](https://github.com/KorokEngine/Korok) @ `2021-10-23 (branch tip at catalogue time)` |
 | [kotlin-phaser](entries/engines/hiperbou-kotlin-phaser/README.md) | Use Kotlin and Phaser 2D game framework for making HTML5 games. | kotlin | MIT | reference | [hiperbou/kotlin-phaser](https://github.com/hiperbou/kotlin-phaser) @ `2023-11-08 (branch tip at catalogue time)` |

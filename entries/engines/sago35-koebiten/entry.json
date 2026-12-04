@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-04T17:32:36Z",
+ "category": "engines",
+ "commit": "0d476d29e4fa",
+ "delivery": "vendored",
+ "description": "sago35/koebiten \u2014 Koebiten is a 2D game engine that runs on TinyGo. It\u2019s inspired by Ebitengine and is characterized by its simple API.",
+ "language": "go",
+ "license": "MIT",
+ "license_file": "LICENSE.txt",
+ "license_verdict": "clean",
+ "name": "koebiten",
+ "size_bytes": 163952,
+ "slug": "sago35-koebiten",
+ "source": "github-search:game engine language:go stars:>60",
+ "stars": 61,
+ "system": "Koebiten is a 2D game engine that runs on TinyGo. It\u2019s inspired by Ebitengine and is characterized by its simple API.",
+ "upstream": "https://github.com/sago35/koebiten",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
