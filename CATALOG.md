@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-05 04:39 UTC · 2064 entries · 537 vendored, 1527 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-05 04:55 UTC · 2065 entries · 537 vendored, 1528 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generated 2026-12-05 04:39 UTC · 2064 entries · 537 vendored, 1527 reference-
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
-| [netcode](#netcode) — Networking / netcode | 171 | 47 | 124 |
+| [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 119 | 37 | 82 |
 | [procgen](#procgen) — Procedural generation | 148 | 38 | 110 |
 
@@ -1677,7 +1677,7 @@ _Generated 2026-12-05 04:39 UTC · 2064 entries · 537 vendored, 1527 reference-
 
 ## netcode
 
-**Networking / netcode** — 171 entries
+**Networking / netcode** — 172 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1831,6 +1831,7 @@ _Generated 2026-12-05 04:39 UTC · 2064 entries · 537 vendored, 1527 reference-
 | [Tekken6-native-online](entries/netcode/ekspym-tekken6-native-online/README.md) | Tekken 6 (Xbox 360) native on Windows with rollback netcode - build from your own ISO | n/a | none | reference | [Ekspym/Tekken6-native-online](https://github.com/Ekspym/Tekken6-native-online) @ `f68b65b253d8` |
 | [tenio](entries/netcode/congcoi123-tenio/README.md) | TenIO is an open-source project for making online games that includes a java NIO (Non-blocking I/O) based server specifically designed for multiplayer games and | java | MIT | vendored | [congcoi123/tenio](https://github.com/congcoi123/tenio) @ `5df792294b31` |
 | [TF.EX](entries/netcode/fcornaire-tf-ex/README.md) | Rollback netcode for TowerFall | c# | GPL-3.0 | reference | [Fcornaire/TF.EX](https://github.com/Fcornaire/TF.EX) @ `2026-11-22 (branch tip at catalogue time)` |
+| [the-unfinished-hand-online](entries/netcode/dongnguyenvie-the-unfinished-hand-online/README.md) | The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English. | rust | MIT | reference | [dongnguyenvie/the-unfinished-hand-online](https://github.com/dongnguyenvie/the-unfinished-hand-online) @ `2342faa01546` |
 | [toast-haste.framework](entries/netcode/nhn-toast-haste-framework/README.md) | TOAST Haste framework is a pure java implementation of asynchronous game server framework | java | Apache-2.0 | vendored | [nhn/toast-haste.framework](https://github.com/nhn/toast-haste.framework) @ `934509f88922` |
 | [Tolmachev-Netcode-SDK](entries/netcode/billionerleha-111-tolmachev-netcode-sdk/README.md) | Official TolmachЁv Netcode SDK v36.0.0. Deterministic synchronization, Zero Client-Side Prediction, and topological mathematics for MFT, GameDev, and IoT. | n/a | none | reference | [billionerleha-111/Tolmachev-Netcode-SDK](https://github.com/billionerleha-111/Tolmachev-Netcode-SDK) @ `e7bc77856fb7` |
 | [triebwerk](entries/netcode/awdng-triebwerk/README.md) | triebwerk is a simple multiplayer game server written in Golang. | go | MIT | reference | [awdng/triebwerk](https://github.com/awdng/triebwerk) @ `2026-11-23 (branch tip at catalogue time)` |

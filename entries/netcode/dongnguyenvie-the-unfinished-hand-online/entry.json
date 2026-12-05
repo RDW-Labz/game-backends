@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-05T04:55:48Z",
+ "category": "netcode",
+ "commit": "2342faa01546",
+ "delivery": "reference",
+ "description": "dongnguyenvie/the-unfinished-hand-online \u2014 The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English.",
+ "language": "rust",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "the-unfinished-hand-online",
+ "reference_reason": "size gate: 18 MB",
+ "size_bytes": 19522951,
+ "slug": "dongnguyenvie-the-unfinished-hand-online",
+ "source": "github-search:websocket game server stars:>40",
+ "stars": 42,
+ "system": "The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English.",
+ "upstream": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
