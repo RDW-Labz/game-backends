@@ -1,11 +1,11 @@
 # game-backends — catalogue
 
-_Generated 2026-12-05 13:43 UTC · 2065 entries · 537 vendored, 1528 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-05 13:59 UTC · 2067 entries · 537 vendored, 1530 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 848 | 211 | 637 |
-| [physics](#physics) — Physics | 252 | 58 | 194 |
+| [physics](#physics) — Physics | 254 | 58 | 196 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
@@ -871,7 +871,7 @@ _Generated 2026-12-05 13:43 UTC · 2065 entries · 537 vendored, 1528 reference-
 
 ## physics
 
-**Physics** — 252 entries
+**Physics** — 254 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -935,6 +935,7 @@ _Generated 2026-12-05 13:43 UTC · 2065 entries · 537 vendored, 1528 reference-
 | [CompactNSearch](entries/physics/interactivecomputergraphics-compactnsearch/README.md) | A C++ library to compute neighborhood information for point clouds within a fixed radius. Suitable for many applications, e.g. neighborhood search for SPH fluid | c++ | MIT | reference | [InteractiveComputerGraphics/CompactNSearch](https://github.com/InteractiveComputerGraphics/CompactNSearch) @ `2026-09-01 (branch tip at catalogue time)` |
 | [ComposePhysicsLayout](entries/physics/klassenkonstantin-composephysicslayout/README.md) | A custom Compose layout backed by a physics engine | kotlin | unknown | reference | [KlassenKonstantin/ComposePhysicsLayout](https://github.com/KlassenKonstantin/ComposePhysicsLayout) @ `2023-05-14 (branch tip at catalogue time)` |
 | [comsol-multiphysics](entries/physics/sergey-group1-comsol-multiphysics/README.md) | Comsol Multiphysics: multiphysics simulation platform for Windows 10/11, with finite element analysis, coupled physics interfaces, CAD import and parametric swe | rust | CC-BY-SA-4.0 | reference | [sergey-group1/comsol-multiphysics](https://github.com/sergey-group1/comsol-multiphysics) @ `9e3d5c80555c` |
+| [comsol-multiphysics-6-3](entries/physics/l4uren66-comsol-multiphysics-6-3/README.md) | Comsol Multiphysics 6 3: multiphysics simulation platform for Windows 10/11, with coupled physics interfaces, CAD import, parametric sweeps and post-processing  | rust | CC-BY-SA-4.0 | reference | [l4uren66/comsol-multiphysics-6-3](https://github.com/l4uren66/comsol-multiphysics-6-3) @ `34078ce7e6e6` |
 | [confetti](entries/physics/jinatonic-confetti/README.md) | An Android particle system library for displaying confetti! | java | Apache-2.0 | vendored | [jinatonic/confetti](https://github.com/jinatonic/confetti) @ `db8a475f7716` |
 | [crashcat](entries/physics/isaac-mason-crashcat/README.md) | physics engine for javascript, built for games, simulations, and creative websites | typescript | MIT | reference | [isaac-mason/crashcat](https://github.com/isaac-mason/crashcat) @ `2026-10-30 (branch tip at catalogue time)` |
 | [csgrs](entries/physics/timschmidt-csgrs/README.md) | Multi-modal exact geometric computation CAD/CAM kernel in Rust | rust | MIT | reference | [timschmidt/csgrs](https://github.com/timschmidt/csgrs) @ `939eee5e17c6` |
@@ -1122,6 +1123,7 @@ _Generated 2026-12-05 13:43 UTC · 2065 entries · 537 vendored, 1528 reference-
 | [verlet-js](entries/physics/subprotocol-verlet-js/README.md) | A simple Verlet physics engine written in javascript | javascript | unknown | reference | [subprotocol/verlet-js](https://github.com/subprotocol/verlet-js) @ `2019-10-18 (branch tip at catalogue time)` |
 | [VerletClothMeshComponent](entries/physics/niallhornfx-verletclothmeshcomponent/README.md) | Cloth Simulation using Position Based Dynamics (PBD) with Verlet integration in Unreal Engine 4 | c++ | MIT | reference | [NiallHornFX/VerletClothMeshComponent](https://github.com/NiallHornFX/VerletClothMeshComponent) @ `2023-11-26 (branch tip at catalogue time)` |
 | [Verly.js](entries/physics/anuraghazra-verly-js/README.md) | :red_circle::wavy_dash::large_blue_circle::wavy_dash::black_circle: Easy to integrate Verlet physics engine. :link:  | javascript | MIT | reference | [anuraghazra/Verly.js](https://github.com/anuraghazra/Verly.js) @ `2025-02-19 (branch tip at catalogue time)` |
+| [video-copilot-orb](entries/physics/makaro5057-video-copilot-orb/README.md) | Video Copilot Orb: motion graphics plugin suite for Windows 10/11, with 3D particle rendering, volumetric lighting, physics-based animation and preset effect li | rust | CC-BY-SA-4.0 | reference | [makaro5057/video-copilot-orb](https://github.com/makaro5057/video-copilot-orb) @ `d4ab75222c2f` |
 | [VMF-to-PBR](entries/physics/lavashikk-vmf-to-pbr/README.md) | A custom VMF pre-processor and raytraced light baker for Source Engine. Bridges legacy lighting with modern Physically Based Shading (PBS) by generating cluster | rust | unknown | reference | [LaVashikk/VMF-to-PBR](https://github.com/LaVashikk/VMF-to-PBR) @ `2026-05-17 (branch tip at catalogue time)` |
 | [VPhysics-Jolt](entries/physics/misyltoad-vphysics-jolt/README.md) | Volt (VPhysics Jolt) is a replacement physics module for the Source Engine. | c++ | MIT | reference | [misyltoad/VPhysics-Jolt](https://github.com/misyltoad/VPhysics-Jolt) @ `2025-05-18 (branch tip at catalogue time)` |
 | [wck](entries/physics/jesses-wck/README.md) | Box2d Flash Alchemy Port + World Construction Kit (AS3 Physics Engine) | actionscript | Zlib | vendored | [jesses/wck](https://github.com/jesses/wck) @ `5945c358c898` |

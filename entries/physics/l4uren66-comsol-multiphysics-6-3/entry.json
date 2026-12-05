@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-05T13:59:37Z",
+ "category": "physics",
+ "commit": "34078ce7e6e6",
+ "delivery": "reference",
+ "description": "l4uren66/comsol-multiphysics-6-3 \u2014 Comsol Multiphysics 6 3: multiphysics simulation platform for Windows 10/11, with coupled physics interfaces, CAD import, parametric sweeps and post-processing plots for engineers and research scientists.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "comsol-multiphysics-6-3",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 10528,
+ "slug": "l4uren66-comsol-multiphysics-6-3",
+ "source": "github-search:physics language:rust stars:>25",
+ "stars": 34,
+ "system": "Comsol Multiphysics 6 3: multiphysics simulation platform for Windows 10/11, with coupled physics interfaces, CAD import, parametric sweeps and post-processing ",
+ "upstream": "https://github.com/l4uren66/comsol-multiphysics-6-3",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

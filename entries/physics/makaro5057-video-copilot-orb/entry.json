@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-05T13:59:35Z",
+ "category": "physics",
+ "commit": "d4ab75222c2f",
+ "delivery": "reference",
+ "description": "makaro5057/video-copilot-orb \u2014 Video Copilot Orb: motion graphics plugin suite for Windows 10/11, with 3D particle rendering, volumetric lighting, physics-based animation and preset effect libraries for After Effects motion designers.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "video-copilot-orb",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 11266,
+ "slug": "makaro5057-video-copilot-orb",
+ "source": "github-search:physics language:rust stars:>25",
+ "stars": 36,
+ "system": "Video Copilot Orb: motion graphics plugin suite for Windows 10/11, with 3D particle rendering, volumetric lighting, physics-based animation and preset effect li",
+ "upstream": "https://github.com/makaro5057/video-copilot-orb",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
