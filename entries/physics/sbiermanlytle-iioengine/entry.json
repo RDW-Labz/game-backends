@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-06T04:39:09Z",
+ "category": "physics",
+ "commit": "2c5960388407",
+ "delivery": "vendored",
+ "description": "sbiermanlytle/iioengine \u2014 A 2D game engine for the browser: top-down, isometric, side-scrolling and racing views, with optional Box2D physics",
+ "language": "javascript",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "iioengine",
+ "size_bytes": 2245410,
+ "slug": "sbiermanlytle-iioengine",
+ "source": "github-search:physics engine 2d stars:>60",
+ "stars": 457,
+ "system": "A 2D game engine for the browser: top-down, isometric, side-scrolling and racing views, with optional Box2D physics",
+ "upstream": "https://github.com/sbiermanlytle/iioengine",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

@@ -1,11 +1,11 @@
 # game-backends — catalogue
 
-_Generated 2026-12-06 04:23 UTC · 2067 entries · 537 vendored, 1530 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-06 04:39 UTC · 2068 entries · 538 vendored, 1530 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 848 | 211 | 637 |
-| [physics](#physics) — Physics | 254 | 58 | 196 |
+| [physics](#physics) — Physics | 255 | 59 | 196 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
@@ -871,7 +871,7 @@ _Generated 2026-12-06 04:23 UTC · 2067 entries · 537 vendored, 1530 reference-
 
 ## physics
 
-**Physics** — 254 entries
+**Physics** — 255 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -981,6 +981,7 @@ _Generated 2026-12-06 04:23 UTC · 2067 entries · 537 vendored, 1530 reference-
 | [HC](entries/physics/vrld-hc/README.md) | General purpose collision detection library for the use with LÖVE. | lua | unknown | reference | [vrld/HC](https://github.com/vrld/HC) @ `2025-12-31 (branch tip at catalogue time)` |
 | [hypersomnia — physics](entries/physics/hypersomnia-physics/README.md) | rigid-body collision and dynamics | h | AGPL-3.0 | reference | [TeamHypersomnia/Hypersomnia](https://github.com/TeamHypersomnia/Hypersomnia) @ `0049839` |
 | [hypervis](entries/physics/t-veor-hypervis/README.md) | A silly 4D physics simulation. | rust | none | reference | [t-veor/hypervis](https://github.com/t-veor/hypervis) @ `0231e7cd84d8` |
+| [iioengine](entries/physics/sbiermanlytle-iioengine/README.md) | A 2D game engine for the browser: top-down, isometric, side-scrolling and racing views, with optional Box2D physics | javascript | MIT | vendored | [sbiermanlytle/iioengine](https://github.com/sbiermanlytle/iioengine) @ `2c5960388407` |
 | [Illuminant](entries/physics/sq-illuminant/README.md) | Realtime 2D lighting and particle system library | c# | none | reference | [sq/Illuminant](https://github.com/sq/Illuminant) @ `3ef6d14e4383` |
 | [ImpulseEngine](entries/physics/randygaul-impulseengine/README.md) | Simple, open source, 2D impulse based physics engine for educational use. | c++ | Zlib | reference | [RandyGaul/ImpulseEngine](https://github.com/RandyGaul/ImpulseEngine) @ `2019-10-28 (branch tip at catalogue time)` |
 | [inertia](entries/physics/aclfe-inertia/README.md) | A physics sandbox that runs in your terminal: rigid bodies, n-body gravity, cloth, and fluid, projected in 3D onto braille with no GPU. | rust | Apache-2.0 | reference | [aclfe/inertia](https://github.com/aclfe/inertia) @ `2026-07-19 (branch tip at catalogue time)` |

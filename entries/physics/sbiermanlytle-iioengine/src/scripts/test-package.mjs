@@ -1,0 +1,160 @@
+// Checks the published package the way a game installs it: builds, packs the tarball, installs it
+// into an empty project without box2d3-wasm, and checks that Box2D is neither installed nor
+// referenced by the core entry, and that `iioengine/box2d` explains how to install it. Then it
+// installs box2d3-wasm and checks that `box2d()` loads it, that GUIDE.md ships and its code
+// typechecks against the package, and that `npx iioengine agents` works.
+//
+//   npm run test:package               build, pack, install, check
+//   npm run test:package -- --no-build reuse the current dist/
+import { execFileSync } from 'node:child_process'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = resolve(fileURLToPath(import.meta.url), '../..')
+const npm = process.platform === 'win32' ? 'npm.cmd' : 'npm'
+const run = (args, cwd) => execFileSync(npm, args, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] })
+
+let failures = 0
+function check(ok, message) {
+  console.log(`${ok ? 'ok  ' : 'FAIL'} ${message}`)
+  if (!ok) failures++
+}
+
+if (!process.argv.includes('--no-build')) run(['run', 'build'], root)
+
+const work = mkdtempSync(join(tmpdir(), 'iioengine-package-'))
+try {
+  const packed = JSON.parse(run(['pack', '--json', '--pack-destination', work], root))
+  const tarball = join(work, packed[0].filename)
+
+  const app = join(work, 'app')
+  mkdirSync(app)
+  writeFileSync(join(app, 'package.json'), JSON.stringify({ name: 'app', private: true, type: 'module' }))
+  run(['install', '--no-audit', '--no-fund', tarball], app)
+
+  const pkg = join(app, 'node_modules', 'iioengine')
+  check(existsSync(pkg), 'iioengine is installed')
+  check(!existsSync(join(app, 'node_modules', 'box2d3-wasm')), 'box2d3-wasm is not installed')
+
+  // Every built file except the box2d entry: the core entry, the UMD build and any shared chunk.
+  const dist = join(pkg, 'dist')
+  const scripts = readdirSync(dist).filter((f) => /\.(m?js|cjs)$/.test(f) && f !== 'box2d.js')
+  check(scripts.includes('iio.js') && scripts.includes('iio.umd.cjs'), `core builds are present (${scripts.join(', ')})`)
+  for (const file of scripts) {
+    check(!readFileSync(join(dist, file), 'utf8').includes('box2d3-wasm'), `dist/${file} does not reference box2d3-wasm`)
+  }
+  check(existsSync(join(dist, 'box2d.js')), 'dist/box2d.js is present')
+  check(existsSync(join(dist, 'box2d', 'index.d.ts')), 'dist/box2d/index.d.ts is present')
+
+  // Node resolves the package from the app, as a game would.
+  writeFileSync(
+    join(app, 'check.mjs'),
+    `
+import * as iio from 'iioengine'
+import { box2d } from 'iioengine/box2d'
+if (typeof iio.sideScroller !== 'function') throw new Error('core entry did not load')
+// A game without a canvas: a scene, a projection and the hooks physics uses.
+const scene = new iio.Scene()
+const game = {
+  projection: iio.sideScroller({ gravity: 10 }),
+  scene,
+  onAfterUpdate: (fn) => scene.onAfterUpdate(fn),
+  onRemove: (fn) => scene.onRemove(fn),
+  onDestroy: () => () => {},
+}
+try {
+  const physics = await box2d(game)
+  const crate = scene.add({ pos: [0, 5], collider: { box: [1, 1] }, behaviors: [physics.body()] })
+  for (let i = 0; i < 30; i++) scene.step(1 / 60)
+  physics.destroy()
+  console.log(crate.pos.y < 5 ? 'RESOLVED' : 'body did not fall')
+} catch (e) {
+  console.log(String(e && e.message))
+}
+`,
+  )
+  const box2dResult = () => execFileSync(process.execPath, ['check.mjs'], { cwd: app, encoding: 'utf8' }).trim()
+  const missing = box2dResult()
+  check(missing.includes('npm install box2d3-wasm'), `box2d() without box2d3-wasm rejects with the install message (got: ${missing})`)
+
+  const peer = JSON.parse(readFileSync(join(root, 'node_modules', 'box2d3-wasm', 'package.json'), 'utf8')).version
+  run(['install', '--no-audit', '--no-fund', `box2d3-wasm@${peer}`], app)
+  const installed = box2dResult()
+  check(installed === 'RESOLVED', `box2d() loads box2d3-wasm once it is installed, and a body falls (got: ${installed})`)
+
+  // A CommonJS TypeScript game: requires the core, imports the ES-only Box2D entry, and passes it
+  // the core's Game. Both entries must describe Game with the same declarations.
+  writeFileSync(
+    join(app, 'check.cts'),
+    `
+import iio = require('iioengine')
+async function main() {
+  const { box2d } = await import('iioengine/box2d')
+  const game: iio.Game = iio.start(document.createElement('canvas'), { projection: iio.sideScroller() })
+  await box2d(game)
+}
+void main()
+`,
+  )
+  const tsc = join(root, 'node_modules', 'typescript', 'bin', 'tsc')
+  let typecheck = ''
+  try {
+    execFileSync(
+      process.execPath,
+      [tsc, '--ignoreConfig', '--noEmit', '--strict', '--skipLibCheck', '--module', 'nodenext', '--target', 'es2022', '--lib', 'es2022,dom', 'check.cts'],
+      { cwd: app, encoding: 'utf8' },
+    )
+  } catch (e) {
+    typecheck = String(e.stdout || e.message)
+  }
+  check(typecheck === '', `a CommonJS game typechecks with the core from require and Box2D from import()${typecheck ? `\n${typecheck}` : ''}`)
+
+  // The guide for coding agents ships at the path `npx iioengine agents` points them to.
+  const guide = join(pkg, 'GUIDE.md')
+  check(existsSync(guide), 'GUIDE.md is in the package')
+  check(
+    readFileSync(guide, 'utf8') === readFileSync(join(root, 'GUIDE.md'), 'utf8'),
+    'the installed GUIDE.md matches the repository',
+  )
+
+  // Every TypeScript block in the guide compiles against the installed package, as in a game.
+  const lines = readFileSync(guide, 'utf8').split('\n')
+  const snippets = []
+  for (let i = 0; i < lines.length; i++) {
+    if (lines[i] !== '```ts') continue
+    const start = i + 1
+    while (i + 1 < lines.length && lines[i + 1] !== '```') i++
+    const name = `guide-line-${start + 1}.ts`
+    writeFileSync(join(app, name), `${lines.slice(start, i + 1).join('\n')}\nexport {}\n`)
+    snippets.push(name)
+  }
+  let guideErrors = ''
+  try {
+    execFileSync(
+      process.execPath,
+      [tsc, '--ignoreConfig', '--noEmit', '--strict', '--noUncheckedIndexedAccess', '--skipLibCheck', '--module', 'esnext', '--moduleResolution', 'bundler', '--target', 'es2022', '--lib', 'es2022,dom,dom.iterable', ...snippets],
+      { cwd: app, encoding: 'utf8' },
+    )
+  } catch (e) {
+    guideErrors = String(e.stdout || e.message)
+  }
+  check(snippets.length > 0 && guideErrors === '', `the guide's ${snippets.length} TypeScript blocks typecheck against the package${guideErrors ? `\n${guideErrors}` : ''}`)
+
+  // `npx iioengine agents` runs from the installed package and points at the installed guide.
+  const npx = process.platform === 'win32' ? 'npx.cmd' : 'npx'
+  const agentsOut = execFileSync(npx, ['--no-install', 'iioengine', 'agents'], { cwd: app, encoding: 'utf8' })
+  const agentsMd = existsSync(join(app, 'AGENTS.md')) ? readFileSync(join(app, 'AGENTS.md'), 'utf8') : ''
+  check(agentsOut.includes('AGENTS.md: created') && agentsMd.includes('node_modules/iioengine/GUIDE.md'), 'npx iioengine agents writes AGENTS.md pointing at the guide')
+  check(!agentsOut.includes('is not there yet'), 'npx iioengine agents finds the installed guide')
+  check(existsSync(join(app, '.claude', 'skills', 'iioengine', 'SKILL.md')), 'npx iioengine agents writes the skill')
+} finally {
+  rmSync(work, { recursive: true, force: true })
+}
+
+if (failures) {
+  console.error(`\n${failures} packaging check(s) failed`)
+  process.exit(1)
+}
+console.log('\npackaging checks passed')
