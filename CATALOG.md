@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-06 12:39 UTC · 2069 entries · 538 vendored, 1531 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-06 12:55 UTC · 2070 entries · 538 vendored, 1532 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generated 2026-12-06 12:39 UTC · 2069 entries · 538 vendored, 1531 reference-
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
-| [procgen](#procgen) — Procedural generation | 148 | 38 | 110 |
+| [procgen](#procgen) — Procedural generation | 149 | 38 | 111 |
 
 
 ## engines
@@ -1986,7 +1986,7 @@ _Generated 2026-12-06 12:39 UTC · 2069 entries · 538 vendored, 1531 reference-
 
 ## procgen
 
-**Procedural generation** — 148 entries
+**Procedural generation** — 149 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -2130,6 +2130,7 @@ _Generated 2026-12-06 12:39 UTC · 2069 entries · 538 vendored, 1531 reference-
 | [veloren — world](entries/procgen/veloren-world/README.md) | world generation (terrain, biomes, caves, structures) | rust | GPL-3.0 | reference | [veloren/veloren.git](https://github.com/veloren/veloren.git) @ `cd75076cf157` |
 | [VNameGenerator](entries/procgen/valkryst-vnamegenerator/README.md) | A Java implementation of various procedural name generation algorithms, including combinatorial, consonant vowel, context-free grammar, and Markov chain. | java | Apache-2.0 | vendored | [Valkryst/VNameGenerator](https://github.com/Valkryst/VNameGenerator) @ `9474a09951a6` |
 | [VoxModSynth](entries/procgen/sylefeb-voxmodsynth/README.md) | A simple, efficient, easily hackable C++ implementation of 3d model synthesis / wave function collapse | c++ | MIT | vendored | [sylefeb/VoxModSynth](https://github.com/sylefeb/VoxModSynth) @ `007203eca947` |
+| [vue-xstream](entries/procgen/semyon-dong4-vue-xstream/README.md) | Vue Xstream: 3D terrain and landscape renderer for Windows 10/11, with procedural terrain generation, ecosystem population, spectral atmosphere and cloud layers | rust | CC-BY-SA-4.0 | reference | [semyon-dong4/vue-xstream](https://github.com/semyon-dong4/vue-xstream) @ `0370994b71aa` |
 | [Wave-Function-Collapse](entries/procgen/codingtrain-wave-function-collapse/README.md) | see upstream | javascript | unknown | reference | [CodingTrain/Wave-Function-Collapse](https://github.com/CodingTrain/Wave-Function-Collapse) @ `2025-06-10 (branch tip at catalogue time)` |
 | [WaveFunctionCollapse](entries/procgen/avihuxp-wavefunctioncollapse/README.md) | Implementation of the overlapping model of the Wave Function Collapse algorithm | python | MIT | vendored | [avihuxp/WaveFunctionCollapse](https://github.com/avihuxp/WaveFunctionCollapse) @ `00f3720cbe4d` |
 | [WaveFunctionCollapse](entries/procgen/wavefunctioncollapse/README.md) | constraint-based tile/bitmap generation | c# | MIT | vendored | [mxgmn/WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) @ `de7d22e705e8` |

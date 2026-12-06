@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-06T12:55:07Z",
+ "category": "procgen",
+ "commit": "0370994b71aa",
+ "delivery": "reference",
+ "description": "semyon-dong4/vue-xstream \u2014 Vue Xstream: 3D terrain and landscape renderer for Windows 10/11, with procedural terrain generation, ecosystem population, spectral atmosphere and cloud layers for environment artists and matte painters.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "vue-xstream",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 8231,
+ "slug": "semyon-dong4-vue-xstream",
+ "source": "github-search:procedural generation stars:>80",
+ "stars": 112,
+ "system": "Vue Xstream: 3D terrain and landscape renderer for Windows 10/11, with procedural terrain generation, ecosystem population, spectral atmosphere and cloud layers",
+ "upstream": "https://github.com/semyon-dong4/vue-xstream",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
