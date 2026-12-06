@@ -5631,3 +5631,6 @@ One line per 15-minute extension tick, newest last.
 - **2026-12-06 15:19 UTC** — tick 1857: +0 screened, +0 reference, 53 skipped, catalogue=2072
 
 - **2026-12-06 15:35 UTC** — tick 1858: +0 screened, +0 reference, 60 skipped, catalogue=2072
+
+- **2026-12-06 15:51 UTC** — tick 1859: +1 screened, +0 reference, 57 skipped, catalogue=2073
+  - added engines/mixel-games-mixel-desktop (MIT, vendored)

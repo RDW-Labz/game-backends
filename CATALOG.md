@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-06 15:35 UTC · 2072 entries · 538 vendored, 1534 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-06 15:51 UTC · 2073 entries · 539 vendored, 1534 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 848 | 211 | 637 |
+| [engines](#engines) — Game engines and engine subsystems | 849 | 212 | 637 |
 | [physics](#physics) — Physics | 255 | 59 | 196 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-06 15:35 UTC · 2072 entries · 538 vendored, 1534 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 848 entries
+**Game engines and engine subsystems** — 849 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -496,6 +496,7 @@ _Generated 2026-12-06 15:35 UTC · 2072 entries · 538 vendored, 1534 reference-
 | [mirage](entries/engines/natecurtiss-mirage/README.md) | A small 2D C# game engine I made in about 24 hours. | c# | MIT | reference | [natecurtiss/mirage](https://github.com/natecurtiss/mirage) @ `2022-06-21 (branch tip at catalogue time)` |
 | [miu2d](entries/engines/luckyyyyy-miu2d/README.md) | Miu2D is a 2D RPG game engine built with Rust + TypeScript + React + Canvas, designed for the Web platform. 剑侠情缘2/月影传说/新剑侠情缘网页复刻版 | typescript | MIT | reference | [luckyyyyy/miu2d](https://github.com/luckyyyyy/miu2d) @ `2026-09-06 (branch tip at catalogue time)` |
 | [Mix](entries/engines/arvidsson-mix/README.md) | C++ minimal entity-component system single header library  | c++ | MIT | reference | [arvidsson/Mix](https://github.com/arvidsson/Mix) @ `2018-08-23 (branch tip at catalogue time)` |
+| [mixel-desktop](entries/engines/mixel-games-mixel-desktop/README.md) | Open-Source AI Game Studio & 3D Toy Engine (<120MB) — build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87  | typescript | MIT | vendored | [mixel-games/mixel-desktop](https://github.com/mixel-games/mixel-desktop) @ `2c2207e9c80d` |
 | [mizu](entries/engines/sedyh-mizu/README.md) | Entity Component System framework for Ebitengine | go | MIT | vendored | [sedyh/mizu](https://github.com/sedyh/mizu) @ `f4fbe1877056` |
 | [MLEM](entries/engines/ellpeck-mlem/README.md) | Libraries for MonoGame and FNA that provide abstractions, quality of life improvements and additional features like a ui system and easy input handling. | c# | MIT | reference | [Ellpeck/MLEM](https://github.com/Ellpeck/MLEM) @ `2026-11-17 (branch tip at catalogue time)` |
 | [MonoGame](entries/engines/monogame/README.md) | XNA-compatible framework: content pipeline, gfx, input | c# | MS-PL | reference | [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) @ `76ed1c24f7db` |

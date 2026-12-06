@@ -1,0 +1,41 @@
+{
+  "name": "mixel-desktop-monorepo",
+  "version": "2.0.0-alpha.3",
+  "private": true,
+  "description": "Mixel Studio Desktop & Open-Core SDK Monorepo (Electron shell, @mixel/avatar-3d, @mixel/sdk, @mixel/cli, @mixel/skills)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mixel-games/mixel-desktop.git"
+  },
+  "scripts": {
+    "audit": "node scripts/audit-open-core.mjs",
+    "audit:desktop": "npm run audit --workspace=@mixel/studio-desktop",
+    "typecheck": "npm run typecheck --workspace=@mixel/protocol && npm run typecheck --workspace=@mixel/bridge-core && npm run typecheck --workspace=@mixel/avatar-3d && npm run typecheck --workspace=@mixel/studio-desktop",
+    "test": "npm test --workspace=@mixel/avatar-3d && npm test --workspace=@mixel/skills && npm test --workspace=@mixel/studio-desktop",
+    "build:desktop": "npm run build --workspace=@mixel/studio-desktop",
+    "pack:win": "npm run pack:win --workspace=@mixel/studio-desktop",
+    "pack:mac": "npm run pack:mac --workspace=@mixel/studio-desktop",
+    "pack:linux": "npm run pack:linux --workspace=@mixel/studio-desktop"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.59.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "three": "^0.180.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}

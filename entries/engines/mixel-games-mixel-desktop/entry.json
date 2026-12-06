@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-06T15:51:07Z",
+ "category": "engines",
+ "commit": "2c2207e9c80d",
+ "delivery": "vendored",
+ "description": "mixel-games/mixel-desktop \u2014 Open-Source AI Game Studio & 3D Toy Engine (<120MB) \u2014 build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87 craft skills, 3D Designer-Toy Avatars, 3s AI-filled rooms, live tuning, multi-channel export (itch.io, WeChat, TapTap) & 70-80% IAP revshare on mixel.games.",
+ "language": "typescript",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "mixel-desktop",
+ "size_bytes": 1156186,
+ "slug": "mixel-games-mixel-desktop",
+ "source": "github-search:game engine language:typescript stars:>40",
+ "stars": 71,
+ "system": "Open-Source AI Game Studio & 3D Toy Engine (<120MB) \u2014 build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87 ",
+ "upstream": "https://github.com/mixel-games/mixel-desktop",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
