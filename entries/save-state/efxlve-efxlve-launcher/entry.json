@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-06T12:07:07Z",
+ "category": "save-state",
+ "commit": "4f457e710bd4",
+ "delivery": "reference",
+ "description": "efxlve/efxlve_launcher \u2014 Open-source game launcher for every PC store: Epic, GOG, Steam, Xbox, EA, Ubisoft, Battle.net, Amazon and Riot in one library, with an in-game overlay, achievements, cloud saves and Spotify/Discord presence.",
+ "language": "rust",
+ "license": "GPL-3.0",
+ "license_file": "LICENSE",
+ "license_verdict": "copyleft-reference",
+ "name": "efxlve_launcher",
+ "reference_reason": "licence: GPL-3.0 (copyleft-reference)",
+ "size_bytes": 16088678,
+ "slug": "efxlve-efxlve-launcher",
+ "source": "github-search:save game library stars:>10",
+ "stars": 11,
+ "system": "Open-source game launcher for every PC store: Epic, GOG, Steam, Xbox, EA, Ubisoft, Battle.net, Amazon and Riot in one library, with an in-game overlay, achievem",
+ "upstream": "https://github.com/efxlve/efxlve_launcher",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

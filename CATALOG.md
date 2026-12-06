@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-06 11:51 UTC · 2068 entries · 538 vendored, 1530 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-06 12:07 UTC · 2069 entries · 538 vendored, 1531 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Generated 2026-12-06 11:51 UTC · 2068 entries · 538 vendored, 1530 reference-
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
-| [save-state](#save-state) — Save / state systems | 119 | 37 | 82 |
+| [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
 | [procgen](#procgen) — Procedural generation | 148 | 38 | 110 |
 
 
@@ -1859,7 +1859,7 @@ _Generated 2026-12-06 11:51 UTC · 2068 entries · 538 vendored, 1530 reference-
 
 ## save-state
 
-**Save / state systems** — 119 entries
+**Save / state systems** — 120 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1893,6 +1893,7 @@ _Generated 2026-12-06 11:51 UTC · 2068 entries · 538 vendored, 1530 reference-
 | [deser](entries/save-state/mitsuhiko-deser/README.md) | Experimental rust serialization library | rust | Apache-2.0 | reference | [mitsuhiko/deser](https://github.com/mitsuhiko/deser) @ `2026-10-26 (branch tip at catalogue time)` |
 | [DreamBotQuester](entries/save-state/notsinan-dreambotquester/README.md) | DreamBotQuester is a powerful Java library that allows players of the popular online game, RuneScape, to automate their quests using the DreamBot API. With a ra | java | MIT | reference | [NotSinan/DreamBotQuester](https://github.com/NotSinan/DreamBotQuester) @ `2023-04-30 (branch tip at catalogue time)` |
 | [ea-desktop](entries/save-state/highmoontree-ea-desktop/README.md) | Ea Desktop for Windows 10/11. Launches, installs and updates your game library from one hub, tracks playtime and manages friends, cloud saves and in-game overla | n/a | unknown | reference | [HighMoonTree/ea-desktop](https://github.com/HighMoonTree/ea-desktop) @ `2026-11-25 (branch tip at catalogue time)` |
+| [efxlve_launcher](entries/save-state/efxlve-efxlve-launcher/README.md) | Open-source game launcher for every PC store: Epic, GOG, Steam, Xbox, EA, Ubisoft, Battle.net, Amazon and Riot in one library, with an in-game overlay, achievem | rust | GPL-3.0 | reference | [efxlve/efxlve_launcher](https://github.com/efxlve/efxlve_launcher) @ `4f457e710bd4` |
 | [epic-games-launcher](entries/save-state/fatoudesai-epic-games-launcher/README.md) | Epic Games Launcher for Windows 10/11. Launches Unreal Engine projects and downloaded games from one library, handles updates and installs, and connects to the  | n/a | CC-BY-SA-4.0 | reference | [FatouDesai/epic-games-launcher](https://github.com/FatouDesai/epic-games-launcher) @ `dd72aaf6c891` |
 | [evolu](entries/save-state/evoluhq-evolu/README.md) | Local-first platform and TypeScript library | typescript | MIT | reference | [evoluhq/evolu](https://github.com/evoluhq/evolu) @ `4eedb2272841` |
 | [ex_image_info](entries/save-state/group4layers-ex-image-info/README.md) | ExImageInfo is an Elixir library to parse images (binaries) and get the dimensions (size), detected mime-type and overall validity for a set of image formats. I | elixir | unknown | reference | [Group4Layers/ex_image_info](https://github.com/Group4Layers/ex_image_info) @ `2025-03-28 (branch tip at catalogue time)` |
