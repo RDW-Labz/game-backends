@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-06T13:11:06Z",
+ "category": "procgen",
+ "commit": "501f28d4194c",
+ "delivery": "reference",
+ "description": "sergeypeterson/gaea-2 \u2014 Gaea 2: procedural terrain generation toolkit for Windows 10/11, with erosion simulation, terrain masking, multi-layer material blending and node-based graph editing for 3D environment and VFX artists.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "gaea-2",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 12570,
+ "slug": "sergeypeterson-gaea-2",
+ "source": "github-search:procedural generation stars:>80",
+ "stars": 109,
+ "system": "Gaea 2: procedural terrain generation toolkit for Windows 10/11, with erosion simulation, terrain masking, multi-layer material blending and node-based graph ed",
+ "upstream": "https://github.com/sergeypeterson/gaea-2",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

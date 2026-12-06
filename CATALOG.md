@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-06 12:55 UTC · 2070 entries · 538 vendored, 1532 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-06 13:11 UTC · 2072 entries · 538 vendored, 1534 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -11,7 +11,7 @@ _Generated 2026-12-06 12:55 UTC · 2070 entries · 538 vendored, 1532 reference-
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
-| [procgen](#procgen) — Procedural generation | 149 | 38 | 111 |
+| [procgen](#procgen) — Procedural generation | 151 | 38 | 113 |
 
 
 ## engines
@@ -1986,7 +1986,7 @@ _Generated 2026-12-06 12:55 UTC · 2070 entries · 538 vendored, 1532 reference-
 
 ## procgen
 
-**Procedural generation** — 149 entries
+**Procedural generation** — 151 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -2034,6 +2034,7 @@ _Generated 2026-12-06 12:55 UTC · 2070 entries · 538 vendored, 1532 reference-
 | [freeminer — mapgen](entries/procgen/freeminer-mapgen/README.md) | procedural map/world/level generation | h | LGPL-2.1 | reference | [freeminer/freeminer](https://github.com/freeminer/freeminer) @ `e31670e` |
 | [freeminer — mapgen](entries/procgen/freeminer-src-mapgen/README.md) | voxel map generation (biomes, caves, ores) | c++ | LGPL-2.1 | reference | [freeminer/freeminer](https://github.com/freeminer/freeminer) @ `e31670e9d074` |
 | [gaea](entries/procgen/gaea-godot-gaea/README.md) | Procedural generation add-on for Godot 4. | gdscript | MIT | reference | [gaea-godot/gaea](https://github.com/gaea-godot/gaea) @ `2026-10-18 (branch tip at catalogue time)` |
+| [gaea-2](entries/procgen/sergeypeterson-gaea-2/README.md) | Gaea 2: procedural terrain generation toolkit for Windows 10/11, with erosion simulation, terrain masking, multi-layer material blending and node-based graph ed | rust | CC-BY-SA-4.0 | reference | [sergeypeterson/gaea-2](https://github.com/sergeypeterson/gaea-2) @ `501f28d4194c` |
 | [gdTree3D](entries/procgen/jeksun97-gdtree3d/README.md) | 🌳 Plugin for procedural generation of 3D trees of varying complexity for Godot Engine. | c++ | MIT | vendored | [JekSun97/gdTree3D](https://github.com/JekSun97/gdTree3D) @ `e9ec657b0ee3` |
 | [generator](entries/procgen/ilmola-generator/README.md) | A procedural geometry generation library for C++11 | c++ | LGPL-2.1 | reference | [ilmola/generator](https://github.com/ilmola/generator) @ `2023-01-02 (branch tip at catalogue time)` |
 | [ghx_proc_gen](entries/procgen/henauxg-ghx-proc-gen/README.md) | 2D & 3D procedural generation with WFC/Model synthesis in Rust | rust | Apache-2.0 | reference | [Henauxg/ghx_proc_gen](https://github.com/Henauxg/ghx_proc_gen) @ `2026-10-13 (branch tip at catalogue time)` |
@@ -2106,6 +2107,7 @@ _Generated 2026-12-06 12:55 UTC · 2070 entries · 538 vendored, 1532 reference-
 | [substance-designer-win](entries/procgen/webro12-substance-designer-win/README.md) | Adobe Substance Designer - node-based procedural texture authoring tool for material graph creation, PBR texture generation and parametric material libraries on | n/a | CC-BY-SA-4.0 | reference | [webro12/substance-designer-win](https://github.com/webro12/substance-designer-win) @ `60ac840d38dd` |
 | [tatami](entries/procgen/giraffekey-tatami/README.md) | A roguelike dungeon generation algorithm | rust | MIT | reference | [giraffekey/tatami](https://github.com/giraffekey/tatami) @ `2025-09-24 (branch tip at catalogue time)` |
 | [TerraForge3D](entries/procgen/jaysmito101-terraforge3d/README.md) | Cross Platform Professional Procedural Terrain Generation & Texturing Tool | c++ | MIT | reference | [Jaysmito101/TerraForge3D](https://github.com/Jaysmito101/TerraForge3D) @ `2026-10-12 (branch tip at catalogue time)` |
+| [terragen-4-pro](entries/procgen/dasderek2000-terragen-4-pro/README.md) | Terragen 4 Pro: procedural terrain and landscape renderer for Windows 10/11, with fractal terrain generation, atmosphere and cloud simulation, population scatte | rust | CC-BY-SA-4.0 | reference | [dasderek2000/terragen-4-pro](https://github.com/dasderek2000/terragen-4-pro) @ `de0c5b285f58` |
 | [terrain-diffusion](entries/procgen/xandergos-terrain-diffusion/README.md) | [SIGGRAPH 2026] InfiniteDiffusion & Terrain Diffusion: Procedural generation with diffusion models | python | MIT | reference | [xandergos/terrain-diffusion](https://github.com/xandergos/terrain-diffusion) @ `2026-08-12 (branch tip at catalogue time)` |
 | [terrain-diffusion-mc](entries/procgen/xandergos-terrain-diffusion-mc/README.md) | Procedural terrain generation with diffusion models (in Minecraft) | java | MIT | vendored | [xandergos/terrain-diffusion-mc](https://github.com/xandergos/terrain-diffusion-mc) @ `23d3f50e5108` |
 | [territory](entries/procgen/weigert-territory/README.md) | 3D rendered proc-gen world test. C++ homebrew voxel engine for agent-driven prodedural generation / world simulation | c++ | unknown | reference | [weigert/territory](https://github.com/weigert/territory) @ `2022-11-08 (branch tip at catalogue time)` |

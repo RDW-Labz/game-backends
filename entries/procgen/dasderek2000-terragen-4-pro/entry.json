@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-06T13:11:08Z",
+ "category": "procgen",
+ "commit": "de0c5b285f58",
+ "delivery": "reference",
+ "description": "dasderek2000/terragen-4-pro \u2014 Terragen 4 Pro: procedural terrain and landscape renderer for Windows 10/11, with fractal terrain generation, atmosphere and cloud simulation, population scattering and path-traced rendering for VFX and matte painting workflows.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "terragen-4-pro",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 14857,
+ "slug": "dasderek2000-terragen-4-pro",
+ "source": "github-search:procedural generation stars:>80",
+ "stars": 107,
+ "system": "Terragen 4 Pro: procedural terrain and landscape renderer for Windows 10/11, with fractal terrain generation, atmosphere and cloud simulation, population scatte",
+ "upstream": "https://github.com/dasderek2000/terragen-4-pro",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
