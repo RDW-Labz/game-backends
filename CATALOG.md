@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-07 22:43 UTC · 2078 entries · 541 vendored, 1537 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-07 22:59 UTC · 2079 entries · 541 vendored, 1538 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 851 | 212 | 639 |
+| [engines](#engines) — Game engines and engine subsystems | 852 | 212 | 640 |
 | [physics](#physics) — Physics | 256 | 59 | 197 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-07 22:43 UTC · 2078 entries · 541 vendored, 1537 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 851 entries
+**Game engines and engine subsystems** — 852 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@ _Generated 2026-12-07 22:43 UTC · 2078 entries · 541 vendored, 1537 reference-
 | [ark](entries/engines/mlange-42-ark/README.md) | Ark -- Archetype-based Entity Component System (ECS) for Go. | go | Apache-2.0 | reference | [mlange-42/ark](https://github.com/mlange-42/ark) @ `2026-11-17 (branch tip at catalogue time)` |
 | [Ark.jl](entries/engines/ark-ecs-ark-jl/README.md) | Archetype-based Entity Component System (ECS) for Julia | julia | Apache-2.0 | reference | [ark-ecs/Ark.jl](https://github.com/ark-ecs/Ark.jl) @ `2026-11-13 (branch tip at catalogue time)` |
 | [armory](entries/engines/armory3d-armory/README.md) | 3D Engine with Blender Integration | c++ | Zlib | reference | [armory3d/armory](https://github.com/armory3d/armory) @ `7f7f588b5a50` |
+| [armory_legacy](entries/engines/armory3d-armory-legacy/README.md) | 3D Engine with Blender Integration | c++ | Zlib | reference | [armory3d/armory_legacy](https://github.com/armory3d/armory_legacy) @ `a93ddae135ae` |
 | [arsenal](entries/engines/katharostech-arsenal/README.md) | Blender game engine prototype written in Rust. | rust | unknown | reference | [katharostech/arsenal](https://github.com/katharostech/arsenal) @ `2023-01-18 (branch tip at catalogue time)` |
 | [AUI](entries/engines/mrgrak-aui/README.md) | Animated User Interface library for Monogame | c# | unknown | reference | [MrGrak/AUI](https://github.com/MrGrak/AUI) @ `2019-06-02 (branch tip at catalogue time)` |
 | [awesome-decomp-games](entries/engines/submitgame-awesome-decomp-games/README.md) | Rated, auto-refreshed list of decompiled, recompiled & reverse-engineered games: decomps, static recomps, source ports, engine remakes, browser ports. | python | CC0-1.0 | vendored | [SubmitGame/awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) @ `c3d938df47b2` |

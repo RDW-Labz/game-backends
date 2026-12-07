@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-07T22:59:17Z",
+ "category": "engines",
+ "commit": "a93ddae135ae",
+ "delivery": "reference",
+ "description": "armory3d/armory_legacy \u2014 3D Engine with Blender Integration",
+ "language": "c++",
+ "license": "Zlib",
+ "license_file": "LICENSE.md",
+ "license_verdict": "clean",
+ "name": "armory_legacy",
+ "reference_reason": "size gate: 14 MB",
+ "size_bytes": 15691502,
+ "slug": "armory3d-armory-legacy",
+ "source": "github-search:topic:game-engine stars:>30",
+ "stars": 3378,
+ "system": "3D Engine with Blender Integration",
+ "upstream": "https://github.com/armory3d/armory_legacy",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
