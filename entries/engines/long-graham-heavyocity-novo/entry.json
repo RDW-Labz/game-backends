@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-07T06:18:07Z",
+ "category": "engines",
+ "commit": "bb894f2507dc",
+ "delivery": "reference",
+ "description": "long-graham/heavyocity-novo \u2014 Heavyocity Novo: sample-based cinematic string instrument for Windows 10/11, with granular and traditional string layers, arpeggiator engine, built-in FX rack and preset browser for film and game scoring sessions.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "heavyocity-novo",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 9559,
+ "slug": "long-graham-heavyocity-novo",
+ "source": "github-search:game engine language:rust stars:>40",
+ "stars": 170,
+ "system": "Heavyocity Novo: sample-based cinematic string instrument for Windows 10/11, with granular and traditional string layers, arpeggiator engine, built-in FX rack a",
+ "upstream": "https://github.com/long-graham/heavyocity-novo",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

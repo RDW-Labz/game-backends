@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-07T06:18:09Z",
+ "category": "engines",
+ "commit": "f5860ec347de",
+ "delivery": "reference",
+ "description": "hendracode241/cinematic-studio-strings-2 \u2014 Cinematic Studio Strings 2: orchestral string sample library for Windows 10/11, with legato articulation engine, multiple mic positions, dynamic layer crossfades and pattern-based ostinato sequencing for film and game scoring sessions.",
+ "language": "rust",
+ "license": "CC-BY-SA-4.0",
+ "license_file": "LICENSE",
+ "license_verdict": "gated-reference",
+ "name": "cinematic-studio-strings-2",
+ "reference_reason": "licence: CC-BY-SA-4.0 (gated-reference)",
+ "size_bytes": 8749,
+ "slug": "hendracode241-cinematic-studio-strings-2",
+ "source": "github-search:game engine language:rust stars:>40",
+ "stars": 167,
+ "system": "Cinematic Studio Strings 2: orchestral string sample library for Windows 10/11, with legato articulation engine, multiple mic positions, dynamic layer crossfade",
+ "upstream": "https://github.com/hendracode241/cinematic-studio-strings-2",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

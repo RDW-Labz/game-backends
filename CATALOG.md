@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-07 06:02 UTC · 2075 entries · 541 vendored, 1534 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-07 06:18 UTC · 2077 entries · 541 vendored, 1536 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 849 | 212 | 637 |
+| [engines](#engines) — Game engines and engine subsystems | 851 | 212 | 639 |
 | [physics](#physics) — Physics | 255 | 59 | 196 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-07 06:02 UTC · 2075 entries · 541 vendored, 1534 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 849 entries
+**Game engines and engine subsystems** — 851 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -167,6 +167,7 @@ _Generated 2026-12-07 06:02 UTC · 2075 entries · 541 vendored, 1534 reference-
 | [chingu](entries/engines/ippa-chingu/README.md) | OpenGL accelerated 2D game framework for Ruby | ruby | LGPL-2.1 | reference | [ippa/chingu](https://github.com/ippa/chingu) @ `d3ed0ff0e0fa` |
 | [chronos](entries/engines/chronos-kit-chronos/README.md) | A versatile framework designed to integrate high-performance 2D / 3D content and fluid animations into your app, or to create a game using a comprehensive set o | c++ | Apache-2.0 | reference | [chronos-kit/chronos](https://github.com/chronos-kit/chronos) @ `2026-07-09 (branch tip at catalogue time)` |
 | [chunkstories](entries/engines/hugobros3-chunkstories/README.md) | Somewhat fancy blocky game engine written in Kotlin | kotlin | unknown | reference | [Hugobros3/chunkstories](https://github.com/Hugobros3/chunkstories) @ `2025-04-21 (branch tip at catalogue time)` |
+| [cinematic-studio-strings-2](entries/engines/hendracode241-cinematic-studio-strings-2/README.md) | Cinematic Studio Strings 2: orchestral string sample library for Windows 10/11, with legato articulation engine, multiple mic positions, dynamic layer crossfade | rust | CC-BY-SA-4.0 | reference | [hendracode241/cinematic-studio-strings-2](https://github.com/hendracode241/cinematic-studio-strings-2) @ `f5860ec347de` |
 | [cl-tiled](entries/engines/zulu-inuoe-cl-tiled/README.md) | Tiled map library for CL | common lisp | Zlib | vendored | [Zulu-Inuoe/cl-tiled](https://github.com/Zulu-Inuoe/cl-tiled) @ `80332bfbf187` |
 | [ClashRoyaleAi](entries/engines/itzik123-clashroyaleai/README.md) | A fast, deterministic Clash Royale battle simulator in C++ with Python bindings, a recurrent PPO agent, lookahead search, and a computer-vision bridge to the re | python | MIT | vendored | [itzik123/ClashRoyaleAi](https://github.com/itzik123/ClashRoyaleAi) @ `ec28641b59e0` |
 | [cocos-engine](entries/engines/cocos-cocos-engine/README.md) | Cocos simplifies game creation and distribution with Cocos Creator, a free, open-source, cross-platform game engine. Empowering millions of developers to create | c++ | MIT | reference | [cocos/cocos-engine](https://github.com/cocos/cocos-engine) @ `90ad7072a332` |
@@ -400,6 +401,7 @@ _Generated 2026-12-07 06:02 UTC · 2075 entries · 541 vendored, 1534 reference-
 | [halley](entries/engines/amzeratul-halley/README.md) | A lightweight game engine written in modern C++ | c | Apache-2.0 | reference | [amzeratul/halley](https://github.com/amzeratul/halley) @ `2026-11-23 (branch tip at catalogue time)` |
 | [hastur-operation-plugin](entries/engines/rayxuln-hastur-operation-plugin/README.md) | A plugin providing ability for executing any code on Godot Editor. So that any coding agent can do any operations with Godot Editor. This version is for GDScrip | python | MIT | reference | [rayxuln/hastur-operation-plugin](https://github.com/rayxuln/hastur-operation-plugin) @ `2026-04-11 (branch tip at catalogue time)` |
 | [HeartbeatEngine](entries/engines/cronza-heartbeatengine/README.md) | A Visual Novel / Dating Sim game engine written in Python using Pygame, with a full editor written in PyQt5 | python | GPL-3.0 | reference | [Cronza/HeartbeatEngine](https://github.com/Cronza/HeartbeatEngine) @ `2025-08-26 (branch tip at catalogue time)` |
+| [heavyocity-novo](entries/engines/long-graham-heavyocity-novo/README.md) | Heavyocity Novo: sample-based cinematic string instrument for Windows 10/11, with granular and traditional string layers, arpeggiator engine, built-in FX rack a | rust | CC-BY-SA-4.0 | reference | [long-graham/heavyocity-novo](https://github.com/long-graham/heavyocity-novo) @ `bb894f2507dc` |
 | [heerich](entries/engines/meodai-heerich/README.md) | Tiny engine for 3D voxel scenes rendered to SVG — boolean ops, oblique/perspective cameras, zero dependencies. Inspired by the geometric cardboard sculptures of | javascript | MIT | reference | [meodai/heerich](https://github.com/meodai/heerich) @ `2026-11-07 (branch tip at catalogue time)` |
 | [HelloMarioFramework](entries/engines/hellofangaming-hellomarioframework/README.md) | Create your own 3D Mario game with Hello Mario Framework for Unity! | c# | MIT | reference | [HelloFangaming/HelloMarioFramework](https://github.com/HelloFangaming/HelloMarioFramework) @ `2025-11-11 (branch tip at catalogue time)` |
 | [HellSpawner](entries/engines/opendiablo2-hellspawner/README.md) | The OpenDiablo2 toolset | go | GPL-3.0 | reference | [OpenDiablo2/HellSpawner](https://github.com/OpenDiablo2/HellSpawner) @ `2023-01-16 (branch tip at catalogue time)` |
