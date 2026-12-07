@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-07 00:56 UTC · 2074 entries · 540 vendored, 1534 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-07 01:12 UTC · 2075 entries · 541 vendored, 1534 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -8,7 +8,7 @@ _Generated 2026-12-07 00:56 UTC · 2074 entries · 540 vendored, 1534 reference-
 | [physics](#physics) — Physics | 255 | 59 | 196 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
-| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 299 | 77 | 222 |
+| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 300 | 78 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
 | [procgen](#procgen) — Procedural generation | 151 | 38 | 113 |
@@ -1376,7 +1376,7 @@ _Generated 2026-12-07 00:56 UTC · 2074 entries · 540 vendored, 1534 reference-
 
 ## gameplay
 
-**Gameplay systems (combat, AI, pathing, quests, inventories)** — 299 entries
+**Gameplay systems (combat, AI, pathing, quests, inventories)** — 300 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1518,6 +1518,7 @@ _Generated 2026-12-07 00:56 UTC · 2074 entries · 540 vendored, 1534 reference-
 | [LockstepEngine](entries/gameplay/jiepengtan-lockstepengine/README.md) | A lockstep solution include lots of deterministic library (Math,Collision,Navmesh,BehaviorTree,Serialization ...) | c# | unknown | reference | [JiepengTan/LockstepEngine](https://github.com/JiepengTan/LockstepEngine) @ `2020-03-23 (branch tip at catalogue time)` |
 | [machinejs](entries/gameplay/maryrosecook-machinejs/README.md) | Make behaviour trees in JavaScript | javascript | MIT | vendored | [maryrosecook/machinejs](https://github.com/maryrosecook/machinejs) @ `96cf613769b6` |
 | [malwoden](entries/gameplay/aedalus-malwoden/README.md) | A JS/TS roguelike library. | typescript | MIT | reference | [Aedalus/malwoden](https://github.com/Aedalus/malwoden) @ `2023-03-05 (branch tip at catalogue time)` |
+| [Manufacturer-Client](entries/gameplay/hazrat-ali9-manufacturer-client/README.md) | 🚂 Manufacturer Management 🚃 System designed 🚅 to simplify order ✈ tracking inventory 🚀 visualization and client 🚁 side operations in 🚤 industrial supply ☂ UI br | javascript | MIT | vendored | [Hazrat-Ali9/Manufacturer-Client](https://github.com/Hazrat-Ali9/Manufacturer-Client) @ `45e874b87f8b` |
 | [Medicine-Backend](entries/gameplay/hazrat-ali9-medicine-backend/README.md) | 🎒 Medicine 👘 Backend 📟 robust 🔋 scalable 📗 and API 📔 driven 📕 backend 📚 system crafted 📒 to power 📙 modern 🪣 healthcare 🧿 pharmacy 🧲 management 📜 platforms 🏆 Th | javascript | none | reference | [Hazrat-Ali9/Medicine-Backend](https://github.com/Hazrat-Ali9/Medicine-Backend) @ `2b6a49630477` |
 | [megaglest — ai](entries/gameplay/megaglest-ai/README.md) | combat, AI, pathing, quest or inventory logic | h | none | reference | [megaglest/megaglest-source.git](https://github.com/megaglest/megaglest-source.git) @ `4ab09c6` |
 | [memory-tuner-x](entries/gameplay/navigoyapi91-memory-tuner-x/README.md) | Smart RAM cleanup: AI decides what to compress or unload — games stay protected. / ram cleaner ram ai gaming optimization / Portable x64 prebuilt for Windows | c++ | MIT | reference | [NavigoYapi91/memory-tuner-x](https://github.com/NavigoYapi91/memory-tuner-x) @ `2026-11-24 (branch tip at catalogue time)` |

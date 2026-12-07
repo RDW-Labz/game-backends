@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-07T01:12:06Z",
+ "category": "gameplay",
+ "commit": "45e874b87f8b",
+ "delivery": "vendored",
+ "description": "Hazrat-Ali9/Manufacturer-Client \u2014 \ud83d\ude82 Manufacturer Management \ud83d\ude83 System designed \ud83d\ude85 to simplify order \u2708 tracking inventory \ud83d\ude80 visualization and client \ud83d\ude81 side operations in \ud83d\udea4 industrial supply \u2602 UI browsing \ud83d\udefa products placing \ud83d\ude95 orders viewing \ud83d\ude9e invoices and \ud83d\ude9a real time updates \ud83c\udfae chain environments \ud83d\udea2 Clean dashboards \u26bd with status \ud83c\udfc0 indicators \ud83c\udfc8",
+ "language": "javascript",
+ "license": "MIT",
+ "license_file": "LICENCE",
+ "license_verdict": "clean",
+ "name": "Manufacturer-Client",
+ "size_bytes": 1252552,
+ "slug": "hazrat-ali9-manufacturer-client",
+ "source": "github-search:inventory system stars:>40",
+ "stars": 81,
+ "system": "\ud83d\ude82 Manufacturer Management \ud83d\ude83 System designed \ud83d\ude85 to simplify order \u2708 tracking inventory \ud83d\ude80 visualization and client \ud83d\ude81 side operations in \ud83d\udea4 industrial supply \u2602 UI br",
+ "upstream": "https://github.com/Hazrat-Ali9/Manufacturer-Client",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
