@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-07 00:24 UTC · 2073 entries · 539 vendored, 1534 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-07 00:40 UTC · 2074 entries · 540 vendored, 1534 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -8,7 +8,7 @@ _Generated 2026-12-07 00:24 UTC · 2073 entries · 539 vendored, 1534 reference-
 | [physics](#physics) — Physics | 255 | 59 | 196 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
-| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 298 | 76 | 222 |
+| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 299 | 77 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
 | [procgen](#procgen) — Procedural generation | 151 | 38 | 113 |
@@ -1376,7 +1376,7 @@ _Generated 2026-12-07 00:24 UTC · 2073 entries · 539 vendored, 1534 reference-
 
 ## gameplay
 
-**Gameplay systems (combat, AI, pathing, quests, inventories)** — 298 entries
+**Gameplay systems (combat, AI, pathing, quests, inventories)** — 299 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1583,6 +1583,7 @@ _Generated 2026-12-07 00:24 UTC · 2073 entries · 539 vendored, 1534 reference-
 | [PRIMAL](entries/gameplay/gsartoretti-primal/README.md) | PRIMAL: Pathfinding via Reinforcement and Imitation Multi-Agent Learning  --  Distributed RL/IL code for Multi-Agent Path Finding (MAPF) | python | MIT | reference | [gsartoretti/PRIMAL](https://github.com/gsartoretti/PRIMAL) @ `2024-04-09 (branch tip at catalogue time)` |
 | [procedural-generation-2](entries/gameplay/kimgoetzke-procedural-generation-2/README.md) | A small Bevy project that procedurally generates a 2D pixel art landscape. | rust | MIT | reference | [kimgoetzke/procedural-generation-2](https://github.com/kimgoetzke/procedural-generation-2) @ `2026-10-11 (branch tip at catalogue time)` |
 | [Procedural_Planet_Generation](entries/gameplay/dennisboon-procedural-planet-generation/README.md) | Procedural planet generation application made in Unity for the Oculus Quest. | c# | none | reference | [DennisBoon/Procedural_Planet_Generation](https://github.com/DennisBoon/Procedural_Planet_Generation) @ `863b32640d48` |
+| [ProprioceptiveAI](entries/gameplay/loganwins-proprioceptiveai/README.md) | Local AI interface for token certainty, double-checking, hidden-state behaviour probes, model steering, and private memory. | python | Apache-2.0 | vendored | [Loganwins/ProprioceptiveAI](https://github.com/Loganwins/ProprioceptiveAI) @ `50c25cba6856` |
 | [py_trees](entries/gameplay/splintered-reality-py-trees/README.md) | Python implementation of behaviour trees. | python | BSD-3-Clause | vendored | [splintered-reality/py_trees](https://github.com/splintered-reality/py_trees) @ `49bcffd069af` |
 | [py_trees_ros_viewer](entries/gameplay/splintered-reality-py-trees-ros-viewer/README.md) | A Qt-Js hybrid application for visualisation of executing or log-replayed behaviour trees in a ROS2 ecosystem. | python | BSD-3-Clause | vendored | [splintered-reality/py_trees_ros_viewer](https://github.com/splintered-reality/py_trees_ros_viewer) @ `2e3e8bfd72c2` |
 | [pyastar2d](entries/gameplay/hjweide-pyastar2d/README.md) | A very simple A* implementation in C++ callable from Python for pathfinding on a two-dimensional grid. | python | MIT | reference | [hjweide/pyastar2d](https://github.com/hjweide/pyastar2d) @ `2026-02-22 (branch tip at catalogue time)` |

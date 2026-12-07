@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-07T00:40:05Z",
+ "category": "gameplay",
+ "commit": "50c25cba6856",
+ "delivery": "vendored",
+ "description": "Loganwins/ProprioceptiveAI \u2014 Local AI interface for token certainty, double-checking, hidden-state behaviour probes, model steering, and private memory.",
+ "language": "python",
+ "license": "Apache-2.0",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "ProprioceptiveAI",
+ "size_bytes": 165320,
+ "slug": "loganwins-proprioceptiveai",
+ "source": "github-search:steering behaviours stars:>15",
+ "stars": 36,
+ "system": "Local AI interface for token certainty, double-checking, hidden-state behaviour probes, model steering, and private memory.",
+ "upstream": "https://github.com/Loganwins/ProprioceptiveAI",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
