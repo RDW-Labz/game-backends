@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-07T11:41:20Z",
+ "category": "physics",
+ "commit": "e5f658d235ac",
+ "delivery": "reference",
+ "description": "chiefenne/Foehncraft \u2014 General purpose CFD solver for fluid dynamics, heat and mass transfer, species transport and reacting flows. And not to forget multi-physics.",
+ "language": "rust",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "Foehncraft",
+ "reference_reason": "size gate: 12 MB",
+ "size_bytes": 13260934,
+ "slug": "chiefenne-foehncraft",
+ "source": "github-search:physics language:rust stars:>25",
+ "stars": 29,
+ "system": "General purpose CFD solver for fluid dynamics, heat and mass transfer, species transport and reacting flows. And not to forget multi-physics.",
+ "upstream": "https://github.com/chiefenne/Foehncraft",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

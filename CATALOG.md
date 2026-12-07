@@ -1,11 +1,11 @@
 # game-backends — catalogue
 
-_Generated 2026-12-07 11:25 UTC · 2077 entries · 541 vendored, 1536 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-07 11:41 UTC · 2078 entries · 541 vendored, 1537 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 851 | 212 | 639 |
-| [physics](#physics) — Physics | 255 | 59 | 196 |
+| [physics](#physics) — Physics | 256 | 59 | 197 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 300 | 78 | 222 |
@@ -874,7 +874,7 @@ _Generated 2026-12-07 11:25 UTC · 2077 entries · 541 vendored, 1536 reference-
 
 ## physics
 
-**Physics** — 255 entries
+**Physics** — 256 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -963,6 +963,7 @@ _Generated 2026-12-07 11:25 UTC · 2077 entries · 541 vendored, 1536 reference-
 | [Flow](entries/physics/nvidiagameworks-flow/README.md) | Flow is a sparse grid-based fluid simulation library for real-time applications.  | c | unknown | reference | [NVIDIAGameWorks/Flow](https://github.com/NVIDIAGameWorks/Flow) @ `2025-03-31 (branch tip at catalogue time)` |
 | [Fluid-JS](entries/physics/malik-tillman-fluid-js/README.md) | A JavaScript library that allows for easy deployment of WebGL rendered fluid simulations. | javascript | none | reference | [malik-tillman/Fluid-JS](https://github.com/malik-tillman/Fluid-JS) @ `6759bfa272d0` |
 | [fluidize-python](entries/physics/fluidize-inc-fluidize-python/README.md) | A Python library for building modular, reproducible simulation pipelines in minutes | python | MIT | reference | [Fluidize-Inc/fluidize-python](https://github.com/Fluidize-Inc/fluidize-python) @ `2025-08-22 (branch tip at catalogue time)` |
+| [Foehncraft](entries/physics/chiefenne-foehncraft/README.md) | General purpose CFD solver for fluid dynamics, heat and mass transfer, species transport and reacting flows. And not to forget multi-physics. | rust | MIT | reference | [chiefenne/Foehncraft](https://github.com/chiefenne/Foehncraft) @ `e5f658d235ac` |
 | [frankensim](entries/physics/dicklesworthstone-frankensim/README.md) | Plan-first Rust continuum for certified geometry, physics simulation, optimization, and rendering. | rust | unknown | reference | [Dicklesworthstone/frankensim](https://github.com/Dicklesworthstone/frankensim) @ `2026-11-26 (branch tip at catalogue time)` |
 | [Gaia](entries/physics/ankachan-gaia/README.md) | Gaia Physics Engine | raku | Apache-2.0 | reference | [AnkaChan/Gaia](https://github.com/AnkaChan/Gaia) @ `c22969204546` |
 | [galaxy](entries/physics/reworks-org-galaxy/README.md) | C++23 Game Engine. Built on data-driven design principles and agile software engineering. | c | Apache-2.0 | reference | [reworks-org/galaxy](https://github.com/reworks-org/galaxy) @ `2026-11-21 (branch tip at catalogue time)` |
