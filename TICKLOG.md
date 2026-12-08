@@ -5970,3 +5970,5 @@ One line per 15-minute extension tick, newest last.
 - **2026-12-08 11:48 UTC** — tick 2023: +0 screened, +0 reference, 46 skipped, catalogue=2079
 
 - **2026-12-08 12:04 UTC** — tick 2024: +0 screened, +0 reference, 60 skipped, catalogue=2079
+
+- **2026-12-08 12:20 UTC** — tick 2025: +0 screened, +0 reference, 60 skipped, catalogue=2079
