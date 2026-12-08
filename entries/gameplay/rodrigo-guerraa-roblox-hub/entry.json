@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-08T23:04:07Z",
+ "category": "gameplay",
+ "commit": "3f1682c4101c",
+ "delivery": "vendored",
+ "description": "rodrigo-guerraa/roblox-hub \u2014 Toolkit for building Roblox games with Claude Code, drawn from games I've shipped: a Rojo project template, drop-in game systems (saving, monetization, live-ops, onboarding, quests, a UI kit) and agent skills.",
+ "language": "lua",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "roblox-hub",
+ "size_bytes": 527971,
+ "slug": "rodrigo-guerraa-roblox-hub",
+ "source": "github-search:quest system game stars:>15",
+ "stars": 19,
+ "system": "Toolkit for building Roblox games with Claude Code, drawn from games I've shipped: a Rojo project template, drop-in game systems (saving, monetization, live-ops",
+ "upstream": "https://github.com/rodrigo-guerraa/roblox-hub",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-08 22:46 UTC · 2080 entries · 542 vendored, 1538 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-08 23:04 UTC · 2081 entries · 543 vendored, 1538 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -8,7 +8,7 @@ _Generated 2026-12-08 22:46 UTC · 2080 entries · 542 vendored, 1538 reference-
 | [physics](#physics) — Physics | 256 | 59 | 197 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
-| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 301 | 79 | 222 |
+| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 302 | 80 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
 | [procgen](#procgen) — Procedural generation | 151 | 38 | 113 |
@@ -1380,7 +1380,7 @@ _Generated 2026-12-08 22:46 UTC · 2080 entries · 542 vendored, 1538 reference-
 
 ## gameplay
 
-**Gameplay systems (combat, AI, pathing, quests, inventories)** — 301 entries
+**Gameplay systems (combat, AI, pathing, quests, inventories)** — 302 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1614,6 +1614,7 @@ _Generated 2026-12-08 22:46 UTC · 2080 entries · 542 vendored, 1538 reference-
 | [restaurant-pos](entries/gameplay/ahmedali5530-restaurant-pos/README.md) | A complete Open Source Restaurant POS System (React + SurrealDB) built for real-world cafés, restaurants, food trucks and food chains.  Designed to handle every | typescript | unknown | reference | [ahmedali5530/restaurant-pos](https://github.com/ahmedali5530/restaurant-pos) @ `2026-11-19 (branch tip at catalogue time)` |
 | [Restaurant_POS_System](entries/gameplay/amritmaurya1504-restaurant-pos-system/README.md) | A full-featured Restaurant POS System built using the MERN Stack to streamline restaurant operations, enhance customer experience, and manage orders, payments,  | javascript | unknown | reference | [amritmaurya1504/Restaurant_POS_System](https://github.com/amritmaurya1504/Restaurant_POS_System) @ `2025-03-02 (branch tip at catalogue time)` |
 | [Revengate — combat](entries/gameplay/revengate-combat/README.md) | combat, AI, pathing, quest or inventory logic | gd | GPL-3.0 | reference | [https://gitlab.com/ygingras/revengate](https://gitlab.com/ygingras/revengate) @ `ad6b2ee` |
+| [roblox-hub](entries/gameplay/rodrigo-guerraa-roblox-hub/README.md) | Toolkit for building Roblox games with Claude Code, drawn from games I've shipped: a Rojo project template, drop-in game systems (saving, monetization, live-ops | lua | MIT | vendored | [rodrigo-guerraa/roblox-hub](https://github.com/rodrigo-guerraa/roblox-hub) @ `3f1682c4101c` |
 | [robomaze](entries/gameplay/aghilestma-robomaze/README.md) | An interactive maze pathfinding simulator featuring BFS, DFS, and A* algorithms | typescript | unknown | reference | [AghilesTMA/robomaze](https://github.com/AghilesTMA/robomaze) @ `2025-03-08 (branch tip at catalogue time)` |
 | [robopoker](entries/gameplay/krukah-robopoker/README.md) | Everything you could wish for in a library called RoboPoker. Full suite of data structures, algorithms, solvers, ML models, and more. | rust | MIT | reference | [krukah/robopoker](https://github.com/krukah/robopoker) @ `2026-10-28 (branch tip at catalogue time)` |
 | [rog](entries/gameplay/ajhager-rog/README.md) | A roguelike game library written in go | go | BSD-2-Clause | vendored | [ajhager/rog](https://github.com/ajhager/rog) @ `f64d42ea099f` |
