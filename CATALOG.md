@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-08 21:25 UTC · 2079 entries · 541 vendored, 1538 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-08 21:42 UTC · 2080 entries · 542 vendored, 1538 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -8,7 +8,7 @@ _Generated 2026-12-08 21:25 UTC · 2079 entries · 541 vendored, 1538 reference-
 | [physics](#physics) — Physics | 256 | 59 | 197 |
 | [math](#math) — Math libraries | 185 | 60 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
-| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 300 | 78 | 222 |
+| [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 301 | 79 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
 | [procgen](#procgen) — Procedural generation | 151 | 38 | 113 |
@@ -1380,7 +1380,7 @@ _Generated 2026-12-08 21:25 UTC · 2079 entries · 541 vendored, 1538 reference-
 
 ## gameplay
 
-**Gameplay systems (combat, AI, pathing, quests, inventories)** — 300 entries
+**Gameplay systems (combat, AI, pathing, quests, inventories)** — 301 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1424,6 +1424,7 @@ _Generated 2026-12-08 21:25 UTC · 2079 entries · 541 vendored, 1538 reference-
 | [BlockMaps](entries/gameplay/p-svacha-blockmaps/README.md) | Unity framework to create detailed, 3D, grid-based worlds with real-time navmesh generation and integrated pathfinding, vision and movement systems. | c# | unknown | reference | [p-svacha/BlockMaps](https://github.com/p-svacha/BlockMaps) @ `2025-11-04 (branch tip at catalogue time)` |
 | [BonsaiBehaviourTree](entries/gameplay/luis-l-bonsaibehaviourtree/README.md) | An advanced behaviour tree solution for the Unity game engine | c# | MIT | vendored | [luis-l/BonsaiBehaviourTree](https://github.com/luis-l/BonsaiBehaviourTree) @ `6aa41f3006e9` |
 | [Brainiac](entries/gameplay/daemon3000-brainiac/README.md) | Behaviour tree editor for Unity3D | c# | unknown | reference | [daemon3000/Brainiac](https://github.com/daemon3000/Brainiac) @ `2020-03-14 (branch tip at catalogue time)` |
+| [branch-and-conquer](entries/gameplay/oran-h-branch-and-conquer/README.md) | An open-source real-time strategy game built for the web. Master your economy, command combined-arms forces, control strategic terrain, and outmaneuver your ene | typescript | MIT | vendored | [oran-h/branch-and-conquer](https://github.com/oran-h/branch-and-conquer) @ `3b950a3e3813` |
 | [BTEditor](entries/gameplay/bartoleo-bteditor/README.md) | Behaviour Tree Editor made with Löve | lua | none | reference | [bartoleo/BTEditor](https://github.com/bartoleo/BTEditor) @ `259d1c81930c` |
 | [c-basic-programs](entries/gameplay/sanusanth-c-basic-programs/README.md) | What is C#? C# is pronounced "C-Sharp".  It is an object-oriented programming language created by Microsoft that runs on the .NET Framework.  C# has roots from  | n/a | unknown | reference | [sanusanth/c-basic-programs](https://github.com/sanusanth/c-basic-programs) @ `2021-07-24 (branch tip at catalogue time)` |
 | [calltree](entries/gameplay/jjacobsson-calltree/README.md) | A slim Behaviour Tree implementation. | c++ | none | reference | [jjacobsson/calltree](https://github.com/jjacobsson/calltree) @ `46a9225d8cda` |

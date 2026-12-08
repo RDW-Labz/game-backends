@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+output/
+.env*
+!.env.example
+.DS_Store
+.playwright-cli/
+tools/render-studio/assets/
+tools/audio-preview/sfx-src/
+.vercel/

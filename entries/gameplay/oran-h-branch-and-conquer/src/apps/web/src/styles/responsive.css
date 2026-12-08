@@ -1,0 +1,375 @@
+@media (min-height: 900px) {
+  .command-layout {
+    grid-template-columns: minmax(0, 1fr) var(--sidebar-width, 336px);
+  }
+  .sidebar {
+    padding: 0 14px;
+  }
+  .sidebar-header::before {
+    left: -14px;
+    right: -14px;
+  }
+  .selection-panel {
+    margin-top: 8px;
+    padding: 0 10px 8px;
+  }
+  .sidebar .selection-panel:not(.is-empty) {
+    /* Same measured floor as command-panel.css; 180px is only the tall-panel
+       design minimum when the ResizeObserver value is still smaller. */
+    min-height: max(var(--selection-card-min, 0px), 180px);
+  }
+  .selection-hero {
+    padding: 10px 0 4px;
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .portrait-wrap {
+    width: 84px;
+    height: 84px;
+  }
+  .portrait-wrap canvas {
+    width: 78px;
+    height: 78px;
+  }
+  .selection-title h1 {
+    font-size: 23px;
+  }
+  .order-actions {
+    margin: 4px 0 0;
+  }
+  .order-actions > button:not(.production-button) {
+    padding: 4px 8px;
+  }
+  .production-panel {
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+  .production-panel .section-heading {
+    margin-bottom: 8px;
+  }
+  .production-group-toggle {
+    height: 42px;
+  }
+  .production-group-icon,
+  .production-group-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+  .production-groups {
+    /* A 36px tab, the 4px gap and one 102px row in its padded grid. */
+    min-height: 156px;
+  }
+  .production-group-grid {
+    height: 224px;
+  }
+  .production-button {
+    height: 98px;
+  }
+  .queue-heading {
+    margin-top: 10px;
+  }
+  .queue {
+    flex: 0 1 auto;
+    min-height: 48px;
+    max-height: 120px;
+    margin-top: 6px;
+  }
+  .minimap {
+    --minimap-max-height: 170px;
+  }
+}
+/* Survival adds its wave clock (and late-countdown approach cue, #811) to
+   the telemetry, which squeezed the control hint to a sliver and pushed the
+   right edge past 1366 px (#762, as in #465). While the clock shows below
+   1440 px, the small CREDITS / UNITS / TIME captions and the brand wordmark
+   yield their room; the captions stay in the accessibility tree and the crest
+   keeps its link label. 1440 px and wider have room for everything. */
+@media (max-width: 1439px) {
+  .topbar-telemetry:has(#survival-hud:not([hidden]))
+    :is(.credit-label, .population-label, .match-clock > span:first-child) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .topbar:has(#survival-hud:not([hidden])) .brand .brand-wordmark {
+    display: none;
+  }
+}
+/* Below the 1366 px desktop size the wordmark gives its room to the control
+   hint, which otherwise shrinks to a sliver (#465). The crest stays, and the
+   link keeps its accessible name from its aria-label. Named directly so a
+   change to the logo markup cannot silently stop matching (#760). */
+@media (max-width: 1365px) {
+  .brand .brand-wordmark {
+    display: none;
+  }
+}
+/* Narrower than any supported layout, the hint has no room left: hide it
+   rather than squeeze it, and its Hide/Show toggle with it, so the toggle
+   never reports an expanded hint nobody can see (review of #466). */
+@media (max-width: 1023px) {
+  .topbar-hint,
+  #toggle-control-hint {
+    display: none;
+  }
+}
+@media (max-width: 1100px) {
+  .operation {
+    display: none;
+  }
+  .topbar {
+    padding: 0 15px;
+    gap: 15px;
+  }
+  .command-layout {
+    grid-template-columns: minmax(0, 1fr) var(--sidebar-width, 260px);
+  }
+  .sidebar {
+    padding: 0 15px;
+  }
+  .camera-guide {
+    display: none;
+  }
+}
+@media (max-height: 730px) {
+  .selection-panel {
+    padding-top: 0;
+  }
+  .selection-hero {
+    padding-top: 12px;
+  }
+  .selection-panel #selection-description {
+    min-height: 28px;
+    margin: 8px 0;
+  }
+  .objective {
+    padding-top: 12px;
+    margin-bottom: 10px;
+  }
+  .topbar {
+    height: 48px;
+  }
+  .screen-overlay {
+    inset: 48px 0 35px;
+  }
+  .start-card {
+    padding: 25px 32px;
+  }
+  .start-card h2 {
+    font-size: 53px;
+  }
+  .briefing {
+    margin: 17px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+/* Keep the command queue in reach when the roster spans three rows. */
+@media (max-height: 899px) {
+  .sidebar {
+    padding: 0 10px;
+  }
+  .sidebar-header {
+    height: 24px;
+  }
+  .sidebar-header::before {
+    left: -10px;
+    right: -10px;
+  }
+  .selection-panel {
+    margin-top: 3px;
+    padding: 0 6px 5px;
+  }
+  .selection-hero {
+    padding: 5px 0 3px;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 7px;
+  }
+  .portrait-wrap {
+    width: 56px;
+    height: 56px;
+    margin-top: 0;
+  }
+  .portrait-wrap canvas {
+    width: 50px;
+    height: 50px;
+  }
+  .selection-title h1 {
+    font-size: 16.5px;
+  }
+  .selection-panel #selection-description {
+    min-height: 1.3em;
+    margin: 1px 0 0;
+    font-size: 9px;
+    line-height: 1.15;
+  }
+  .health-track {
+    height: 6px;
+    margin-top: 1px;
+  }
+  .order-actions {
+    margin: 1px 0 0;
+    gap: 3px;
+    max-height: none;
+  }
+  .order-actions > button:not(.production-button) {
+    padding: 2px 6px;
+    font-size: 10px;
+  }
+  .primary-unit-orders .order-tile,
+  .more-orders-grid .order-tile {
+    height: 52px;
+  }
+  .production-panel {
+    margin-top: 4px;
+    padding-top: 4px;
+  }
+  .production-panel .section-heading {
+    margin-bottom: 3px;
+  }
+  .production-groups {
+    gap: 3px;
+    /* A 25px tab, the 3px gap and one 72px row in its padded grid. */
+    min-height: 108px;
+  }
+  .production-group-toggle {
+    height: 40px;
+    padding: 3px 4px;
+    font-size: 9.5px;
+  }
+  .production-group-grid {
+    gap: 3px;
+    padding: 3px;
+  }
+  .production-button {
+    height: 86px;
+    gap: 0;
+    padding: 0;
+  }
+  .production-button strong {
+    font-size: 11px;
+    min-height: 2.25em;
+    padding: 6px 6px 1px;
+  }
+  .unit-symbol {
+    inset: 1px 1px 15px 1px;
+    width: auto;
+    height: auto;
+  }
+  .production-button strong kbd {
+    margin-left: 3px;
+  }
+  .production-detail {
+    margin-top: 3px;
+    padding: 2px 5px;
+    height: 4em;
+    font-size: 9px;
+    line-height: 1.15;
+  }
+  .queue-heading {
+    margin-top: 3px;
+  }
+  .queue {
+    flex: 0 1 auto;
+    min-height: 48px;
+    max-height: 64px;
+    margin-top: 2px;
+  }
+  .queue-item {
+    grid-template-columns:
+      auto 18px minmax(0, 1fr) var(--queue-actions-width, 48px)
+      auto 18px;
+    padding: 2px 4px;
+    margin-bottom: 2px;
+    font-size: 10px;
+  }
+  .queue-thumb {
+    width: 18px;
+    height: 18px;
+  }
+  .queue-cancel {
+    width: 18px;
+    height: 18px;
+    min-height: 18px;
+  }
+  .army-actions-row {
+    margin: 2px 0 3px;
+    gap: 4px;
+  }
+  .army-button {
+    margin: 0;
+    padding: 3px 6px;
+    font-size: 9.5px;
+  }
+  .minimap-panel {
+    margin-bottom: 3px;
+    padding: 4px 5px 5px;
+    gap: 2px;
+  }
+  .minimap {
+    --minimap-max-height: 112px;
+  }
+  .camera-guide {
+    display: none;
+  }
+  .camera-controls {
+    flex: 0 0 30px;
+    width: 30px;
+    min-width: 30px;
+    padding: 2px;
+    gap: 2px;
+  }
+  .camera-controls button,
+  .camera-controls .fit-map {
+    width: 24px;
+    height: 22px;
+  }
+  .camera-controls output {
+    font-size: 7.5px;
+  }
+  #start-screen .start-card.start-card-wide {
+    padding: 20px 26px 16px;
+  }
+  #start-screen .start-card-wide h2 {
+    font-size: 40px;
+  }
+  #start-screen .start-columns {
+    margin-top: 14px;
+    gap: 20px;
+  }
+}
+/* While More orders is open the production tabs collapse to one row; a tighter
+   tray keeps that row and the minimap in reach on short windows. */
+@media (max-height: 999px) {
+  .more-orders-panel {
+    margin-top: 4px;
+    padding: 5px 6px 6px;
+  }
+  .more-orders-heading {
+    margin-bottom: 4px;
+  }
+  .more-orders-grid {
+    gap: 4px;
+    padding: 4px;
+  }
+  .more-orders-grid .order-tile {
+    height: 44px;
+  }
+}
+@media (max-height: 760px) {
+  .more-orders-grid .order-tile {
+    height: 40px;
+  }
+  .production-groups[data-collapsed] .production-group-toggle {
+    height: 34px;
+  }
+}

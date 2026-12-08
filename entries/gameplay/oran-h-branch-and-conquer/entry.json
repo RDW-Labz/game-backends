@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-08T21:42:13Z",
+ "category": "gameplay",
+ "commit": "3b950a3e3813",
+ "delivery": "vendored",
+ "description": "oran-h/branch-and-conquer \u2014 An open-source real-time strategy game built for the web. Master your economy, command combined-arms forces, control strategic terrain, and outmaneuver your enemies.",
+ "language": "typescript",
+ "license": "MIT",
+ "license_file": "LICENSE",
+ "license_verdict": "clean",
+ "name": "branch-and-conquer",
+ "size_bytes": 8014797,
+ "slug": "oran-h-branch-and-conquer",
+ "source": "github-search:pathfinding language:typescript stars:>10",
+ "stars": 11,
+ "system": "An open-source real-time strategy game built for the web. Master your economy, command combined-arms forces, control strategic terrain, and outmaneuver your ene",
+ "upstream": "https://github.com/oran-h/branch-and-conquer",
+ "vendored_path": "src/",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}

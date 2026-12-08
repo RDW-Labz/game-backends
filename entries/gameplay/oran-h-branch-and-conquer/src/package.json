@@ -1,0 +1,49 @@
+{
+  "name": "branch-and-conquer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @bac/web dev",
+    "build": "pnpm --filter @bac/web build",
+    "preview": "pnpm --filter @bac/web preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:browser": "playwright test",
+    "test:match": "node scripts/test-match.mjs",
+    "bake:sprites": "node tools/sprite-baker/run.mjs",
+    "art:verify": "vitest run tests/unit/art-verify.test.ts",
+    "benchmark": "tsx packages/testing/src/benchmark.ts",
+    "lab": "tsx packages/testing/src/laboratory-cli.ts",
+    "benchmark:paths": "tsx packages/testing/src/path-benchmark.ts",
+    "benchmark:group-move": "tsx packages/testing/src/group-move-benchmark.ts",
+    "experiment:territory": "tsx packages/testing/src/territory-experiment.ts",
+    "check": "node scripts/maintainer/check-stages.mjs",
+    "test:production": "playwright test --config playwright.production.config.ts",
+    "test:browser:feature": "playwright test --config playwright.feature.config.ts",
+    "test:soak": "node scripts/test-match.mjs --soak"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.0.0",
+    "@types/three": "0.170.0",
+    "eslint": "^9.39.0",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "three": "0.170.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0",
+    "vite": "8.3.7",
+    "vitest": "5.1.0"
+  }
+}

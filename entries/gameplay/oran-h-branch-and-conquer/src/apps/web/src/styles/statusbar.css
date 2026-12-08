@@ -1,0 +1,59 @@
+.statusbar {
+  height: 35px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  background: #101914;
+  font-size: 9px;
+  color: #75896f;
+  border-top: 1px solid var(--line);
+  gap: 20px;
+}
+.statusbar > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a8b99a;
+}
+#toggle-control-hint {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font-size: 12px;
+}
+.status-dot {
+  width: 4px;
+  height: 4px;
+}
+/* New version notice (#816). */
+.version-notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  min-width: 0;
+  color: var(--gold-cost);
+}
+.version-notice[hidden] {
+  display: none;
+}
+.version-notice > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.version-notice button {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  color: var(--accent);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font: inherit;
+  cursor: pointer;
+}

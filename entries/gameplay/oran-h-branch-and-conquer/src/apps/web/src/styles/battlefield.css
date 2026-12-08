@@ -1,0 +1,318 @@
+.command-layout {
+  flex: 1;
+  display: grid;
+  /* --sidebar-width is the player's chosen panel width (#188). */
+  grid-template-columns: minmax(0, 1fr) var(--sidebar-width, 308px);
+  min-height: 0;
+}
+.battlefield {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: #334832;
+}
+#game {
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+#game canvas {
+  display: block;
+}
+#game.attack-cursor canvas {
+  cursor: crosshair;
+}
+.battlefield-info {
+  pointer-events: none;
+  position: absolute;
+  left: 22px;
+  top: 24px;
+  max-width: calc(100% - 44px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.map-heading {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  text-shadow: 0 1px 4px #000;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+.map-heading .live-dot {
+  margin-top: 4px;
+}
+.map-heading small {
+  display: block;
+  font-size: 8px;
+  color: #c1cdb8;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+.battlefield .objective {
+  pointer-events: none;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px 6px 10px;
+  background: linear-gradient(
+    90deg,
+    #121712eb 0%,
+    #121712cc 76%,
+    transparent 100%
+  );
+  border-left: 3px solid #d4a62a;
+  border-radius: 2px;
+  text-shadow: 0 1px 4px #000;
+  letter-spacing: normal;
+}
+.battlefield .objective-icon {
+  font-size: 16px;
+  color: #e6bc47;
+  line-height: 1;
+}
+.battlefield .objective h2 {
+  font-family: "Barlow Condensed", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #f0f4e8;
+  margin: 0;
+}
+.battlefield .objective p {
+  font-size: 10px;
+  line-height: 1.25;
+  color: #bac7b0;
+  margin: 1px 0 0;
+}
+.battlefield-actions {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.map-home {
+  padding: 9px 12px;
+  color: #ced9c4;
+  border: 1px solid #d0dec52a;
+  background: #14251dde;
+  border-radius: 3px;
+  font-size: 15px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.map-home span {
+  font-size: 11px;
+}
+.map-home kbd {
+  margin-left: 10px;
+}
+.minimap-panel {
+  flex-shrink: 0;
+  margin-top: auto;
+  margin-bottom: 6px;
+  padding: 5px 6px 6px;
+  border: 1px solid #485244;
+  border-top: 3px solid #8c7026;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #1e241d 0%, #131712 100%);
+  box-shadow:
+    inset 0 1px 0 #ffffff14,
+    0 4px 12px #00000080;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 3px;
+}
+.minimap-dock {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 5px;
+}
+/* Coming-wave arrow on the minimap (#811), placed by updateSurvivalHud. */
+.survival-approach {
+  position: absolute;
+  z-index: 2;
+  color: #ffd27d;
+  font-size: 12px;
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 1px 3px #000;
+  animation: survival-approach-pulse 0.9s ease-in-out infinite alternate;
+}
+@keyframes survival-approach-pulse {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* The canvas keeps its drawing's proportions (#786). Its width is the smaller
+   of the dock's width and the height cap times the map's ratio (set by
+   Minimap as --minimap-ratio), plus the 2px borders, and its height follows
+   from the ratio. So every map size fills the available width or height
+   without stretching, and a capped height narrows it and centres it instead.
+   Pointer mapping measures the content box (#331), so clicks still match. */
+.minimap {
+  --minimap-max-height: 170px;
+  display: block;
+  flex: 0 1 auto;
+  align-self: center;
+  min-width: 0;
+  width: min(
+    100%,
+    calc((var(--minimap-max-height) - 4px) * var(--minimap-ratio, 1.5) + 4px)
+  );
+  height: auto;
+  max-height: var(--minimap-max-height);
+  margin-inline: auto;
+  border: 2px solid #55614f;
+  border-radius: 3px;
+  background: #111c14;
+  box-shadow:
+    inset 0 0 8px #000c,
+    0 2px 8px #0009;
+  image-rendering: pixelated;
+  cursor: pointer;
+  touch-action: none;
+}
+.camera-guide {
+  color: #b7c7ae99;
+  font-size: 8px;
+  letter-spacing: 0.8px;
+  line-height: 1.1;
+  text-shadow: 0 1px 3px #000;
+}
+.camera-guide span {
+  letter-spacing: 0;
+  color: #a8b59f;
+  margin: 0 5px;
+}
+
+/*
+ * Supply, attack and Base Blast alerts overlay the battlefield's bottom-right
+ * corner, so showing one never changes the command panel's layout (#675).
+ * The stack sits above the control-group row (see control-groups.css) and
+ * lets clicks through to the battlefield, except on the attack alert's own
+ * button, which jumps to the incident (#752). Empty alerts leave the flow but
+ * stay in the accessibility tree, so their live regions keep announcing.
+ */
+.battlefield-alerts {
+  position: absolute;
+  right: 22px;
+  bottom: 64px;
+  z-index: 3;
+  max-width: calc(100% - 44px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  pointer-events: none;
+}
+.battlefield-alerts > * {
+  box-shadow: 0 2px 8px #0009;
+}
+.battlefield-alerts > :empty {
+  box-shadow: none;
+}
+
+#base-blast-alert {
+  max-width: 220px;
+  color: #fff4ee;
+  background: #3a1d18f2;
+  border-left: 3px solid #ff7a5c;
+  padding: 4px 7px;
+  font-size: 12px;
+  font-weight: 700;
+  pointer-events: none;
+}
+#base-blast-alert:empty {
+  position: absolute;
+  padding: 0;
+  border: 0;
+}
+#attack-alert {
+  max-width: 180px;
+  font-size: 12px;
+  pointer-events: none;
+}
+#attack-alert:empty {
+  position: absolute;
+}
+/* The button is the whole visible alert, so what is seen is what is hit. */
+#attack-alert button {
+  display: block;
+  width: 100%;
+  color: #ffdb9c;
+  background: #19251df2;
+  border: 0;
+  border-left: 3px solid #ffc36b;
+  border-radius: 0;
+  padding: 4px 7px;
+  font-weight: 600;
+  text-align: left;
+  pointer-events: auto;
+}
+#attack-alert[data-loss="true"] button {
+  color: #ffbeb2;
+  border-color: #ff8e7a;
+}
+/* A drag or right-drag begun on the battlefield still ends on it: released
+   over a clickable alert, Phaser would drop it as released outside. */
+.battlefield[data-pressed] #attack-alert button {
+  pointer-events: none;
+}
+
+#supply-alert {
+  /* One line for every phase; the panel is anchored right, so it grows left. */
+  white-space: nowrap;
+  color: #ffe7a8;
+  background: #19251df2;
+  border-left: 3px solid #ffcf5a;
+  padding: 4px 7px;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+#supply-alert:empty {
+  position: absolute;
+  padding: 0;
+  border: 0;
+}
+#supply-alert[data-state="contested"] {
+  border-left-style: dashed;
+  border-color: #ffffff;
+}
+#supply-alert[data-state="blue"] {
+  border-color: #73c8f5;
+}
+#supply-alert[data-state="red"] {
+  border-color: #f57d68;
+}
+#supply-alert[data-phase="captured"] {
+  color: #c4ecff;
+  border-color: #73c8f5;
+}
+#supply-alert[data-phase="lost"] {
+  color: #ffbeb2;
+  border-color: #f57d68;
+}
+#supply-alert[data-phase="expired"],
+#supply-alert[data-phase="claimed"] {
+  color: #c9d2c0;
+  border-color: #8b9686;
+}
