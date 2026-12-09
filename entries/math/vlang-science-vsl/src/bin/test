@@ -1,0 +1,213 @@
+#!/usr/bin/env bash
+
+## Copyright (C) 2019-2021 The VSL Team
+## Licensed under MIT
+##
+##     @script.name [OPTION] ARGUMENTS...
+##
+## Options:
+##     -h, --help                            Prints usage and example
+##         --stats                           Execute with stats
+##         --prod                            Execute with prod build
+##         --use-cblas                       Execute tests using cblas
+##         --use-lapacke                     Execute tests using lapacke
+##         --use-autofree                    Execute tests using atofree
+##         --use-gc=STRATEGY                 Execute tests using garbage collector
+##         --skip-examples                   Skip examples compilation
+##         --examples-only                   Compile examples without running tests
+##         --use-opencl                      Include OpenCL runtime tests (requires a working OpenCL compiler)
+##         --use-vulkan                      Execute tests using Vulkan compute
+##         --use-cuda                        Execute tests using CUDA backend
+##
+
+ROOT=$(realpath "$(dirname "$0")")
+
+source "${ROOT}/util/easyoptions/easyoptions.sh" || exit
+source "${ROOT}/util/logs.sh" || exit
+
+set -eo pipefail
+
+vsl_dir_path=$(dirname "$(dirname "$0")")
+
+flags=""
+
+if [[ -n "${use_cblas}" ]]; then
+    echo "Running tests using Open BLAS"
+    flags="${flags} -d vsl_blas_cblas"
+fi
+
+if [[ -n "${use_lapacke}" ]]; then
+    echo "Running tests using LAPACKE"
+    flags="${flags} -d vsl_lapack_lapacke"
+fi
+
+if [[ -n "${use_vulkan}" ]]; then
+    echo "Running tests using Vulkan compute"
+    flags="${flags} -d vulkan"
+fi
+
+if [[ -n "${use_cuda}" ]]; then
+    echo "Running tests using CUDA backend"
+    flags="${flags} -d cuda"
+fi
+
+if [[ -n "${use_autofree}" ]]; then
+    echo "Running tests using V Math"
+    flags="${flags} -autofree"
+fi
+
+if [[ -n "${use_gc}" ]]; then
+    echo "Running tests using V Math"
+    flags="${flags} -gc ${use_gc}"
+fi
+
+if [[ -n "${stats}" ]]; then
+    echo "Running tests with stats"
+    flags="${flags} -stats"
+fi
+
+if [[ -n "${prod}" ]]; then
+    echo "Running tests with prod"
+    flags="${flags} -prod"
+    # Disable LTO to prevent ELF section overflow on GCC 14 (ubuntu-24.04)
+    # and LTO object corruption on GCC 11 (ubuntu-22.04) in CI environments.
+    if [[ "$(uname -s)" == "Linux" ]]; then
+        flags="${flags} -cflags -fno-lto"
+    fi
+fi
+
+# Use dlopen for VCL on all platforms so the linker does not need
+# libOpenCL. Use gcc instead of tcc to avoid tcc struct-ordering bugs.
+flags="${flags} -d vsl_vcl_dlopencl"
+if [[ "$(uname -s)" == "Darwin" ]]; then
+    flags="${flags} -cc clang"
+else
+    flags="${flags} -cc gcc"
+fi
+
+read -r -a flags_array <<< "${flags}"
+
+# On macOS, also use Vulkan dlopen since libvulkan is not installed
+# (only headers via brew). On Linux, libvulkan-dev provides both headers
+# and the .so, so normal linking works.
+# Also hide the vulkan module tests on macOS — the dlopen path still
+# generates linker references that can't be resolved without libvulkan.
+compile_examples() {
+    echo "Compiling examples"
+    echo "Compiling Examples with flags ${flags}"
+    while IFS= read -r -d '' file; do
+        if [[ "${file}" == *"not_ci"* ]]; then
+            echo "Skipping ${file}"
+            continue
+        fi
+        # Skip vulkan examples on macOS — no libvulkan runtime available
+        if [[ "$(uname -s)" == "Darwin" && ( "${file}" == *"/vulkan/"* || "${file}" == *"/examples/vulkan_"* ) ]]; then
+            echo "Skipping ${file} (no Vulkan on macOS)"
+            continue
+        fi
+        echo "Compiling ${file}"
+        if ! v -no-parallel "${flags_array[@]}" -o "${file}.bin" "${file}"; then
+            # V can intermittently emit unresolved anonymous BLAS wrapper
+            # symbols while linking; a clean retry succeeds for valid examples.
+            rm -f "${file}.bin"
+            echo "Retrying ${file} once after the compile failure"
+            v -no-parallel "${flags_array[@]}" -o "${file}.bin" "${file}"
+        fi
+        echo "${file}.bin created"
+        echo "Removing ${file}.bin"
+        rm -f "${file}.bin"
+    done < <(find "${vsl_dir_path}" -type f -path '*/examples/*.v' -print0)
+}
+
+if [[ -n "${examples_only}" && -n "${skip_examples}" ]]; then
+    echo "Error: --examples-only cannot be combined with --skip-examples" >&2
+    exit 2
+fi
+
+if [[ -n "${examples_only}" ]]; then
+    compile_examples
+    exit 0
+fi
+
+hidden_tests=()
+isolated_tests=()
+restore_hidden_tests() {
+    for f in "${hidden_tests[@]}"; do
+        if [[ -e "${f}.skip" && ! -e "$f" ]]; then
+            mv "${f}.skip" "$f"
+        fi
+    done
+}
+trap restore_hidden_tests EXIT
+
+# CUDA *_test.v require -d cuda and GPU libs; skip unless --use-cuda.
+if [[ -z "${use_cuda}" ]]; then
+    while IFS= read -r -d '' f; do
+        mv "$f" "${f}.skip"
+        hidden_tests+=("$f")
+    done < <(find "${vsl_dir_path}/cuda" -name '*_test.v' -print0 2>/dev/null)
+fi
+
+# OpenCL compute tests require a compatible runtime/compiler. They are opt-in
+# here; CI runs them separately on the supported Ubuntu 24.04 image.
+if [[ -z "${use_opencl}" ]]; then
+    echo "Skipping OpenCL compute tests (use --use-opencl to include)"
+    while IFS= read -r -d '' f; do
+        mv "$f" "${f}.skip"
+        hidden_tests+=("$f")
+    done < <(find "${vsl_dir_path}/vcl/compute" -name '*_test.v' -print0 2>/dev/null)
+fi
+
+if [[ "$(uname -s)" == "Darwin" ]]; then
+    flags="${flags} -d vsl_vulkan_dlopen"
+    while IFS= read -r -d '' f; do
+        mv "$f" "${f}.skip"
+        hidden_tests+=("$f")
+    done < <(find "${vsl_dir_path}/vulkan" -name '*_test.v' -print0 2>/dev/null)
+fi
+
+# This test can generate unresolved anonymous thread-wrapper symbols when
+# compiled in parallel with the full test suite. Run it separately so the
+# other test files can keep using VJOBS concurrency.
+vector_test="${vsl_dir_path}/la/vector_test.v"
+if [[ -e "${vector_test}" ]]; then
+    mv "${vector_test}" "${vector_test}.skip"
+    hidden_tests+=("${vector_test}")
+    isolated_tests+=("${vector_test}")
+fi
+
+read -r -a flags_array <<< "${flags}"
+
+echo "Executing tests with command: \"v ${flags_array[*]} test .\""
+set +e
+v "${flags_array[@]}" test "${vsl_dir_path}"
+test_exit=$?
+set -e
+
+restore_hidden_tests
+trap - EXIT
+
+for isolated_test in "${isolated_tests[@]}"; do
+    echo "Running isolated test: ${isolated_test}"
+    v "${flags_array[@]}" test "${isolated_test}" || test_exit=1
+done
+
+# Vulkan: manual integration (not in default `v test` — avoids v_stable_sort crash).
+if [[ -n "${use_vulkan}" && "$(uname -s)" != "Darwin" ]]; then
+    echo "Running Vulkan manual integration test"
+    v "${flags_array[@]}" test "${vsl_dir_path}/vulkan/vulkan_manual_test.v" || test_exit=1
+fi
+
+if [[ ${test_exit} -ne 0 ]]; then
+    exit ${test_exit}
+fi
+
+while IFS= read -r -d '' test_binary; do
+    rm -f "${test_binary}"
+done < <(find "${vsl_dir_path}" -type f \( -name '*_test' -o -name '*_test.exe' \) -print0)
+
+if [[ -z "${skip_examples}" ]]; then
+    compile_examples
+else
+    echo "Skipping examples compilation"
+fi

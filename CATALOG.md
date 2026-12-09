@@ -1,12 +1,12 @@
 # game-backends — catalogue
 
-_Generated 2026-12-09 16:49 UTC · 2081 entries · 543 vendored, 1538 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-09 17:06 UTC · 2082 entries · 544 vendored, 1538 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
 | [engines](#engines) — Game engines and engine subsystems | 852 | 212 | 640 |
 | [physics](#physics) — Physics | 256 | 59 | 197 |
-| [math](#math) — Math libraries | 185 | 60 | 125 |
+| [math](#math) — Math libraries | 186 | 61 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 302 | 80 | 222 |
 | [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
@@ -1138,7 +1138,7 @@ _Generated 2026-12-09 16:49 UTC · 2081 entries · 543 vendored, 1538 reference-
 
 ## math
 
-**Math libraries** — 185 entries
+**Math libraries** — 186 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1323,6 +1323,7 @@ _Generated 2026-12-09 16:49 UTC · 2081 entries · 543 vendored, 1538 reference-
 | [vec-mat-comp-quat](entries/math/mrmcsoftware-vec-mat-comp-quat/README.md) | C++ 2d/3d/4d Vector, 2x2/3x3/4x4 Matrix, Complex Number, Quaternion, and 3d Transformation Classes / Functions (Header Only libraries) | c++ | LGPL-3.0 | reference | [mrmcsoftware/vec-mat-comp-quat](https://github.com/mrmcsoftware/vec-mat-comp-quat) @ `2024-06-23 (branch tip at catalogue time)` |
 | [verilog_fixed_point_math_library](entries/math/freecores-verilog-fixed-point-math-library/README.md) | Fixed Point Math Library for Verilog | verilog | LGPL-2.1 | reference | [freecores/verilog_fixed_point_math_library](https://github.com/freecores/verilog_fixed_point_math_library) @ `a94eb0b2b1e4` |
 | [vgMath](entries/math/brutpitt-vgmath/README.md) | vgMath - light, complete and ultra compact math library: quaternions, vectors and square Matrix for 3D graphichs backend: OpenGL / Vulkan / WebGPU / ... | c++ | BSD-2-Clause | reference | [BrutPitt/vgMath](https://github.com/BrutPitt/vgMath) @ `2025-03-16 (branch tip at catalogue time)` |
+| [vsl](entries/math/vlang-science-vsl/README.md) | V Scientific Library — high-performance linear algebra, numerical methods, classical ML, and CUDA/Vulkan/OpenCL compute in pure V | v | MIT | vendored | [vlang-science/vsl](https://github.com/vlang-science/vsl) @ `a7a857b84e26` |
 | [vxl](entries/math/user1095108-vxl/README.md) | a lightweight SIMD vector, matrix and quaternion library | c++ | Unlicense | vendored | [user1095108/vxl](https://github.com/user1095108/vxl) @ `4d5dcad14bc1` |
 | [XbimGeometry](entries/math/xbimteam-xbimgeometry/README.md) | XbimGeometry contains the CLR interop libraries and the c++ engine used to compute the 3D geometry of models. | c++ | unknown | reference | [xBimTeam/XbimGeometry](https://github.com/xBimTeam/XbimGeometry) @ `2026-10-26 (branch tip at catalogue time)` |
 | [zalgebra](entries/math/kooparse-zalgebra/README.md) | Linear algebra library for games and real-time graphics. | zig | MIT | reference | [kooparse/zalgebra](https://github.com/kooparse/zalgebra) @ `2026-10-14 (branch tip at catalogue time)` |

@@ -1,0 +1,520 @@
+module la
+
+import vsl.blas
+import math
+
+#include <math.h>
+
+fn C.fma(a f64, b f64, c f64) f64
+
+/*
+* vector_rms_error returns the scaled root-mean-square of the difference between two vectors
+ * with components normalised by a scaling factor
+ *                __________________________
+ *               /     ————              2
+ *              /  1   \    /  error[i]  \
+ *   rms =  \  /  ———  /    | —————————— |
+ *           \/    N   ———— \  scale[i]  /
+ *
+ *   error[i] = |u[i] - v[i]|
+ *
+ *   scale[i] = a + m*|s[i]|
+*/
+// vector_rms_error exposes this operation as part of the public API.
+pub fn vector_rms_error[T Numeric](u []T, v []T, a T, m T, s []T) T {
+	mut rms := T(0)
+	for i in 0 .. u.len {
+		scale := a + m * math.abs(s[i])
+		err := math.abs(u[i] - v[i])
+		rms += err * err / (scale * scale)
+	}
+	return T(math.sqrt(f64(rms) / f64(u.len)))
+}
+
+// vector_dot returns the dot product between two vectors:
+// s := u・v
+pub fn vector_dot[T Numeric](u []T, v []T) T {
+	$if T is f64 {
+		mut res := T(0)
+		cutoff := 150
+		if u.len <= cutoff {
+			for i in 0 .. u.len {
+				res += u[i] * v[i]
+			}
+			return res
+		}
+		return blas.ddot(u.len, u, 1, v, 1)
+	} $else {
+		mut res := T(0)
+		for i in 0 .. u.len {
+			res += u[i] * v[i]
+		}
+		return res
+	}
+}
+
+fn vector_sum_naive_f64(u []f64) f64 {
+	mut sum := 0.0
+	for value in u {
+		sum += value
+	}
+	return sum
+}
+
+// vector_sum_accurate uses Neumaier compensation for finite reductions and
+// preserves ordinary IEEE results if an input or intermediate is non-finite.
+pub fn vector_sum_accurate(u []f64) f64 {
+	mut sum := 0.0
+	mut correction := 0.0
+	for value in u {
+		if !math.is_finite(value) {
+			return vector_sum_naive_f64(u)
+		}
+		next := sum + value
+		if !math.is_finite(next) {
+			return vector_sum_naive_f64(u)
+		}
+		if math.abs(sum) >= math.abs(value) {
+			correction += (sum - next) + value
+		} else {
+			correction += (value - next) + sum
+		}
+		if !math.is_finite(correction) {
+			return vector_sum_naive_f64(u)
+		}
+		sum = next
+	}
+	result := sum + correction
+	return if math.is_finite(result) { result } else { vector_sum_naive_f64(u) }
+}
+
+fn vector_dot_naive_f64(u []f64, v []f64) f64 {
+	mut sum := 0.0
+	for i, left in u {
+		sum += left * v[i]
+	}
+	return sum
+}
+
+// vector_dot_accurate computes an f64 dot product with compensated accumulation.
+// The inputs must have the same length. This prioritizes accuracy over BLAS
+// throughput and preserves ordinary IEEE results for non-finite intermediates.
+pub fn vector_dot_accurate(u []f64, v []f64) !f64 {
+	if u.len != v.len {
+		return error('vector_dot_accurate requires vectors with the same length')
+	}
+	mut sum := 0.0
+	mut correction := 0.0
+	for i, left in u {
+		right := v[i]
+		product := left * right
+		if !math.is_finite(product) {
+			return vector_dot_naive_f64(u, v)
+		}
+		// FMA recovers the rounding error from finite products.
+		product_error := C.fma(left, right, -product)
+		next := sum + product
+		if !math.is_finite(next) {
+			return vector_dot_naive_f64(u, v)
+		}
+		if math.abs(sum) >= math.abs(product) {
+			correction += (sum - next) + product
+		} else {
+			correction += (product - next) + sum
+		}
+		if !math.is_finite(correction) {
+			return vector_dot_naive_f64(u, v)
+		}
+		sum = next
+		next_product_error := sum + product_error
+		if !math.is_finite(next_product_error) {
+			return vector_dot_naive_f64(u, v)
+		}
+		if math.abs(sum) >= math.abs(product_error) {
+			correction += (sum - next_product_error) + product_error
+		} else {
+			correction += (product_error - next_product_error) + sum
+		}
+		if !math.is_finite(correction) {
+			return vector_dot_naive_f64(u, v)
+		}
+		sum = next_product_error
+	}
+	result := sum + correction
+	return if math.is_finite(result) { result } else { vector_dot_naive_f64(u, v) }
+}
+
+fn vector_sum_naive_f32(values []f32) f32 {
+	mut sum := f32(0)
+	for value in values {
+		sum += value
+	}
+	return sum
+}
+
+// vector_sum_accurate_f32 improves f32 summation with an f64 Neumaier accumulator.
+// It falls back to ordinary f32 accumulation when an IEEE non-finite
+// intermediate would otherwise be hidden by the wider accumulator.
+pub fn vector_sum_accurate_f32(values []f32) f32 {
+	mut sum := f64(0)
+	mut correction := f64(0)
+	for value in values {
+		wide_value := f64(value)
+		if !math.is_finite(wide_value) {
+			return vector_sum_naive_f32(values)
+		}
+		next := sum + wide_value
+		if !math.is_finite(next) || !math.is_finite(f64(f32(next))) {
+			return vector_sum_naive_f32(values)
+		}
+		if math.abs(sum) >= math.abs(wide_value) {
+			correction += (sum - next) + wide_value
+		} else {
+			correction += (wide_value - next) + sum
+		}
+		if !math.is_finite(correction) {
+			return vector_sum_naive_f32(values)
+		}
+		sum = next
+	}
+	result := sum + correction
+	result_f32 := f32(result)
+	return if math.is_finite(result) && math.is_finite(f64(result_f32)) {
+		result_f32
+	} else {
+		vector_sum_naive_f32(values)
+	}
+}
+
+fn vector_dot_naive_f32(u []f32, v []f32) f32 {
+	mut sum := f32(0)
+	for i, left in u {
+		sum += left * v[i]
+	}
+	return sum
+}
+
+// vector_dot_accurate_f32 improves f32 dot products using exact f64 products
+// of the f32 inputs and compensated f64 accumulation. It does not promise
+// correctly rounded results for arbitrary vector lengths. The inputs must
+// have equal lengths. It falls back to ordinary f32 accumulation when a
+// non-finite f32 intermediate occurs.
+pub fn vector_dot_accurate_f32(u []f32, v []f32) !f32 {
+	if u.len != v.len {
+		return error('vector_dot_accurate_f32 requires vectors with the same length')
+	}
+	mut sum := f64(0)
+	mut correction := f64(0)
+	for i, left in u {
+		right := v[i]
+		f32_product := left * right
+		if !math.is_finite(f64(f32_product)) {
+			return vector_dot_naive_f32(u, v)
+		}
+		product := f64(left) * f64(right)
+		next := sum + product
+		if !math.is_finite(next) || !math.is_finite(f64(f32(next))) {
+			return vector_dot_naive_f32(u, v)
+		}
+		if math.abs(sum) >= math.abs(product) {
+			correction += (sum - next) + product
+		} else {
+			correction += (product - next) + sum
+		}
+		if !math.is_finite(correction) {
+			return vector_dot_naive_f32(u, v)
+		}
+		sum = next
+	}
+	result := sum + correction
+	result_f32 := f32(result)
+	return if math.is_finite(result) && math.is_finite(f64(result_f32)) {
+		result_f32
+	} else {
+		vector_dot_naive_f32(u, v)
+	}
+}
+
+// vector_add adds the scaled components of two vectors
+// res := alpha⋅u + beta⋅v   ⇒   result[i] := alpha⋅u[i] + beta⋅v[i]
+pub fn vector_add[T Numeric](alpha T, u []T, beta T, v []T) []T {
+	$if T is f64 {
+		mut res := []f64{len: v.len}
+		n := u.len
+		cutoff := 150
+		if beta == 1 && n > cutoff {
+			res = v.clone()
+			blas.daxpy(n, alpha, u, 1, mut res, 1)
+			return res
+		}
+		m := n % 4
+		for i in 0 .. m {
+			res[i] = alpha * u[i] + beta * v[i]
+		}
+		for i := m; i < n; i += 4 {
+			res[i + 0] = alpha * u[i + 0] + beta * v[i + 0]
+			res[i + 1] = alpha * u[i + 1] + beta * v[i + 1]
+			res[i + 2] = alpha * u[i + 2] + beta * v[i + 2]
+			res[i + 3] = alpha * u[i + 3] + beta * v[i + 3]
+		}
+		return res
+	} $else {
+		mut res := []T{len: v.len}
+		n := u.len
+		m := n % 4
+		for i in 0 .. m {
+			res[i] = alpha * u[i] + beta * v[i]
+		}
+		for i := m; i < n; i += 4 {
+			res[i + 0] = alpha * u[i + 0] + beta * v[i + 0]
+			res[i + 1] = alpha * u[i + 1] + beta * v[i + 1]
+			res[i + 2] = alpha * u[i + 2] + beta * v[i + 2]
+			res[i + 3] = alpha * u[i + 3] + beta * v[i + 3]
+		}
+		return res
+	}
+}
+
+// vector_max_diff returns the maximum absolute difference between two vectors
+// maxdiff = max(|u - v|)
+pub fn vector_max_diff[T Numeric](u []T, v []T) T {
+	mut maxdiff := math.abs(u[0] - v[0])
+	for i := 1; i < u.len; i++ {
+		diff := math.abs(u[i] - v[i])
+		if diff > maxdiff {
+			maxdiff = diff
+		}
+	}
+	return maxdiff
+}
+
+// vector_scale_abs creates a "scale" vector using the absolute value of another vector
+// scale := a + m ⋅ |x|     ⇒      scale[i] := a + m ⋅ |x[i]|
+pub fn vector_scale_abs[T Numeric](a T, m T, x []T) []T {
+	mut scale := []T{len: x.len}
+	for i in 0 .. x.len {
+		scale[i] = a + m * math.abs(x[i])
+	}
+	return scale
+}
+
+// matrix_vector_mul returns the matrix-vector multiplication
+//
+// v = alpha⋅a⋅u    ⇒    vi = alpha * aij * uj
+//
+pub fn matrix_vector_mul[T Numeric](alpha T, a &Matrix[T], u []T) []T {
+	$if T is f64 {
+		mut v := []f64{len: a.m}
+		if a.m < 9 && a.n < 9 {
+			for i in 0 .. a.m {
+				v[i] = T(0)
+				for j := 0; j < a.n; j++ {
+					v[i] += alpha * a.get(i, j) * u[j]
+				}
+			}
+			return v
+		}
+		blas.dgemv(.no_trans, a.m, a.n, alpha, a.data, a.n, u, 1, 0.0, mut v, 1)
+		return v
+	} $else {
+		mut v := []T{len: a.m}
+		for i in 0 .. a.m {
+			v[i] = T(0)
+			for j := 0; j < a.n; j++ {
+				v[i] += alpha * a.get(i, j) * u[j]
+			}
+		}
+		return v
+	}
+}
+
+// matrix_tr_vector_mul returns the transpose(matrix)-vector multiplication
+//
+// v = alpha⋅aᵀ⋅u    ⇒    vi = alpha * aji * uj = alpha * uj * aji
+//
+pub fn matrix_tr_vector_mul[T Numeric](alpha T, a &Matrix[T], u []T) []T {
+	$if T is f64 {
+		mut v := []f64{len: a.n}
+		if a.m < 9 && a.n < 9 {
+			for i in 0 .. a.n {
+				v[i] = T(0)
+				for j := 0; j < a.m; j++ {
+					v[i] += alpha * a.get(j, i) * u[j]
+				}
+			}
+			return v
+		}
+		blas.dgemv(.trans, a.m, a.n, alpha, a.data, a.n, u, 1, 0.0, mut v, 1)
+		return v
+	} $else {
+		mut v := []T{len: a.n}
+		for i in 0 .. a.n {
+			v[i] = T(0)
+			for j := 0; j < a.m; j++ {
+				v[i] += alpha * a.get(j, i) * u[j]
+			}
+		}
+		return v
+	}
+}
+
+// vector_vector_tr_mul returns the matrix = vector-transpose(vector) multiplication
+// (e.g. dyadic product)
+//
+// a = alpha⋅u⋅vᵀ    ⇒    aij = alpha * ui * vj
+//
+pub fn vector_vector_tr_mul[T Numeric](alpha T, u []T, v []T) &Matrix[T] {
+	$if T is f64 {
+		mut m := Matrix.new[f64](u.len, v.len)
+		if m.m < 9 && m.n < 9 {
+			for i in 0 .. m.m {
+				for j in 0 .. m.n {
+					m.set(i, j, alpha * u[i] * v[j])
+				}
+			}
+			return m
+		}
+		mut a := []f64{len: u.len * v.len}
+		blas.dger(m.m, m.n, alpha, u, 1, v, 1, mut a, math.max(m.m, m.n))
+		return Matrix.raw(u.len, v.len, a)
+	} $else {
+		mut m := Matrix.new[T](u.len, v.len)
+
+		for i in 0 .. m.m {
+			for j in 0 .. m.n {
+				m.set(i, j, alpha * u[i] * v[j])
+			}
+		}
+		return m
+	}
+}
+
+// matrix_vector_mul_add returns the matrix-vector multiplication with addition
+//
+// v += alpha⋅a⋅u    ⇒    vi += alpha * aij * uj
+//
+pub fn matrix_vector_mul_add(alpha f64, a &Matrix[f64], u []f64) []f64 {
+	mut v := []f64{len: a.m}
+	blas.dgemv(.no_trans, a.m, a.n, alpha, a.data, a.n, u, 1, 1.0, mut v, 1)
+	return v
+}
+
+// matrix_matrix_mul_f32 performs a row-major single-precision matrix product
+// c := alpha * a * b, where a is m x k, b is k x n and c is m x n.
+pub fn matrix_matrix_mul_f32(mut c []f32, m int, n int, k int, alpha f32, a []f32, b []f32) {
+	blas.sgemm(.no_trans, .no_trans, m, n, k, alpha, a, k, b, n, 0, mut c, n)
+}
+
+// matrix_matrix_mul returns the matrix multiplication (scaled)
+//
+//  c := alpha⋅a⋅b    ⇒    cij := alpha * aik * bkj
+pub fn matrix_matrix_mul(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	if c.m < 6 && c.n < 6 && a.n < 30 {
+		for i in 0 .. c.m {
+			for j := 0; j < c.n; j++ {
+				c.set(i, j, 0.0)
+				for k := 0; k < a.n; k++ {
+					c.add(i, j, alpha * a.get(i, k) * b.get(k, j))
+				}
+			}
+		}
+		return
+	}
+	blas.dgemm(.no_trans, .no_trans, a.m, b.n, a.n, alpha, a.data, a.n, b.data, b.n, 0.0, mut
+		c.data, c.n)
+}
+
+// matrix_tr_matrix_mul returns the matrix multiplication (scaled) with transposed(a)
+//
+//  c := alpha⋅aᵀ⋅b    ⇒    cij := alpha * aki * bkj
+//
+pub fn matrix_tr_matrix_mul(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	if c.m < 6 && c.n < 6 && a.m < 30 {
+		for i in 0 .. c.m {
+			for j := 0; j < c.n; j++ {
+				c.set(i, j, 0.0)
+				for k := 0; k < a.m; k++ {
+					c.add(i, j, alpha * a.get(k, i) * b.get(k, j))
+				}
+			}
+		}
+		return
+	}
+	blas.dgemm(.trans, .no_trans, a.n, b.n, a.m, alpha, a.data, a.n, b.data, b.n, 0.0, mut c.data,
+		c.n)
+}
+
+// matrix_matrix_tr_mul returns the matrix multiplication (scaled) with transposed(b)
+//
+//  c := alpha⋅a⋅bᵀ    ⇒    cij := alpha * aik * bjk
+//
+pub fn matrix_matrix_tr_mul(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	blas.dgemm(.no_trans, .trans, a.m, b.m, a.n, alpha, a.data, a.n, b.data, b.n, 0.0, mut c.data,
+		c.n)
+}
+
+// matrix_tr_matrix_tr_mul returns the matrix multiplication (scaled) with transposed(a) and transposed(b)
+//
+//  c := alpha⋅aᵀ⋅bᵀ    ⇒    cij := alpha * aki * bjk
+//
+pub fn matrix_tr_matrix_tr_mul(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	blas.dgemm(.trans, .trans, a.n, b.m, a.m, alpha, a.data, a.n, b.data, b.n, 0.0, mut c.data, c.n)
+}
+
+// matrix_matrix_muladd returns the matrix multiplication (scaled)
+//
+//  c += alpha⋅a⋅b    ⇒    cij += alpha * aik * bkj
+//
+pub fn matrix_matrix_muladd(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	blas.dgemm(.no_trans, .no_trans, a.m, b.n, a.n, alpha, a.data, a.n, b.data, b.n, 1.0, mut
+		c.data, c.n)
+}
+
+// matrix_tr_matrix_muladd returns the matrix multiplication (scaled) with transposed(a)
+//
+//  c += alpha⋅aᵀ⋅b    ⇒    cij += alpha * aki * bkj
+//
+pub fn matrix_tr_matrix_muladd(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	blas.dgemm(.trans, .no_trans, a.n, b.n, a.m, alpha, a.data, a.n, b.data, b.n, 1.0, mut c.data,
+		c.n)
+}
+
+// matrix_matrix_tr_muladd returns the matrix multiplication (scaled) with transposed(b)
+//
+//  c += alpha⋅a⋅bᵀ    ⇒    cij += alpha * aik * bjk
+//
+pub fn matrix_matrix_tr_muladd(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	blas.dgemm(.no_trans, .trans, a.m, b.m, a.n, alpha, a.data, a.n, b.data, b.n, 1.0, mut c.data,
+		c.n)
+}
+
+// matrix_tr_matrix_tr_mul_add returns the matrix multiplication (scaled) with transposed(a) and transposed(b)
+//
+//  c += alpha⋅aᵀ⋅bᵀ    ⇒    cij += alpha * aki * bjk
+//
+pub fn matrix_tr_matrix_tr_mul_add(mut c Matrix[f64], alpha f64, a &Matrix[f64], b &Matrix[f64]) {
+	blas.dgemm(.trans, .trans, a.n, b.m, a.m, alpha, a.data, a.n, b.data, b.n, 1.0, mut c.data, c.n)
+}
+
+// matrix_add adds the scaled components of two matrices
+//   res := alpha⋅a + beta⋅b   ⇒   result[i][j] := alpha⋅a[i][j] + beta⋅b[i][j]
+pub fn matrix_add(mut res Matrix[f64], alpha f64, a &Matrix[f64], beta f64, b &Matrix[f64]) {
+	n := a.data.len // treating these matrices as vectors
+	cutoff := 150
+	if beta == 1 && n > cutoff {
+		res.data = b.data.clone()
+		blas.daxpy(n, alpha, a.data, 1, mut res.data, 1)
+		return
+	}
+	m := n % 4
+	for i in 0 .. m {
+		res.data[i] = alpha * a.data[i] + beta * b.data[i]
+	}
+	for i := m; i < n; i += 4 {
+		res.data[i + 0] = alpha * a.data[i + 0] + beta * b.data[i + 0]
+		res.data[i + 1] = alpha * a.data[i + 1] + beta * b.data[i + 1]
+		res.data[i + 2] = alpha * a.data[i + 2] + beta * b.data[i + 2]
+		res.data[i + 3] = alpha * a.data[i + 3] + beta * b.data[i + 3]
+	}
+	return
+}
