@@ -1,6 +1,6 @@
 # game-backends — catalogue
 
-_Generated 2026-12-10 12:50 UTC · 2082 entries · 544 vendored, 1538 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-10 13:06 UTC · 2083 entries · 544 vendored, 1539 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
@@ -9,7 +9,7 @@ _Generated 2026-12-10 12:50 UTC · 2082 entries · 544 vendored, 1538 reference-
 | [math](#math) — Math libraries | 186 | 61 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
 | [gameplay](#gameplay) — Gameplay systems (combat, AI, pathing, quests, inventories) | 302 | 80 | 222 |
-| [netcode](#netcode) — Networking / netcode | 172 | 47 | 125 |
+| [netcode](#netcode) — Networking / netcode | 173 | 47 | 126 |
 | [save-state](#save-state) — Save / state systems | 120 | 37 | 83 |
 | [procgen](#procgen) — Procedural generation | 151 | 38 | 113 |
 
@@ -1690,7 +1690,7 @@ _Generated 2026-12-10 12:50 UTC · 2082 entries · 544 vendored, 1538 reference-
 
 ## netcode
 
-**Networking / netcode** — 172 entries
+**Networking / netcode** — 173 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -1834,6 +1834,7 @@ _Generated 2026-12-10 12:50 UTC · 2082 entries · 544 vendored, 1538 reference-
 | [server](entries/netcode/faforever-server/README.md) | The servercode for the Forged Alliance Forever lobby | python | GPL-3.0 | reference | [FAForever/server](https://github.com/FAForever/server) @ `2026-11-02 (branch tip at catalogue time)` |
 | [sf4e](entries/netcode/fabeloper-sf4e/README.md) | Rollback netcode mod for Ultra Street Fighter IV (Steam). Fork of sf4e by Anthony Danducci (adanducci), codeberg.org/adanducci/sf4e | c++ | MIT | vendored | [fabeloper/sf4e](https://github.com/fabeloper/sf4e) @ `e01d5ab3a4ac` |
 | [snowglobe](entries/netcode/hastearcade-snowglobe/README.md) | A JS port of CrystalOrb | typescript | Apache-2.0 | vendored | [hastearcade/snowglobe](https://github.com/hastearcade/snowglobe) @ `3511de2d9379` |
+| [ssbu-arena](entries/netcode/ssbuarena-ssbu-arena/README.md) | Super Smash Bros. Ultimate on PC for competitive online play: rollback netcode through a relay server, a competitive 1v1 mode and a launcher that sets it all up | c | GPL-3.0 | reference | [SSBUArena/ssbu-arena](https://github.com/SSBUArena/ssbu-arena) @ `c7449eadbf3b` |
 | [stronghold-protocol — server](entries/netcode/stronghold-protocol-server/README.md) | network transport, protocol, replication or server loop | js | GPL-3.0 | reference | [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) @ `f07b896` |
 | [submarine](entries/netcode/shiwano-submarine/README.md) | :whale: A mobile game that is made with Unity3D, RoR, and WebSocket server written in Go. | c# | none | reference | [shiwano/submarine](https://github.com/shiwano/submarine) @ `5c02c0cfcf05` |
 | [summer](entries/netcode/summerengine-summer/README.md) | The game engine built for AI. Includes MCP server, CLI and skills that let any agent build, test, publish, and grow full games with Summer Engine. | typescript | MIT | vendored | [SummerEngine/summer](https://github.com/SummerEngine/summer) @ `74a5a9d7e823` |

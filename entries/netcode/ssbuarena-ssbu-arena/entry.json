@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-10T13:06:54Z",
+ "category": "netcode",
+ "commit": "c7449eadbf3b",
+ "delivery": "reference",
+ "description": "SSBUArena/ssbu-arena \u2014 Super Smash Bros. Ultimate on PC for competitive online play: rollback netcode through a relay server, a competitive 1v1 mode and a launcher that sets it all up. Bring your own copy of the game.",
+ "language": "c",
+ "license": "GPL-3.0",
+ "license_file": "LICENSE",
+ "license_verdict": "copyleft-reference",
+ "name": "ssbu-arena",
+ "reference_reason": "licence: GPL-3.0 (copyleft-reference)",
+ "size_bytes": 12112319,
+ "slug": "ssbuarena-ssbu-arena",
+ "source": "github-search:rollback netcode stars:>15",
+ "stars": 16,
+ "system": "Super Smash Bros. Ultimate on PC for competitive online play: rollback netcode through a relay server, a competitive 1v1 mode and a launcher that sets it all up",
+ "upstream": "https://github.com/SSBUArena/ssbu-arena",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
