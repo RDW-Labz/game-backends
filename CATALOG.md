@@ -1,10 +1,10 @@
 # game-backends — catalogue
 
-_Generated 2026-12-10 19:46 UTC · 2083 entries · 544 vendored, 1539 reference-only · see POLICY.md for the licence gate._
+_Generated 2026-12-10 20:02 UTC · 2084 entries · 544 vendored, 1540 reference-only · see POLICY.md for the licence gate._
 
 | category | entries | vendored | reference |
 |---|---|---|---|
-| [engines](#engines) — Game engines and engine subsystems | 852 | 212 | 640 |
+| [engines](#engines) — Game engines and engine subsystems | 853 | 212 | 641 |
 | [physics](#physics) — Physics | 256 | 59 | 197 |
 | [math](#math) — Math libraries | 186 | 61 | 125 |
 | [loot-economy](#loot-economy) — Loot / drop and economy rolls | 43 | 10 | 33 |
@@ -16,7 +16,7 @@ _Generated 2026-12-10 19:46 UTC · 2083 entries · 544 vendored, 1539 reference-
 
 ## engines
 
-**Game engines and engine subsystems** — 852 entries
+**Game engines and engine subsystems** — 853 entries
 
 | name | what it provides | lang | licence | delivery | upstream |
 |---|---|---|---|---|---|
@@ -744,6 +744,7 @@ _Generated 2026-12-10 19:46 UTC · 2083 entries · 544 vendored, 1539 reference-
 | [Terasology](entries/engines/movingblocks-terasology/README.md) | Terasology - open source voxel world | java | Apache-2.0 | reference | [MovingBlocks/Terasology](https://github.com/MovingBlocks/Terasology) @ `2026-11-18 (branch tip at catalogue time)` |
 | [terminal_dungeon](entries/engines/salt-die-terminal-dungeon/README.md) | A raycasting library for your terminal! | python | MIT | reference | [salt-die/terminal_dungeon](https://github.com/salt-die/terminal_dungeon) @ `2024-05-06 (branch tip at catalogue time)` |
 | [termloop](entries/engines/joelotter-termloop/README.md) | Terminal-based game engine for Go, built on top of Termbox | go | MIT | vendored | [JoelOtter/termloop](https://github.com/JoelOtter/termloop) @ `5f7c38744afb` |
+| [TerraCraft](entries/engines/kernal-77-terracraft/README.md) | Voxel Engine written in Python 3 + Pyglet. | python | GPL-3.0 | reference | [Kernal-77/TerraCraft](https://github.com/Kernal-77/TerraCraft) @ `cf663f976926` |
 | [TerraCraft](entries/engines/retrofloppy77-terracraft/README.md) | Voxel Engine written in Python 3 + Pyglet. | python | GPL-3.0 | reference | [RetroFloppy77/TerraCraft](https://github.com/RetroFloppy77/TerraCraft) @ `2026-11-08 (branch tip at catalogue time)` |
 | [Terrainy](entries/engines/dragonboon-terrainy/README.md) | Quickly create natural-looking terrain with customizable noise parameters. This tool is designed to create simple terrains that do not require manual painting | gdscript | MIT | reference | [Dragonboon/Terrainy](https://github.com/Dragonboon/Terrainy) @ `2026-10-30 (branch tip at catalogue time)` |
 | [tetra](entries/engines/17cupsofcoffee-tetra/README.md) | 🎮 A simple 2D game framework written in Rust | rust | MIT | reference | [17cupsofcoffee/tetra](https://github.com/17cupsofcoffee/tetra) @ `2026-07-22 (branch tip at catalogue time)` |

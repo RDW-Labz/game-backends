@@ -1,0 +1,20 @@
+{
+ "added_at": "2026-12-10T20:02:57Z",
+ "category": "engines",
+ "commit": "cf663f976926",
+ "delivery": "reference",
+ "description": "Kernal-77/TerraCraft \u2014 Voxel Engine written in Python 3 + Pyglet.",
+ "language": "python",
+ "license": "GPL-3.0",
+ "license_file": "LICENSE",
+ "license_verdict": "copyleft-reference",
+ "name": "TerraCraft",
+ "reference_reason": "licence: GPL-3.0 (copyleft-reference)",
+ "size_bytes": 114673,
+ "slug": "kernal-77-terracraft",
+ "source": "github-search:voxel engine stars:>30",
+ "stars": 62,
+ "system": "Voxel Engine written in Python 3 + Pyglet.",
+ "upstream": "https://github.com/Kernal-77/TerraCraft",
+ "why": "Discovered by the 15-minute library tick; passed the category and licence gate."
+}
